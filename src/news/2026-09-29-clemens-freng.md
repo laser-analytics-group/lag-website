@@ -10,7 +10,7 @@ Some very happy news from the lab: Clemens, our group leader, has been elected a
 
 Fellowship of the Academy is one of the highest honours an engineer in the UK can receive. The Academy recognised Clemens for his pioneering work on new optical sensing technologies. These are the ideas behind a lot of what we do every day in the lab. Over the years his methods have found their way into clean energy research, aerospace, the car industry, pharmaceuticals and, of course, biomedical science.
 
-Anyone who has worked in the group knows that Clemens loves building new instruments to answer real questions. He also cares a lot about who gets to do this kind of science. Alongside running the Department of Chemical Engineering and Biotechnology and directing the EPSRC Centre for Doctoral Training in Sensor Technologies, he has co-founded initiatives that bring sensor technologies to researchers in low- and middle-income countries and to groups that are under-represented in science and engineering.
+Anyone who has worked in the group knows that Clemens loves building new instruments to answer real questions. He also cares a lot about who gets to do this kind of science. Alongside running the Department of Chemical Engineering and Biotechnology and co-directing the EPSRC Centre for Doctoral Training in Sensor Technologies, which he founded, he has co-founded initiatives that bring sensor technologies to researchers in low- and middle-income countries and to groups that are under-represented in science and engineering.
 
 Congratulations, Clemens, from everyone in the Laser Analytics Group!
 
