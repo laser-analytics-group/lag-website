@@ -3,7 +3,7 @@ layout: base.njk
 title: Publications
 description: "Search the Laser Analytics Group's publications by keyword, topic and year."
 ---
-<div class="pagehead"><div class="wrap"><h1>Publications</h1><p class="lead-sm">Our papers, searchable by keyword, topic and method.</p></div></div>
+<div class="pagehead"><div class="wrap"><h1>Publications</h1><p class="lead-sm">All {{ publications.length }} of our papers since 1995, searchable by keyword, topic and method. Click a title to find the paper.</p></div></div>
 
 <section class="band"><div class="wrap">
 {% if publications.length %}
@@ -20,8 +20,8 @@ description: "Search the Laser Analytics Group's publications by keyword, topic 
   <ol class="publist">
   {% for p in publications %}
     <li data-year="{{ p.year }}" data-tags="{{ p.tags | join(' ') }}">
-      <span class="ptitle">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
-      <span class="pauth">{{ p.authors }}</span>
+      <span class="ptitle"><a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}https://scholar.google.com/scholar?q={{ ('"' + p.title + '"') | urlencode }}{% endif %}">{{ p.title }}</a></span>
+      <span class="pauth">{{ p.authors | replace("Kaminski CF", "<b>Kaminski CF</b>") | safe }}</span>
       <span class="pjour"><i>{{ p.journal }}</i>{% if p.volume %} {{ p.volume }}{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %} ({{ p.year }})</span>
       {% if p.tags.length %}<span class="ptags">{% for t in p.tags %}{% for x in pubtopics %}{% if x.id == t %}<span>{{ x.label }}</span>{% endif %}{% endfor %}{% endfor %}</span>{% endif %}
     </li>

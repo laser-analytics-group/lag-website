@@ -16,6 +16,6 @@ for p in pubs:
         if any(w in text for w in t["words"]):
             tags.add(t["id"])
     p["tags"] = sorted(tags)
-pubs.sort(key=lambda p: (-int(p.get("year", 0)), p.get("title", "")))
+pubs.sort(key=lambda p: (-int(p.get("year", 0)), p.get("n", 0)))
 (root / "publications.json").write_text(json.dumps(pubs, ensure_ascii=False, indent=1) + "\n")
 print(f"Tagged {len(pubs)} publications")

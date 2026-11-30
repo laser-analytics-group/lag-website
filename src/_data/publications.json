@@ -1,1 +1,3485 @@
-[]
+[
+ {
+  "n": 1,
+  "year": 2026,
+  "title": "High-throughput super-resolution imaging chip based on miniaturized full-frequency encoded-illumination",
+  "authors": "Yang X, Zhang H, Zhang Y, Lin F, Tang M, Hasan T, Kaminski CF, Liu X, Yang Q",
+  "journal": "Commun. Eng.",
+  "volume": "",
+  "pages": "",
+  "tags": [
+   "instrumentation",
+   "superres"
+  ]
+ },
+ {
+  "n": 2,
+  "year": 2026,
+  "title": "Challenges and limitations for live cell imaging in extreme cold",
+  "authors": "Marty AM, Rahmani A, van Tartwijk FW, Peck LS, Clark MS, Kaminski CF",
+  "journal": "Methods Appl. Fluoresc.",
+  "volume": "14(3)",
+  "pages": "033101",
+  "tags": [
+   "cold",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 3,
+  "year": 2026,
+  "title": "Resolving new dimensions in cell architecture and dynamics",
+  "authors": "Shaib AH, Koerhuis M, Schueder F, Ramakrishna P, Rahmani A, Marty AM, van Tartwijk FW, Clark MS, Kaminski CF",
+  "journal": "J. Cell Sci.",
+  "volume": "139(21)",
+  "pages": "jcs265374",
+  "tags": []
+ },
+ {
+  "n": 4,
+  "year": 2026,
+  "title": "A microfluidic fluorescence lifetime screening platform bridges in vitro and in vivo formats and enables discovery of Amyloid β aggregation inhibitors",
+  "authors": "Collins S, van Vliet LD, Gielen F, Janeček M, Läubli NF, Wagner-Valladolid S, Poudel C, Fernandez-Villegas A, Deingruber T, Fusco G … Kaminski CF et al.",
+  "journal": "Nat. Commun.",
+  "volume": "",
+  "pages": "",
+  "tags": [
+   "flim",
+   "instrumentation",
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 5,
+  "year": 2026,
+  "title": "Self-Driving Microscopes: AI Meets Super-Resolution Microscopy",
+  "authors": "Ward EN, Scheeder A, Barysevich M, Kaminski CF",
+  "journal": "Small Methods",
+  "volume": "10(2)",
+  "pages": "2401757",
+  "tags": [
+   "instrumentation",
+   "superres"
+  ]
+ },
+ {
+  "n": 6,
+  "year": 2026,
+  "title": "FidlTrack: high-fidelity structure-aware single particle tracking resolves intracellular molecular motion in organelles sensing APP processing",
+  "authors": "Parutto P, Yuan Y, Davì V, Pons-Lanau R, Ebeling S, Gupta K, Bottanelli F, Garcia-Parajo MF, Campelo F, Kaminski CF",
+  "journal": "Nat. Commun.",
+  "volume": "17(1)",
+  "pages": "2639",
+  "tags": [
+   "organelles",
+   "sensing",
+   "storm"
+  ]
+ },
+ {
+  "n": 7,
+  "year": 2026,
+  "title": "DNA-mimic for Specific Surface Functionalization of Zr-MOFs for Bacterial Targeting",
+  "authors": "Scheeder A, Ostolaza-Paraiso J, Baker AG, Blandez JF, Lindop GE, Fairclough SM, Fruk L, Mela I, Fairen-Jimenez D, Kaminski CF",
+  "journal": "Angew. Chem. Int. Ed.",
+  "volume": "e25762",
+  "pages": "",
+  "tags": [
+   "materials",
+   "virus"
+  ]
+ },
+ {
+  "n": 8,
+  "year": 2025,
+  "title": "FLIMPA: A versatile software for Fluorescence Lifetime Imaging Microscopy Phasor Analysis",
+  "authors": "Kapsiani S, Läubli NF, Ward EN, Shehata M, Kaminski CF, Kaminski Schierle GS",
+  "journal": "Anal. Chem.",
+  "volume": "97(22)",
+  "pages": "11382–11387",
+  "tags": [
+   "flim",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 9,
+  "year": 2025,
+  "title": "A High-Resolution Microscopy System for Biological Studies of Cold-Adapted Species Under Physiological Conditions",
+  "authors": "Marty AM, Ward EN, Lamb JR, van Tartwijk FW, Peck LS, Clark MS, Kaminski CF",
+  "journal": "Small Methods",
+  "volume": "9(5)",
+  "pages": "2401682",
+  "tags": [
+   "cold",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 10,
+  "year": 2025,
+  "title": "Deep learning for fluorescence lifetime predictions enables high-throughput in vivo imaging",
+  "authors": "Kapsiani S, Läubli NF, Ward EN, Fernandez-Villegas A, Mazumder B, Kaminski CF, Kaminski Schierle GS",
+  "journal": "JACS",
+  "volume": "147(26)",
+  "pages": "22609–22621",
+  "tags": [
+   "ai",
+   "flim",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 11,
+  "year": 2025,
+  "title": "Cascaded adaptive aberration-eliminating multimode fiber imaging",
+  "authors": "Wen Z, Deng Q, Li Q, Tan Y, Zhong J, Zhang C, Zhang J, Kaminski CF, Gu Y, Liu X",
+  "journal": "Adv. Photonics",
+  "volume": "7(2)",
+  "pages": "026005",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 12,
+  "year": 2025,
+  "title": "PseudoSorter: A self-supervised spike sorting approach applied to reveal Tau-induced reductions in neuronal activity",
+  "authors": "Brockhoff M, Träuble J, Middya S, Fuchsberger T, Fernandez-Villegas A, Stephens A, Robbins M, Dai W, Haider B, Vora S … Kaminski CF et al.",
+  "journal": "Sci. Adv.",
+  "volume": "11(11)",
+  "pages": "eadr4155",
+  "tags": [
+   "neurodegeneration",
+   "organoids"
+  ]
+ },
+ {
+  "n": 13,
+  "year": 2025,
+  "title": "Automated Label-Free Assay for Viral Detection and Inhibitor Screening via Biomembrane-Functionalized Microelectrode Arrays",
+  "authors": "Lu Z, Treiber J, Kallitsis K, Selivanovitch E, Wheeler A, Lopez-Cavestany M, Chao Z, Barron SL, Park JA, Hoven D … Kaminski CF et al.",
+  "journal": "Adv. Mater.",
+  "volume": "37(51)",
+  "pages": "e01985",
+  "tags": [
+   "organelles",
+   "virus"
+  ]
+ },
+ {
+  "n": 14,
+  "year": 2025,
+  "title": "Imaging dynamic subcellular organisation at high spatiotemporal resolution",
+  "authors": "van Tartwijk F, Dvinskikh L, Ward E, Lu M, Kaminski CF",
+  "journal": "Annu. Rev. Biophys.",
+  "volume": "",
+  "pages": "",
+  "tags": [
+   "instrumentation",
+   "organelles"
+  ]
+ },
+ {
+  "n": 15,
+  "year": 2025,
+  "title": "A 3D spheroid model for assessing nanocarrier-based drug delivery to solid tumors",
+  "authors": "Yadav C, Evtushenko AS, Bistrović-Popov A, Lozano Torres B, Ahmed I, Dvinskikh L, Kaminski CF, Fruk L",
+  "journal": "npj Biomed. Innov.",
+  "volume": "2(1)",
+  "pages": "37",
+  "tags": [
+   "cancer",
+   "materials"
+  ]
+ },
+ {
+  "n": 16,
+  "year": 2025,
+  "title": "An Enhanced Mountain Climbing Search Algorithm to Enable Fast and Accurate Autofocusing in High Resolution Fluorescence Microscopy",
+  "authors": "Jia Y, Ward EN, van Tartwijk FW, Yuan Y, Feng Y, Kaminski CF",
+  "journal": "Methods Appl. Fluoresc.",
+  "volume": "13",
+  "pages": "045001",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 17,
+  "year": 2025,
+  "title": "Multiplex neurodegeneration proteotoxicity platform reveals DNAJB6 promotes non-toxic FUS condensate gelation and inhibits neurotoxicity",
+  "authors": "Resnick SJ, Qamar S, Krishna P, Korobeynikov V, Ausserwoger H, Miller A, Esposito P, Varela JA, Sheng J, Huang LH … Kaminski CF et al.",
+  "journal": "Nat. Commun.",
+  "volume": "16(1)",
+  "pages": "10285",
+  "tags": [
+   "neurodegeneration",
+   "organelles"
+  ]
+ },
+ {
+  "n": 18,
+  "year": 2024,
+  "title": "Connexin 30 locally controls actin cytoskeleton and mechanical remodeling in motile astrocytes",
+  "authors": "Ghézali G, Ribot J, Curry N, Pillet LE, Boutet-Porretta F, Mozheiko D, Calvo CF, Ezan P, Perfettini I, Lecoin L … Kaminski CF et al.",
+  "journal": "Glia",
+  "volume": "72(10)",
+  "pages": "1915–1929",
+  "tags": [
+   "organoids"
+  ]
+ },
+ {
+  "n": 19,
+  "year": 2024,
+  "title": "Enzyme-responsive DNA condensates",
+  "authors": "Bucci J, Malouf L, Tanase DA, Farag N, Lamb JR, Rubio-Sánchez R, Gentile S, Del Grosso E, Kaminski CF, Di Michele L",
+  "journal": "JACS",
+  "volume": "146(46)",
+  "pages": "31529–31537",
+  "tags": [
+   "organelles"
+  ]
+ },
+ {
+  "n": 20,
+  "year": 2024,
+  "title": "Sea cucumber-derived extract can protect skin cells from oxidative DNA damage and mitochondrial degradation, and promote wound healing",
+  "authors": "Mazumder B, Lu M, Rahmoune H, Fernandez-Villegas A, Ward E, Wang M, Ren J, Yu Y, Zhang T, Liang M, Kaminski CF, Kaminski Schierle GS",
+  "journal": "Biomed. Pharmacother.",
+  "volume": "180",
+  "pages": "117466",
+  "tags": [
+   "organelles"
+  ]
+ },
+ {
+  "n": 21,
+  "year": 2024,
+  "title": "Graphene Microelectrode Arrays, 4D Structured Illumination Microscopy, and a Machine Learning Spike Sorting Algorithm Permit the Analysis of Ultrastructural Neuronal Changes During Neuronal Signaling in a Model of Niemann–Pick Disease Type C",
+  "authors": "Lu M, Hui E, Brockhoff M, Träuble J, Fernandez-Villegas A, Burton OJ, Lamb J, Ward E, Woodhams PJ, Tadbier W, Kaminski CF, Kaminski Schierle GS",
+  "journal": "Adv. Sci.",
+  "volume": "11(44)",
+  "pages": "2402967",
+  "tags": [
+   "ai",
+   "instrumentation",
+   "organoids",
+   "sim",
+   "superres"
+  ]
+ },
+ {
+  "n": 22,
+  "year": 2024,
+  "title": "Fast, multicolour optical sectioning over extended fields of view with patterned illumination and machine learning",
+  "authors": "Ward EN, McClelland RM, Lamb JR, Rubio-Sánchez R, Christensen CN, Mazumder B, Kapsiani S, Mascheroni L, Di Michele L, Kaminski Schierle GS, Kaminski CF",
+  "journal": "Biomed. Opt. Express",
+  "volume": "15(2)",
+  "pages": "1074–1088",
+  "tags": [
+   "ai",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 23,
+  "year": 2024,
+  "title": "Mutation of the ALS-/FTD-Associated RNA-binding protein FUS affects axonal development",
+  "authors": "van Tartwijk FW, Wunderlich LCS, Mela I, Makarchuk S, Jakobs MAH, Qamar S, Franze K, Kaminski Schierle GS, St George-Hyslop PH, Lin JQ, Holt CE, Kaminski CF",
+  "journal": "J. Neurosci.",
+  "volume": "44(27)",
+  "pages": "e2148232024",
+  "tags": [
+   "neurodegeneration",
+   "organoids"
+  ]
+ },
+ {
+  "n": 24,
+  "year": 2024,
+  "title": "Inhibition of the lectin pathway of complement activation reduces acute respiratory distress syndrome severity in a mouse model of SARS-CoV-2 infection",
+  "authors": "Ali YM, Carnell GW, Fumagalli S, Mercurio D, Seminara S, Lynch NJ, Khatri P, Arachchilage CH, Mascheroni L, Kaminski CF et al.",
+  "journal": "J. Infect. Dis.",
+  "volume": "229(3)",
+  "pages": "680–690",
+  "tags": [
+   "virus"
+  ]
+ },
+ {
+  "n": 25,
+  "year": 2023,
+  "title": "ERnet: a tool for the semantic segmentation and quantitative analysis of endoplasmic reticulum topology",
+  "authors": "Lu M, Christensen CN, Weber JM, Konno T, Läubli NF, Scherer KM, Avezov E, Lio P, Lapkin AA, Kaminski Schierle GS, Kaminski CF",
+  "journal": "Nat. Methods",
+  "volume": "20(4)",
+  "pages": "569–579",
+  "tags": [
+   "ai",
+   "organelles"
+  ]
+ },
+ {
+  "n": 26,
+  "year": 2023,
+  "title": "Molecular mechanisms of cationic fusogenic liposome interactions with bacterial envelopes",
+  "authors": "Scheeder A, Brockhoff M, Ward EN, Kaminski Schierle GS, Mela I, Kaminski CF",
+  "journal": "JACS",
+  "volume": "145(51)",
+  "pages": "28240–28250",
+  "tags": [
+   "materials",
+   "virus"
+  ]
+ },
+ {
+  "n": 27,
+  "year": 2023,
+  "title": "Biosensor for multimodal characterization of an essential ABC transporter for next-generation antibiotic research",
+  "authors": "Bali K, Guffick C, McCoy R, Lu Z, Kaminski CF, Mela I, Owens RM, van Veen HW",
+  "journal": "ACS Appl. Mater. Interfaces",
+  "volume": "15(10)",
+  "pages": "12766",
+  "tags": [
+   "sensing",
+   "virus"
+  ]
+ },
+ {
+  "n": 28,
+  "year": 2023,
+  "title": "Feasibility of Coacervate-Like Nanostructure for Instant Drug Nanoformulation",
+  "authors": "Zhu GH, Azharuddin M, Pramanik B, Roberg K, Biswas SK, D’arcy P, Lu M, Kaur A, Chen A, Dhara AK … Kaminski CF et al.",
+  "journal": "ACS Appl. Mater. Interfaces",
+  "volume": "15(14)",
+  "pages": "17485–17494",
+  "tags": [
+   "materials"
+  ]
+ },
+ {
+  "n": 29,
+  "year": 2023,
+  "title": "Diversity of dynamic voltage patterns in neuronal dendrites revealed by nanopipette electrophysiology",
+  "authors": "Mc Hugh J, Makarchuk S, Mozheiko D, Fernandez-Villegas A, Kaminski Schierle GS, Kaminski CF, Keyser UF, Holcman D, Rouach N",
+  "journal": "Nanoscale",
+  "volume": "15(29)",
+  "pages": "12245–12254",
+  "tags": [
+   "organoids"
+  ]
+ },
+ {
+  "n": 30,
+  "year": 2023,
+  "title": "Single-molecule sizing through nanocavity confinement",
+  "authors": "Jacquat RPB, Krainer G, Peter QAE, Babar AN, Vanderpoorten O, Xu CK, Welsh TJ, Kaminski CF, Keyser UF, Baumberg JJ, Knowles TPJ",
+  "journal": "Nano Lett.",
+  "volume": "23(5)",
+  "pages": "1629–1636",
+  "tags": [
+   "storm"
+  ]
+ },
+ {
+  "n": 31,
+  "year": 2023,
+  "title": "Single multimode fibre for in vivo light-field-encoded endoscopic imaging",
+  "authors": "Wen Z, Dong Z, Deng Q, Pang C, Kaminski CF, Xu X, Yan H, Wang L, Liu S, Tang J, Chen W, Yang Q",
+  "journal": "Nat. Photonics",
+  "volume": "17(8)",
+  "pages": "679–687",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 32,
+  "year": 2023,
+  "title": "α-Synuclein fibril and synaptic vesicle interactions lead to vesicle destruction and increased lipid-associated fibril uptake into iPSC-derived neurons",
+  "authors": "Stephens AD, Fernandez-Villegas A, Chung CW, Vanderpoorten O, Pinotsi D, Mela I, Ward E, McCoy TM, Cubitt R, Routh AF, Kaminski CF, Kaminski Schierle GS",
+  "journal": "Commun. Biol.",
+  "volume": "6(1)",
+  "pages": "526",
+  "tags": [
+   "neurodegeneration",
+   "organoids"
+  ]
+ },
+ {
+  "n": 33,
+  "year": 2023,
+  "title": "Open-source software package for on-the-fly deskewing and live viewing of volumetric lightsheet microscopy data",
+  "authors": "Lamb JR, Ward EN, Kaminski CF",
+  "journal": "Biomed. Opt. Express",
+  "volume": "14(2)",
+  "pages": "834–845",
+  "tags": [
+   "instrumentation",
+   "lightsheet"
+  ]
+ },
+ {
+  "n": 34,
+  "year": 2023,
+  "title": "Multiparametric sensing of outer membrane vesicle-derived supported lipid bilayers demonstrates the specificity of bacteriophage interactions",
+  "authors": "Bali K, McCoy R, Lu Z, Treiber J, Savva A, Kaminski CF, Salmond G, Salleo A, Mela I, Monson R, Owens RM",
+  "journal": "ACS Biomater. Sci. Eng.",
+  "volume": "9(6)",
+  "pages": "3632–3642",
+  "tags": [
+   "organelles",
+   "sensing",
+   "virus"
+  ]
+ },
+ {
+  "n": 35,
+  "year": 2022,
+  "title": "Intracellular Aβ42 aggregation leads to cellular thermogenesis",
+  "authors": "Chung CW, Stephens AD, Konno T, Ward E, Avezov E, Kaminski CF, Hassanali AA, Kaminski Schierle GS",
+  "journal": "JACS",
+  "volume": "144(22)",
+  "pages": "10034–10041",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 36,
+  "year": 2022,
+  "title": "Machine learning assisted interferometric structured illumination microscopy for dynamic biological imaging",
+  "authors": "Ward EN, Hecker L, Christensen CN, Lamb JR, Lu M, Mascheroni L, Chung CW, Wang A, Rowlands CJ, Kaminski Schierle GS, Kaminski CF",
+  "journal": "Nat. Commun.",
+  "volume": "13(1)",
+  "pages": "7836",
+  "tags": [
+   "ai",
+   "instrumentation",
+   "sim",
+   "sted",
+   "superres"
+  ]
+ },
+ {
+  "n": 37,
+  "year": 2022,
+  "title": "Protein condensation, cellular organization, and spatiotemporal regulation of cytoplasmic properties",
+  "authors": "van Tartwijk FW, Kaminski CF",
+  "journal": "Adv. Biol.",
+  "volume": "6(11)",
+  "pages": "2101328",
+  "tags": [
+   "organelles"
+  ]
+ },
+ {
+  "n": 38,
+  "year": 2022,
+  "title": "A method for the fast and photon-efficient analysis of time-domain fluorescence lifetime image data over large dynamic ranges",
+  "authors": "Laine RF, Poudel C, Kaminski CF",
+  "journal": "J. Microsc.",
+  "volume": "287(3)",
+  "pages": "138–147",
+  "tags": [
+   "flim"
+  ]
+ },
+ {
+  "n": 39,
+  "year": 2022,
+  "title": "High-throughput super-resolution single-particle trajectory analysis reconstructs organelle dynamics and membrane reorganization",
+  "authors": "Parutto P, Heck J, Lu M, Kaminski CF, Avezov E, Heine M, Holcman D",
+  "journal": "Cell Rep. Methods",
+  "volume": "2(8)",
+  "pages": "100277",
+  "tags": [
+   "organelles",
+   "superres"
+  ]
+ },
+ {
+  "n": 40,
+  "year": 2022,
+  "title": "Near-native state imaging by cryo-soft-X-ray tomography reveals remodelling of multiple cellular organelles during HSV-1 infection",
+  "authors": "Nahas KL, Connor V, Scherer KM, Kaminski CF, Harkiolaki M, Crump CM, Graham SC",
+  "journal": "PLoS Pathog.",
+  "volume": "18(7)",
+  "pages": "e1010629",
+  "tags": [
+   "instrumentation",
+   "neurodegeneration",
+   "organelles",
+   "virus"
+  ]
+ },
+ {
+  "n": 41,
+  "year": 2022,
+  "title": "Fluorescent nanoparticles for super-resolution imaging",
+  "authors": "Li W, Kaminski Schierle GS, Lei B, Liu Y, Kaminski CF",
+  "journal": "Chem. Rev.",
+  "volume": "122(15)",
+  "pages": "12495–12543",
+  "tags": [
+   "instrumentation",
+   "materials",
+   "superres"
+  ]
+ },
+ {
+  "n": 42,
+  "year": 2022,
+  "title": "Nanoscale features of tunable bacterial outer membrane models revealed by correlative microscopy",
+  "authors": "Bali K, Mohamed Z, Scheeder A, Pappa AM, Daniel S, Kaminski CF, Owens RM, Mela I",
+  "journal": "Langmuir",
+  "volume": "38(29)",
+  "pages": "8773",
+  "tags": [
+   "instrumentation",
+   "organelles",
+   "virus"
+  ]
+ },
+ {
+  "n": 43,
+  "year": 2022,
+  "title": "Label-free characterization of amyloids and alpha-synuclein polymorphs by exploiting their intrinsic fluorescence property",
+  "authors": "Chung CW, Stephens AD, Ward E, Feng Y, Davis MJ, Kaminski CF, Kaminski Schierle GS",
+  "journal": "Anal. Chem.",
+  "volume": "94(13)",
+  "pages": "5367–5374",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 44,
+  "year": 2022,
+  "title": "Z-α1-antitrypsin polymers impose molecular filtration in the endoplasmic reticulum after undergoing phase transition to a solid state",
+  "authors": "Chambers JE, Zubkov N, Kubánková M, Nixon-Abell J, Mela I, Abreu S, Schwiening M, Lavarda G, López-Duarte I, Dickens JA … Kaminski CF et al.",
+  "journal": "Sci. Adv.",
+  "volume": "8(14)",
+  "pages": "eabm2094",
+  "tags": [
+   "materials",
+   "organelles"
+  ]
+ },
+ {
+  "n": 45,
+  "year": 2022,
+  "title": "Nanofluidic traps by two-photon fabrication for extended detection of single macromolecules and colloids in solution",
+  "authors": "Vanderpoorten O, Babar AN, Krainer G, Jacquat RPB, Challa PK, Peter Q, Toprakcioglu Z, Xu CK, Keyser UF, Baumberg JJ … Kaminski CF et al.",
+  "journal": "ACS Appl. Nano Mater.",
+  "volume": "5(2)",
+  "pages": "1995–2005",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 46,
+  "year": 2022,
+  "title": "SARS-CoV-2 nucleocapsid protein adheres to replication organelles before viral assembly at the Golgi/ERGIC and lysosome-mediated egress",
+  "authors": "Scherer KM, Mascheroni L, Carnell GW, Wunderlich LCS, Makarchuk S, Brockhoff M, Mela I, Fernandez-Villegas A, Barysevich M, Stewart H … Kaminski CF et al.",
+  "journal": "Sci. Adv.",
+  "volume": "8(1)",
+  "pages": "eabl4895",
+  "tags": [
+   "organelles",
+   "virus"
+  ]
+ },
+ {
+  "n": 47,
+  "year": 2022,
+  "title": "Tuning riboflavin derivatives for photodynamic inactivation of pathogens",
+  "authors": "Crocker LB, Lee JH, Mital S, Mills GC, Schack S, Bistrović-Popov A, Franck CO, Mela I, Kaminski CF, Christie G, Fruk L",
+  "journal": "Sci. Rep.",
+  "volume": "12(1)",
+  "pages": "6580",
+  "tags": [
+   "virus"
+  ]
+ },
+ {
+  "n": 48,
+  "year": 2022,
+  "title": "Advances in the sensing and treatment of wound biofilms",
+  "authors": "Darvishi S, Tavakoli S, Kharaziha M, Girault HH, Kaminski CF, Mela I",
+  "journal": "Angew. Chem. Int. Ed.",
+  "volume": "61(13)",
+  "pages": "e202112218",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 49,
+  "year": 2022,
+  "title": "High-refractive-index chip with periodically fine-tuning gratings for tunable virtual-wavevector spatial frequency shift universal super-resolution imaging",
+  "authors": "Tang M, Han Y, Ye D, Zhang Q, Pang C, Liu X, Shen W, Ma Y, Kaminski CF, Liu X",
+  "journal": "Adv. Sci.",
+  "volume": "9(9)",
+  "pages": "2103835",
+  "tags": [
+   "instrumentation",
+   "superres"
+  ]
+ },
+ {
+  "n": 50,
+  "year": 2021,
+  "title": "Revealing nanomechanical domains and their transient behavior in mixed-halide perovskite films",
+  "authors": "Mela I, Poudel C, Anaya M, Delport G, Frohna K, Macpherson S, Doherty TAS, Scheeder A, Stranks SD, Kaminski CF",
+  "journal": "Adv. Funct. Mater.",
+  "volume": "31(23)",
+  "pages": "2100293",
+  "tags": [
+   "materials"
+  ]
+ },
+ {
+  "n": 51,
+  "year": 2021,
+  "title": "Calcium imaging analysis–how far have we come?",
+  "authors": "Robbins M, Christensen CN, Kaminski CF, Zlatic M",
+  "journal": "F1000Research",
+  "volume": "10",
+  "pages": "258",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 52,
+  "year": 2021,
+  "title": "Advances in the study of organelle interactions and their role in neurodegenerative diseases enabled by super-resolution microscopy",
+  "authors": "Lu M, Ward E, van Tartwijk FW, Kaminski CF",
+  "journal": "Neurobiol. Dis.",
+  "volume": "159",
+  "pages": "105475",
+  "tags": [
+   "instrumentation",
+   "neurodegeneration",
+   "organelles",
+   "superres"
+  ]
+ },
+ {
+  "n": 53,
+  "year": 2021,
+  "title": "Chip-compatible wide-field 3D nanoscopy through tunable spatial frequency shift effect",
+  "authors": "Liu X, Tang M, Meng C, Pang C, Kuang C, Chen W, Kaminski CF, Yang Q, Liu X",
+  "journal": "Sci. China Phys. Mech. Astron.",
+  "volume": "64(9)",
+  "pages": "294211",
+  "tags": [
+   "instrumentation",
+   "superres"
+  ]
+ },
+ {
+  "n": 54,
+  "year": 2021,
+  "title": "Improved RAD51 binders through motif shuffling based on the modularity of BRC repeats",
+  "authors": "Lindenburg LH, Pantelejevs T, Gielen F, Zuazua-Villar P, Butz M, Rees E, Kaminski CF, Downs JA, Hyvönen M, Hollfelder F",
+  "journal": "PNAS",
+  "volume": "118(46)",
+  "pages": "e2017708118",
+  "tags": []
+ },
+ {
+  "n": 55,
+  "year": 2021,
+  "title": "EAP45 association with budding HIV-1: Kinetics and domain requirements",
+  "authors": "Meng B, Vallejo Ramirez PP, Scherer KM, Bruggeman E, Kenyon JC, Kaminski CF, Lever AM",
+  "journal": "Traffic",
+  "volume": "22(12)",
+  "pages": "439–453",
+  "tags": [
+   "virus"
+  ]
+ },
+ {
+  "n": 56,
+  "year": 2021,
+  "title": "Observation of an α-synuclein liquid droplet state and its maturation into Lewy body-like assemblies",
+  "authors": "Hardenberg MC, Sinnige T, Casford S, Dada ST, Poudel C, Robinson EA, Fuxreiter M, Kaminski CF, Kaminski Schierle GS, Nollen EAA",
+  "journal": "J. Mol. Cell Biol.",
+  "volume": "13(4)",
+  "pages": "282–294",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 57,
+  "year": 2021,
+  "title": "Comparative Studies in the A30P and A53T α-Synuclein C. elegans Strains to Investigate the Molecular Origins of Parkinson's Disease",
+  "authors": "Perni M, van der Goot A, Limbocker R, van Ham TJ, Aprile FA, Xu CK, Flagmeier P, Thijssen K, Sormanni P, Fusco G … Kaminski CF et al.",
+  "journal": "Front. Cell Dev. Biol.",
+  "volume": "9",
+  "pages": "552549",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 58,
+  "year": 2021,
+  "title": "Sea cucumber-derived peptides alleviate oxidative stress in neuroblastoma cells and improve survival in C. elegans exposed to neurotoxic paraquat",
+  "authors": "Lu M, Mishra A, Boschetti C, Lin J, Liu Y, Huang H, Kaminski CF, Huang Z, Tunnacliffe A, Kaminski Schierle GS",
+  "journal": "Oxid. Med. Cell. Longev.",
+  "volume": "2021",
+  "pages": "8842926",
+  "tags": []
+ },
+ {
+  "n": 59,
+  "year": 2021,
+  "title": "ML-SIM: universal reconstruction of structured illumination microscopy images using transfer learning",
+  "authors": "Christensen CN, Ward EN, Lu M, Lio P, Kaminski CF",
+  "journal": "Biomed. Opt. Express",
+  "volume": "12(5)",
+  "pages": "2720–2733",
+  "tags": [
+   "instrumentation",
+   "sim",
+   "superres"
+  ]
+ },
+ {
+  "n": 60,
+  "year": 2021,
+  "title": "Superresolving the kidney—a practical comparison of fluorescence nanoscopy of the glomerular filtration barrier",
+  "authors": "Wunderlich LCS, Ströhl F, Ströhl S, Vanderpoorten O, Mascheroni L, Kaminski CF",
+  "journal": "Anal. Bioanal. Chem.",
+  "volume": "413(4)",
+  "pages": "1203–1214",
+  "tags": [
+   "instrumentation",
+   "superres"
+  ]
+ },
+ {
+  "n": 61,
+  "year": 2021,
+  "title": "A fluorescent reporter system enables spatiotemporal analysis of host cell modification during herpes simplex virus-1 replication",
+  "authors": "Scherer KM, Manton JD, Soh TK, Mascheroni L, Connor V, Crump CM, Kaminski CF",
+  "journal": "J. Biol. Chem.",
+  "volume": "296",
+  "pages": "",
+  "tags": [
+   "virus"
+  ]
+ },
+ {
+  "n": 62,
+  "year": 2021,
+  "title": "OptoGenie: an open-source device for the optogenetic stimulation of cells",
+  "authors": "Robbins M, Siddiqui O, Fuchsberger T, Goodfellow G, Paulsen O, Kaminski CF, Euser T, Kaminski Schierle GS",
+  "journal": "J. Open Hardw.",
+  "volume": "5(1)",
+  "pages": "",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 63,
+  "year": 2021,
+  "title": "Guided assembly and patterning of intrinsically fluorescent amyloid fibers with long-range order",
+  "authors": "Hecker L, Wang W, Mela I, Fathi S, Poudel C, Soavi G, Huang YYS, Kaminski CF",
+  "journal": "Nano Lett.",
+  "volume": "21(2)",
+  "pages": "938–945",
+  "tags": [
+   "instrumentation",
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 64,
+  "year": 2021,
+  "title": "Design of biologically active binary protein 2D materials",
+  "authors": "Ben-Sasson AJ, Watson JL, Sheffler W, Johnson MC, Bittleston A, Somasundaram L, Decarreau J, Jiao F, Chen J, Mela I, Drabek AA, Jarrett SM, Blacklow SC, Kaminski CF, Hura GL, De Yoreo JJ, Kollman JM, Ruohola-Baker H, Derivery E, Baker D",
+  "journal": "Nature",
+  "volume": "589(7842)",
+  "pages": "468–473",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 65,
+  "year": 2020,
+  "title": "A waveguide imaging platform for live-cell TIRF imaging of neurons over large fields of view",
+  "authors": "Opstad IS, Ströhl F, Fantham M, Hockings C, Vanderpoorten O, van Tartwijk FW, Lin JQ, Tinguely JC, Dullo FT, Kaminski Schierle GS, Ahluwalia BS, Kaminski CF",
+  "journal": "J. Biophotonics",
+  "volume": "13(6)",
+  "pages": "e201960222",
+  "tags": [
+   "instrumentation",
+   "organoids"
+  ]
+ },
+ {
+  "n": 66,
+  "year": 2020,
+  "title": "Converting lateral scanning into axial focusing to speed up three-dimensional microscopy",
+  "authors": "Chakraborty T, Chen B, Daetwyler S, Chang BJ, Vanderpoorten O, Sapoznik E, Kaminski CF, Knowles TPJ, Dean KM, Fiolka R",
+  "journal": "Light Sci. Appl.",
+  "volume": "9(1)",
+  "pages": "165",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 67,
+  "year": 2020,
+  "title": "The structure and global distribution of the endoplasmic reticulum network are actively regulated by lysosomes",
+  "authors": "Lu M, van Tartwijk FW, Lin JQ, Nijenhuis W, Parutto P, Fantham M, Christensen CN, Avezov E, Holt CE, Tunnacliffe A, Holcman D, Kapitein L, Kaminski Schierle GS, Kaminski CF",
+  "journal": "Sci. Adv.",
+  "volume": "6(51)",
+  "pages": "eabc7209",
+  "tags": [
+   "organelles"
+  ]
+ },
+ {
+  "n": 68,
+  "year": 2020,
+  "title": "Nano-vehicles give new lease of life to existing antimicrobials",
+  "authors": "Mela I, Kaminski CF",
+  "journal": "Emerg. Top. Life Sci.",
+  "volume": "4(6)",
+  "pages": "555–566",
+  "tags": [
+   "neurodegeneration",
+   "virus"
+  ]
+ },
+ {
+  "n": 69,
+  "year": 2020,
+  "title": "Fast volumetric fluorescence imaging with multimode fibers",
+  "authors": "Wen Z, Wang L, Zhang X, Ma Y, Liu X, Kaminski CF, Yang Q",
+  "journal": "Opt. Lett.",
+  "volume": "45(17)",
+  "pages": "4931–4934",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 70,
+  "year": 2020,
+  "title": "Combining sample expansion and light sheet microscopy for the volumetric imaging of virus-infected cells with super-resolution",
+  "authors": "Mascheroni L, Scherer KM, Manton JD, Ward E, Dibben O, Kaminski CF",
+  "journal": "Biomed. Opt. Express",
+  "volume": "11(9)",
+  "pages": "5032–5044",
+  "tags": [
+   "instrumentation",
+   "lightsheet",
+   "superres",
+   "virus"
+  ]
+ },
+ {
+  "n": 71,
+  "year": 2020,
+  "title": "Intramitochondrial proteostasis is directly coupled to α-synuclein and amyloid β1-42 pathologies",
+  "authors": "Lautenschläger J, Wagner-Valladolid S, Stephens AD, Fernandez-Villegas A, Hockings C, Mishra A, Manton JD, Fantham MJ, Lu M, Rees EJ … Kaminski CF et al.",
+  "journal": "J. Biol. Chem.",
+  "volume": "295(30)",
+  "pages": "10138–10152",
+  "tags": [
+   "neurodegeneration",
+   "organelles"
+  ]
+ },
+ {
+  "n": 72,
+  "year": 2020,
+  "title": "Contextual flexibility in Pseudomonas aeruginosa central carbon metabolism during growth in single carbon sources",
+  "authors": "Dolan SK, Kohlstedt M, Trigg S, Vallejo Ramirez P, Kaminski CF, Wittmann C, Welch M",
+  "journal": "mBio",
+  "volume": "11(2)",
+  "pages": "e02684-19",
+  "tags": [
+   "virus"
+  ]
+ },
+ {
+  "n": 73,
+  "year": 2020,
+  "title": "DNA nanostructures for targeted antimicrobial delivery",
+  "authors": "Mela I, Vallejo Ramirez PP, Makarchuk S, Christie G, Bailey D, Henderson RM, Sugiyama H, Endo M, Kaminski CF",
+  "journal": "Angew. Chem. Int. Ed.",
+  "volume": "59(31)",
+  "pages": "12698–12702",
+  "tags": [
+   "materials",
+   "virus"
+  ]
+ },
+ {
+  "n": 74,
+  "year": 2020,
+  "title": "Concepts for structured illumination microscopy with extended axial resolution through mirrored illumination",
+  "authors": "Manton JD, Ströhl F, Fiolka R, Kaminski CF, Rees EJ",
+  "journal": "Biomed. Opt. Express",
+  "volume": "11(4)",
+  "pages": "2098–2108",
+  "tags": [
+   "instrumentation",
+   "sim",
+   "superres"
+  ]
+ },
+ {
+  "n": 75,
+  "year": 2020,
+  "title": "Neuronal activity drives astroglial connexin 30 in perisynaptic processes and shapes its functions",
+  "authors": "Ghézali G, Vasile F, Curry N, Fantham M, Cheung G, Ezan P, Cohen-Salmon M, Kaminski CF, Rouach N",
+  "journal": "Cereb. Cortex",
+  "volume": "30(2)",
+  "pages": "753–766",
+  "tags": [
+   "organoids"
+  ]
+ },
+ {
+  "n": 76,
+  "year": 2020,
+  "title": "High-throughput, multi-parametric, and correlative fluorescence lifetime imaging",
+  "authors": "Poudel C, Mela I, Kaminski CF",
+  "journal": "Methods Appl. Fluoresc.",
+  "volume": "8(2)",
+  "pages": "024005",
+  "tags": [
+   "flim",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 77,
+  "year": 2020,
+  "title": "Silica-based photonic crystal fiber for the generation of broad band UV radiation",
+  "authors": "Perret S, Poudel C, Ghosh AN, Fanjoux G, Provino L, Taunay T, Monteville A, Landais D, Kaminski CF, Dudley JM",
+  "journal": "OSA Continuum",
+  "volume": "3(1)",
+  "pages": "31–42",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 78,
+  "year": 2020,
+  "title": "Advanced fluorescence imaging of in situ protein aggregation",
+  "authors": "Lu M, Kaminski CF, Kaminski Schierle GS",
+  "journal": "Phys. Biol.",
+  "volume": "17(2)",
+  "pages": "021001",
+  "tags": [
+   "instrumentation",
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 79,
+  "year": 2020,
+  "title": "Design of a functionalized metal–organic framework system for enhanced targeted delivery to mitochondria",
+  "authors": "Haddad S, Abánades Lázaro I, Fantham M, Mishra A, Silvestre-Albero J, Osterrieth JWM, Kaminski Schierle GS, Kaminski CF, Forgan RS, Fairen-Jimenez D",
+  "journal": "JACS",
+  "volume": "142(14)",
+  "pages": "6661–6674",
+  "tags": [
+   "materials",
+   "organelles"
+  ]
+ },
+ {
+  "n": 80,
+  "year": 2019,
+  "title": "OptiJ: Open-source optical projection tomography of large organ samples",
+  "authors": "Vallejo Ramirez PP, Zammit J, Vanderpoorten O, Riche F, Blé FX, Zhou XH, Spiridon B, Valentine C, Spasov SE, Oluwasanya PW … Kaminski CF et al.",
+  "journal": "Sci. Rep.",
+  "volume": "9(1)",
+  "pages": "15693",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 81,
+  "year": 2019,
+  "title": "Scalable integration of nano-, and microfluidics with hybrid two-photon lithography",
+  "authors": "Vanderpoorten O, Peter Q, Challa PK, Keyser UF, Baumberg J, Kaminski CF, Knowles TPJ",
+  "journal": "Microsyst. Nanoeng.",
+  "volume": "5(1)",
+  "pages": "40",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 82,
+  "year": 2019,
+  "title": "On-site ribosome remodeling by locally synthesized ribosomal proteins in axons",
+  "authors": "Shigeoka T, Koppers M, Wong HHW, Lin JQ, Cagnetta R, Dwivedy A, de Freitas Nascimento J, van Tartwijk FW, Ströhl F, Cioni JM … Kaminski CF et al.",
+  "journal": "Cell Rep.",
+  "volume": "29(11)",
+  "pages": "3605–3619.e10",
+  "tags": [
+   "organelles",
+   "organoids"
+  ]
+ },
+ {
+  "n": 83,
+  "year": 2019,
+  "title": "Receptor-specific interactome as a hub for rapid cue-induced selective translation in axons",
+  "authors": "Koppers M, Cagnetta R, Shigeoka T, Wunderlich LCS, Vallejo Ramirez P, Lin JQ, Zhao S, Jakobs MAH, Dwivedy A, Minett MS … Kaminski CF et al.",
+  "journal": "eLife",
+  "volume": "8",
+  "pages": "e48718",
+  "tags": [
+   "organoids"
+  ]
+ },
+ {
+  "n": 84,
+  "year": 2019,
+  "title": "Super-condenser enables labelfree nanoscopy",
+  "authors": "Ströhl F, Opstad IS, Tinguely JC, Dullo FT, Mela I, Osterrieth JWM, Ahluwalia BS, Kaminski CF",
+  "journal": "Opt. Express",
+  "volume": "27(18)",
+  "pages": "25280–25292",
+  "tags": [
+   "instrumentation",
+   "superres"
+  ]
+ },
+ {
+  "n": 85,
+  "year": 2019,
+  "title": "On-Chip Super-Resolution Imaging with Fluorescent Polymer Films",
+  "authors": "Pang C, Li J, Tang M, Wang J, Mela I, Ströhl F, Hecker L, Shen W, Liu Q, Liu X, Wang Y, Zhang H, Xu M, Zhang X, Liu X, Yang Q, Kaminski CF",
+  "journal": "Adv. Funct. Mater.",
+  "volume": "29(27)",
+  "pages": "1900126",
+  "tags": [
+   "instrumentation",
+   "materials",
+   "superres"
+  ]
+ },
+ {
+  "n": 86,
+  "year": 2019,
+  "title": "A concept for single-shot volumetric fluorescence imaging via orthogonally polarized excitation lattices",
+  "authors": "Ströhl F, Kaminski CF",
+  "journal": "Sci. Rep.",
+  "volume": "9(1)",
+  "pages": "6425",
+  "tags": [
+   "cold",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 87,
+  "year": 2019,
+  "title": "Intrinsically aggregation-prone proteins form amyloid-like aggregates and contribute to tissue aging in Caenorhabditis elegans",
+  "authors": "Huang C, Wagner-Valladolid S, Stephens AD, Jung R, Poudel C, Sinnige T, Lechler MC, Schloerit N, Lu M, Laine RF … Kaminski CF et al.",
+  "journal": "eLife",
+  "volume": "8",
+  "pages": "e43059",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 88,
+  "year": 2019,
+  "title": "Fast Fluorescence Lifetime Imaging Reveals the Aggregation Processes of α-Synuclein and Polyglutamine in Aging Caenorhabditis elegans",
+  "authors": "Laine RF, Sinnige T, Ma KY, Haack AJ, Poudel C, Gaida P, Curry N, Perni M, Nollen EAA, Dobson CM, Vendruscolo M, Kaminski Schierle GS, Kaminski CF",
+  "journal": "ACS Chem. Biol.",
+  "volume": "14(7)",
+  "pages": "1628–1636",
+  "tags": [
+   "flim",
+   "instrumentation",
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 89,
+  "year": 2019,
+  "title": "Structural progression of amyloid-β Arctic mutant aggregation in cells revealed by multiparametric imaging",
+  "authors": "Lu M, Williamson N, Mishra A, Michel CH, Kaminski CF, Tunnacliffe A, Kaminski Schierle GS",
+  "journal": "J. Biol. Chem.",
+  "volume": "294(5)",
+  "pages": "1478–1487",
+  "tags": [
+   "instrumentation",
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 90,
+  "year": 2019,
+  "title": "Live-cell super-resolution microscopy reveals a primary role for diffusion in polyglutamine-driven aggresome assembly",
+  "authors": "Lu M, Banetta L, Young LJ, Smith EJ, Bates GP, Zaccone A, Kaminski Schierle GS, Tunnacliffe A, Kaminski CF",
+  "journal": "J. Biol. Chem.",
+  "volume": "294(1)",
+  "pages": "257–268",
+  "tags": [
+   "instrumentation",
+   "neurodegeneration",
+   "superres"
+  ]
+ },
+ {
+  "n": 91,
+  "year": 2019,
+  "title": "Supercontinuum radiation in fluorescence microscopy and biomedical imaging applications",
+  "authors": "Poudel C, Kaminski CF",
+  "journal": "J. Opt. Soc. Am. B",
+  "volume": "36(2)",
+  "pages": "A139–A153",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 92,
+  "year": 2019,
+  "title": "A highly porous metal-organic framework system to deliver payloads for gene knockdown",
+  "authors": "Teplensky MH, Fantham M, Poudel C, Hockings C, Lu M, Guna A, Aragones-Anglada M, Moghadam PZ, Li P, Farha OK … Kaminski CF et al.",
+  "journal": "Chem",
+  "volume": "5(11)",
+  "pages": "2926–2941",
+  "tags": [
+   "materials"
+  ]
+ },
+ {
+  "n": 93,
+  "year": 2019,
+  "title": "Carbon dot-silica nanoparticle composites for ultralong lifetime phosphorescence imaging in tissue and cells at room temperature",
+  "authors": "Li W, Wu S, Xu X, Zhuang J, Zhang H, Zhang X, Hu C, Lei B, Kaminski CF, Liu Y",
+  "journal": "Chem. Mater.",
+  "volume": "31(23)",
+  "pages": "9887–9894",
+  "tags": [
+   "instrumentation",
+   "materials"
+  ]
+ },
+ {
+  "n": 94,
+  "year": 2018,
+  "title": "Structured illumination microscopy combined with machine learning enables the high throughput analysis and classification of virus structure",
+  "authors": "Laine RF, Goodfellow G, Young LJ, Travers J, Carroll D, Dibben O, Bright H, Kaminski CF",
+  "journal": "eLife",
+  "volume": "7",
+  "pages": "e40183",
+  "tags": [
+   "ai",
+   "instrumentation",
+   "sim",
+   "superres",
+   "virus"
+  ]
+ },
+ {
+  "n": 95,
+  "year": 2018,
+  "title": "FUS phase separation is modulated by a molecular chaperone and methylation of arginine cation-π interactions",
+  "authors": "Qamar S, Wang G, Randle SJ, Ruggeri FS, Varela JA, Lin JQ, Phillips EC, Miyashita A, Williams D, Ströhl F … Kaminski CF et al.",
+  "journal": "Cell",
+  "volume": "173(3)",
+  "pages": "720–734.e15",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 96,
+  "year": 2018,
+  "title": "Single particle trajectories reveal active endoplasmic reticulum luminal flow",
+  "authors": "Holcman D, Parutto P, Chambers JE, Fantham M, Young LJ, Marciniak SJ, Kaminski CF, Ron D, Avezov E",
+  "journal": "Nat. Cell Biol.",
+  "volume": "20(10)",
+  "pages": "1118–1125",
+  "tags": [
+   "organelles"
+  ]
+ },
+ {
+  "n": 97,
+  "year": 2018,
+  "title": "Probing the growth kinetics for the formation of uniform 1D block copolymer nanoparticles by living crystallization-driven self-assembly",
+  "authors": "Boott CE, Leitao EM, Hayward DW, Laine RF, Mahou P, Guerin G, Winnik MA, Richardson RM, Kaminski CF, Whittell GR et al.",
+  "journal": "ACS Nano",
+  "volume": "12(9)",
+  "pages": "8920–8933",
+  "tags": [
+   "materials"
+  ]
+ },
+ {
+  "n": 98,
+  "year": 2018,
+  "title": "Flat-field super-resolution localization microscopy with a low-cost refractive beam-shaping element",
+  "authors": "Rowlands CJ, Ströhl F, Vallejo Ramirez PP, Scherer KM, Kaminski CF",
+  "journal": "Sci. Rep.",
+  "volume": "8(1)",
+  "pages": "5630",
+  "tags": [
+   "instrumentation",
+   "storm",
+   "superres"
+  ]
+ },
+ {
+  "n": 99,
+  "year": 2018,
+  "title": "Computer-aided discovery of a metal–organic framework with superior oxygen uptake",
+  "authors": "Moghadam PZ, Islamoglu T, Goswami S, Exley J, Fantham M, Kaminski CF, Snurr RQ, Farha OK, Fairen-Jimenez D",
+  "journal": "Nat. Commun.",
+  "volume": "9(1)",
+  "pages": "1378",
+  "tags": [
+   "materials"
+  ]
+ },
+ {
+  "n": 100,
+  "year": 2018,
+  "title": "Different structural conformers of monomeric α-synuclein identified after lyophilizing and freezing",
+  "authors": "Stephens AD, Nespovitaya N, Zacharopoulou M, Kaminski CF, Phillips JJ, Kaminski Schierle GS",
+  "journal": "Anal. Chem.",
+  "volume": "90(11)",
+  "pages": "6975–6983",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 101,
+  "year": 2018,
+  "title": "Opal-like multicolor appearance of self-assembled photonic array",
+  "authors": "Arnon ZA, Pinotsi D, Schmidt M, Gilead S, Guterman T, Sadhanala A, Ahmad S, Levin A, Walther P, Kaminski CF et al.",
+  "journal": "ACS Appl. Mater. Interfaces",
+  "volume": "10(24)",
+  "pages": "20783–20789",
+  "tags": []
+ },
+ {
+  "n": 102,
+  "year": 2018,
+  "title": "C-terminal calcium binding of α-synuclein modulates synaptic vesicle interaction",
+  "authors": "Lautenschläger J, Stephens AD, Fusco G, Ströhl F, Curry N, Zacharopoulou M, Michel CH, Laine RF, Nespovitaya N, Fantham M, Pinotsi D, Zago W, Fraser P, Tandon A, St George-Hyslop P, Rees E, Phillips JJ, De Simone A, Kaminski CF, Kaminski Schierle GS",
+  "journal": "Nat. Commun.",
+  "volume": "9(1)",
+  "pages": "712",
+  "tags": [
+   "neurodegeneration",
+   "organoids"
+  ]
+ },
+ {
+  "n": 103,
+  "year": 2018,
+  "title": "Homographically generated light sheets for the microscopy of large specimens",
+  "authors": "Russell CT, Rees EJ, Kaminski CF",
+  "journal": "Opt. Lett.",
+  "volume": "43(4)",
+  "pages": "663–666",
+  "tags": [
+   "instrumentation",
+   "lightsheet"
+  ]
+ },
+ {
+  "n": 104,
+  "year": 2018,
+  "title": "Biophotonics of native silk fibrils",
+  "authors": "Shimanovich U, Pinotsi D, Shimanovich K, Yu N, Bolisetty S, Adamcik J, Mezzenga R, Charmet J, Vollrath F, Gazit E, Dobson CM, Kaminski Schierle GS, Holland C, Kaminski CF, Knowles TPJ",
+  "journal": "Macromol. Biosci.",
+  "volume": "18(4)",
+  "pages": "1700295",
+  "tags": [
+   "materials"
+  ]
+ },
+ {
+  "n": 105,
+  "year": 2018,
+  "title": "Total internal reflection fluorescence anisotropy imaging microscopy: setup, calibration, and data processing for protein polymerization measurements in living cells",
+  "authors": "Ströhl F, Wong HHW, Holt CE, Kaminski CF",
+  "journal": "Methods Appl. Fluoresc.",
+  "volume": "6(1)",
+  "pages": "014004",
+  "tags": [
+   "instrumentation",
+   "materials"
+  ]
+ },
+ {
+  "n": 106,
+  "year": 2017,
+  "title": "Imaging Aβ (1–42) fibril elongation reveals strongly polarised growth and growth incompetent states",
+  "authors": "Young LJ, Kaminski Schierle GS, Kaminski CF",
+  "journal": "Phys. Chem. Chem. Phys.",
+  "volume": "19",
+  "pages": "27987–27996",
+  "tags": [
+   "cold",
+   "instrumentation",
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 107,
+  "year": 2017,
+  "title": "Nanoscale click-reactive scaffolds from peptide self-assembly",
+  "authors": "Guttenplan APM, Young LJ, Matak-Vinkovic D, Kaminski CF, Knowles TPJ, Itzhaki LS",
+  "journal": "J. Nanobiotechnol.",
+  "volume": "15(1)",
+  "pages": "70",
+  "tags": [
+   "materials"
+  ]
+ },
+ {
+  "n": 108,
+  "year": 2017,
+  "title": "RNA Docking and Local Translation Regulate Site-Specific Axon Remodeling In Vivo",
+  "authors": "Wong HHW, Lin JQ, Ströhl F, Roque CG, Cioni JM, Cagnetta R, Turner-Bridger B, Laine RF, Harris WA, Kaminski CF, Holt CE",
+  "journal": "Neuron",
+  "volume": "95(4)",
+  "pages": "852–868.e8",
+  "tags": [
+   "organoids"
+  ]
+ },
+ {
+  "n": 109,
+  "year": 2017,
+  "title": "Speed limits of structured illumination microscopy",
+  "authors": "Ströhl F, Kaminski CF",
+  "journal": "Opt. Lett.",
+  "volume": "42(13)",
+  "pages": "2511–2514",
+  "tags": [
+   "instrumentation",
+   "sim",
+   "superres"
+  ]
+ },
+ {
+  "n": 110,
+  "year": 2017,
+  "title": "Temperature treatment of highly porous zirconium-containing metal–organic frameworks extends drug delivery release",
+  "authors": "Teplensky MH, Fantham M, Li P, Wang TC, Mehta JP, Young LJ, Moghadam PZ, Hupp JT, Farha OK, Kaminski CF, Fairen-Jimenez D",
+  "journal": "JACS",
+  "volume": "139(22)",
+  "pages": "7522–7532",
+  "tags": [
+   "materials"
+  ]
+ },
+ {
+  "n": 111,
+  "year": 2017,
+  "title": "Single Molecule Translation Imaging Visualizes the Dynamics of Local β-Actin Synthesis in Retinal Axons",
+  "authors": "Ströhl F, Lin JQ, Laine RF, Wong HHW, Urbančič V, Cagnetta R, Holt CE, Kaminski CF",
+  "journal": "Sci. Rep.",
+  "volume": "7(1)",
+  "pages": "709",
+  "tags": [
+   "instrumentation",
+   "organoids",
+   "storm"
+  ]
+ },
+ {
+  "n": 112,
+  "year": 2017,
+  "title": "Correlative STED and atomic force microscopy on live astrocytes reveals plasticity of cytoskeletal structure and membrane physical properties during polarized migration",
+  "authors": "Curry N, Ghézali G, Kaminski Schierle GS, Rouach N, Kaminski CF",
+  "journal": "Front. Cell. Neurosci.",
+  "volume": "11",
+  "pages": "104",
+  "tags": [
+   "cold",
+   "instrumentation",
+   "neurodegeneration",
+   "organelles",
+   "organoids",
+   "sted",
+   "superres"
+  ]
+ },
+ {
+  "n": 113,
+  "year": 2017,
+  "title": "TriPer, an optical probe tuned to the endoplasmic reticulum tracks changes in luminal H2O2",
+  "authors": "Pinho Melo E, Lopes C, Gollwitzer P, Lortz S, Lenzen S, Mehmeti I, Kaminski CF, Ron D, Avezov E",
+  "journal": "BMC Biol.",
+  "volume": "15(1)",
+  "pages": "24",
+  "tags": [
+   "instrumentation",
+   "organelles"
+  ]
+ },
+ {
+  "n": 114,
+  "year": 2017,
+  "title": "Secondary nucleation of monomers on fibril surface dominates α-synuclein aggregation and provides autocatalytic amyloid amplification",
+  "authors": "Gaspar R, Meisl G, Buell AK, Young L, Kaminski CF, Knowles TPJ, Sparr E, Linse S",
+  "journal": "Q. Rev. Biophys.",
+  "volume": "50",
+  "pages": "e6",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 115,
+  "year": 2017,
+  "title": "α-Synuclein–Regulator of Exocytosis, Endocytosis, or Both?",
+  "authors": "Lautenschläger J, Kaminski CF, Kaminski Schierle GS",
+  "journal": "Trends Cell Biol.",
+  "volume": "27(7)",
+  "pages": "468–479",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 116,
+  "year": 2017,
+  "title": "Super-resolution imaging of alpha-synuclein polymorphisms and their potential role in neurodegeneration",
+  "authors": "Nugent E, Kaminski CF, Kaminski Schierle GS",
+  "journal": "Integr. Biol.",
+  "volume": "9(3)",
+  "pages": "206–210",
+  "tags": [
+   "instrumentation",
+   "neurodegeneration",
+   "superres"
+  ]
+ },
+ {
+  "n": 117,
+  "year": 2017,
+  "title": "Quantitative affinity determination by fluorescence anisotropy measurements of individual nanoliter droplets",
+  "authors": "Gielen F, Butz M, Rees EJ, Erdelyi M, Moschetti T, Hyvönen M, Edel JB, Kaminski CF, Hollfelder F",
+  "journal": "Anal. Chem.",
+  "volume": "89(2)",
+  "pages": "1092–1101",
+  "tags": []
+ },
+ {
+  "n": 118,
+  "year": 2017,
+  "title": "A new online tool for visualization of volumetric data",
+  "authors": "Fantham M, Kaminski CF",
+  "journal": "Nat. Photonics",
+  "volume": "11",
+  "pages": "69",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 119,
+  "year": 2017,
+  "title": "Tomographic absorption spectroscopy for the study of gas dynamics and reactive flows",
+  "authors": "Cai W, Kaminski CF",
+  "journal": "Prog. Energy Combust. Sci.",
+  "volume": "59",
+  "pages": "1–31",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 120,
+  "year": 2017,
+  "title": "Investigating state restriction in fluorescent protein FRET using time-resolved fluorescence and anisotropy",
+  "authors": "Blacker TS, Chen W, Avezov E, Marsh RJ, Duchen MR, Kaminski CF, Bain AJ",
+  "journal": "J. Phys. Chem. C",
+  "volume": "121(3)",
+  "pages": "1507–1514",
+  "tags": [
+   "flim"
+  ]
+ },
+ {
+  "n": 121,
+  "year": 2017,
+  "title": "Heparin acts as a structural component of β-endorphin amyloid fibrils rather than a simple aggregation promoter",
+  "authors": "Nespovitaya N, Mahou P, Laine RF, Kaminski Schierle GS, Kaminski CF",
+  "journal": "Chem. Commun.",
+  "volume": "53(7)",
+  "pages": "1273–1276",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 122,
+  "year": 2017,
+  "title": "Fluorescence self-quenching from reporter dyes informs on the structural properties of amyloid clusters formed in vitro and in cells",
+  "authors": "Chen W, Young LJ, Lu M, Zaccone A, Ströhl F, Yu N, Kaminski Schierle GS, Kaminski CF",
+  "journal": "Nano Lett.",
+  "volume": "17(1)",
+  "pages": "143–149",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 123,
+  "year": 2016,
+  "title": "A guide to structured illumination TIRF microscopy at high speed with multiple colors",
+  "authors": "Young LJ, Ströhl F, Kaminski CF",
+  "journal": "J. Vis. Exp.",
+  "volume": "111",
+  "pages": "e53988",
+  "tags": [
+   "instrumentation",
+   "sim",
+   "superres"
+  ]
+ },
+ {
+  "n": 124,
+  "year": 2016,
+  "title": "Introduction to ‘Sensors in technology and nature’",
+  "authors": "Kaminski CF, da Cruz Vasconcellos F, Hadeler O",
+  "journal": "Interface Focus",
+  "volume": "6(4)",
+  "pages": "20160034",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 125,
+  "year": 2016,
+  "title": "De novo design of a biologically active amyloid",
+  "authors": "Gallardo R, Ramakers M, De Smet F, Claes F, Khodaparast L, Khodaparast L, Couceiro JR, Langenberg T, Siemons M, Nyström S, Young LJ, Laine RF, Young L, Radaelli E, Benilova I, Kumar M, Staes A, Desager M, Beerens M, Vandervoort P, Luttun A, Gevaert K, Bormans G, Dewerchin M, Van Eldere J, Carmeliet P, Vande Velde G, Verfaillie C, Kaminski CF, De Strooper B, Hammarström P, Nilsson KPR, Serpell L, Schymkowitz J, Rousseau F",
+  "journal": "Science",
+  "volume": "354(6313)",
+  "pages": "aah4949",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 126,
+  "year": 2016,
+  "title": "Structural basis of synaptic vesicle assembly promoted by α-synuclein",
+  "authors": "Fusco G, Pape T, Stephens AD, Mahou P, Costa AR, Kaminski CF, Kaminski Schierle GS, Vendruscolo M, Veglia G, Dobson CM, De Simone A",
+  "journal": "Nat. Commun.",
+  "volume": "7(1)",
+  "pages": "12563",
+  "tags": [
+   "neurodegeneration",
+   "organoids"
+  ]
+ },
+ {
+  "n": 127,
+  "year": 2016,
+  "title": "From single-molecule spectroscopy to super-resolution imaging of the neuron: a review",
+  "authors": "Laine RF, Kaminski Schierle GS, van de Linde S, Kaminski CF",
+  "journal": "Methods Appl. Fluoresc.",
+  "volume": "4",
+  "pages": "022004",
+  "tags": [
+   "instrumentation",
+   "organoids",
+   "sensing",
+   "storm",
+   "superres"
+  ]
+ },
+ {
+  "n": 128,
+  "year": 2016,
+  "title": "Probing amyloid protein aggregation with optical superresolution methods: from the test tube to models of disease",
+  "authors": "Kaminski CF, Kaminski Schierle GS",
+  "journal": "Neurophotonics",
+  "volume": "3(4)",
+  "pages": "041807",
+  "tags": [
+   "instrumentation",
+   "neurodegeneration",
+   "superres"
+  ]
+ },
+ {
+  "n": 129,
+  "year": 2016,
+  "title": "Frontiers in structured illumination microscopy",
+  "authors": "Ströhl F, Kaminski CF",
+  "journal": "Optica",
+  "volume": "3(6)",
+  "pages": "667–677",
+  "tags": [
+   "instrumentation",
+   "sim",
+   "superres"
+  ]
+ },
+ {
+  "n": 130,
+  "year": 2016,
+  "title": "Development of an open technology sensor suite for assisted living: a student-led research project",
+  "authors": "Manton JD, Hughes JAE, Bonner O, Amjad OA, Mair P, Miele I, Wang T, Levdik V, Hall RD, Baekelandt G, Vasconcellos FC, Hadeler O, Hutter T, Kaminski CF",
+  "journal": "Interface Focus",
+  "volume": "6(4)",
+  "pages": "20160018",
+  "tags": [
+   "sensing",
+   "sted",
+   "superres"
+  ]
+ },
+ {
+  "n": 131,
+  "year": 2016,
+  "title": "Nanoscopic insights into seeding mechanisms and toxicity of α-synuclein species in neurons",
+  "authors": "Pinotsi D, Michel CH, Buell AK, Laine RF, Mahou P, Dobson CM, Kaminski CF, Kaminski Schierle GS",
+  "journal": "PNAS",
+  "volume": "113(14)",
+  "pages": "3815–3819",
+  "tags": [
+   "neurodegeneration",
+   "organoids"
+  ]
+ },
+ {
+  "n": 132,
+  "year": 2016,
+  "title": "Proton transfer and structure-specific fluorescence in hydrogen bond-rich protein structures",
+  "authors": "Pinotsi D, Grisanti L, Mahou P, Gebauer R, Kaminski CF, Hassanali A, Kaminski Schierle GS",
+  "journal": "JACS",
+  "volume": "138(9)",
+  "pages": "3046–3057",
+  "tags": []
+ },
+ {
+  "n": 133,
+  "year": 2016,
+  "title": "HSV-1 glycoproteins are delivered to virus assembly sites through dynamin-dependent endocytosis",
+  "authors": "Albecka A, Laine RF, Janssen AFJ, Kaminski CF, Crump CM",
+  "journal": "Traffic",
+  "volume": "17(1)",
+  "pages": "21–39",
+  "tags": [
+   "virus"
+  ]
+ },
+ {
+  "n": 134,
+  "year": 2015,
+  "title": "ALS/FTD mutation-induced phase transition of FUS liquid droplets and reversible hydrogels into irreversible hydrogels impairs RNP granule function",
+  "authors": "Murakami T, Qamar S, Lin JQ, Kaminski Schierle GS, Rees E, Miyashita A, Costa AR, Dodd RB, Chan FTS, Michel CH … Kaminski CF et al.",
+  "journal": "Neuron",
+  "volume": "88(4)",
+  "pages": "678–690",
+  "tags": [
+   "materials",
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 135,
+  "year": 2015,
+  "title": "Ellipsoid localisation microscopy infers the size and order of protein layers in Bacillus spore coats",
+  "authors": "Manetsberger J, Manton JD, Erdelyi MJ, Lin H, Rees D, Christie G, Rees EJ",
+  "journal": "Biophys. J.",
+  "volume": "",
+  "pages": "",
+  "tags": [
+   "instrumentation",
+   "storm",
+   "superres"
+  ]
+ },
+ {
+  "n": 136,
+  "year": 2015,
+  "title": "In Situ Visualization of Block Copolymer Self-Assembly in Organic Media by Super-Resolution Fluorescence Microscopy",
+  "authors": "Boott CE, Laine RF, Mahou P, Finnegan JR, Leitao EM, Webb SED, Kaminski CF, Manners I",
+  "journal": "Chem. Eur. J.",
+  "volume": "21(51)",
+  "pages": "18539–18542",
+  "tags": [
+   "instrumentation",
+   "materials",
+   "superres"
+  ]
+ },
+ {
+  "n": 137,
+  "year": 2015,
+  "title": "Introduction for bioinspiration",
+  "authors": "Noble D, Kaminski CF",
+  "journal": "Interface Focus",
+  "volume": "5(4)",
+  "pages": "20150052",
+  "tags": []
+ },
+ {
+  "n": 138,
+  "year": 2015,
+  "title": "Super-resolution fluorescent methods: where next for super-resolution",
+  "authors": "Knight A, Kaminski CF, Sauer M",
+  "journal": "Methods Appl. Fluoresc.",
+  "volume": "3",
+  "pages": "030201",
+  "tags": [
+   "superres"
+  ]
+ },
+ {
+  "n": 139,
+  "year": 2015,
+  "title": "Fast and simple spectral FLIM for biochemical and medical imaging",
+  "authors": "Popleteeva M, Haas KT, Stoppa D, Pancheri L, Gasparini L, Kaminski CF, Cassidy LD, Venkitaraman AR, Esposito A",
+  "journal": "Opt. Express",
+  "volume": "23(18)",
+  "pages": "23511–23525",
+  "tags": [
+   "flim",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 140,
+  "year": 2015,
+  "title": "Two distinct β-sheet structures in Italian-mutant amyloid-beta fibrils: a potential link to different clinical phenotypes",
+  "authors": "Hubin E, Deroo S, Kaminski Schierle GS, Kaminski CF, Serpell L, Subramaniam V, van Nuland N, Broersen K, Raussens V, Sarroukh R",
+  "journal": "Cell. Mol. Life Sci.",
+  "volume": "",
+  "pages": "",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 141,
+  "year": 2015,
+  "title": "Visualizing electromagnetic fields at the nanoscale by single molecule localization",
+  "authors": "Steuwe C, Erdelyi M, Szekeres G, Csete M, Baumberg JJ, Mahajan S, Kaminski CF",
+  "journal": "Nano Lett.",
+  "volume": "15(5)",
+  "pages": "3217–3223",
+  "tags": [
+   "storm",
+   "superres"
+  ]
+ },
+ {
+  "n": 142,
+  "year": 2015,
+  "title": "Fast imaging of live organisms with sculpted light sheets",
+  "authors": "Chmielewski AK, Kyrsting A, Mahou P, Wayland MT, Muresan L, Evers JF, Kaminski CF",
+  "journal": "Sci. Rep.",
+  "volume": "5",
+  "pages": "9385",
+  "tags": [
+   "instrumentation",
+   "lightsheet"
+  ]
+ },
+ {
+  "n": 143,
+  "year": 2015,
+  "title": "CYK4 promotes antiparallel microtubule bundling by optimizing MKLP1 neck conformation",
+  "authors": "Davies T, Kodera N, Kaminski Schierle GS, Rees E, Erdelyi M, Kaminski CF, Ando T, Mishima M",
+  "journal": "PLoS Biol.",
+  "volume": "13(4)",
+  "pages": "e1002121",
+  "tags": [
+   "organelles"
+  ]
+ },
+ {
+  "n": 144,
+  "year": 2015,
+  "title": "A method to quantify FRET stoichiometry with phasor plot analysis and acceptor lifetime ingrowth",
+  "authors": "Chen W, Avezov E, Schlachter SC, Gielen F, Laine RF, Harding HP, Hollfelder F, Ron D, Kaminski CF",
+  "journal": "Biophys. J.",
+  "volume": "108(5)",
+  "pages": "999–1002",
+  "tags": [
+   "flim"
+  ]
+ },
+ {
+  "n": 145,
+  "year": 2015,
+  "title": "Structural analysis of herpes simplex virus by optical super-resolution imaging",
+  "authors": "Laine RF, Albecka A, van de Linde S, Rees EJ, Crump CM, Kaminski CF",
+  "journal": "Nat. Commun.",
+  "volume": "6",
+  "pages": "5980",
+  "tags": [
+   "instrumentation",
+   "superres",
+   "virus"
+  ]
+ },
+ {
+  "n": 146,
+  "year": 2015,
+  "title": "Retarded PDI diffusion and a reductive shift in poise of the calcium depleted endoplasmic reticulum",
+  "authors": "Avezov E, Konno T, Zyryanova A, Chen W, Laine RF, Crespillo-Casado A, Pinho Melo E, Ushioda R, Nagata K, Kaminski CF, Harding HP, Ron D",
+  "journal": "BMC Biol.",
+  "volume": "13(1)",
+  "pages": "2",
+  "tags": [
+   "organelles"
+  ]
+ },
+ {
+  "n": 147,
+  "year": 2015,
+  "title": "A joint Richardson—Lucy deconvolution algorithm for the reconstruction of multifocal structured illumination microscopy data",
+  "authors": "Ströhl F, Kaminski CF",
+  "journal": "Methods Appl. Fluoresc.",
+  "volume": "3(1)",
+  "pages": "014002",
+  "tags": [
+   "instrumentation",
+   "sim",
+   "superres"
+  ]
+ },
+ {
+  "n": 148,
+  "year": 2015,
+  "title": "A numerical investigation of high-resolution multispectral absorption tomography for flow thermometry",
+  "authors": "Cai W, Kaminski CF",
+  "journal": "Appl. Phys. B",
+  "volume": "119(1)",
+  "pages": "29–35",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 149,
+  "year": 2014,
+  "title": "Analyzing receptor assemblies in the cell membrane using fluorescence anisotropy imaging with TIRF microscopy",
+  "authors": "Erdelyi M, Simon J, Barnard EA, Kaminski CF",
+  "journal": "PLoS One",
+  "volume": "9(6)",
+  "pages": "e100526",
+  "tags": [
+   "instrumentation",
+   "organelles"
+  ]
+ },
+ {
+  "n": 150,
+  "year": 2014,
+  "title": "Highly potent soluble amyloid-β seeds in human Alzheimer brain but not cerebrospinal fluid",
+  "authors": "Fritschi SK, Langer F, Kaeser SA, Maia LF, Portelius E, Pinotsi D, Kaminski CF, Winkler DT, Maetzler W, Keyvani K, Spitzer P, Wiltfang J, Kaminski Schierle GS, Zetterberg H, Staufenbiel M, Jucker M",
+  "journal": "Brain",
+  "volume": "137(11)",
+  "pages": "2909–2915",
+  "tags": [
+   "neurodegeneration",
+   "organoids"
+  ]
+ },
+ {
+  "n": 151,
+  "year": 2014,
+  "title": "Direct Observations of Amyloid β Self-Assembly in Live Cells Provide Insights into Differences in the Kinetics of Aβ (1–40) and Aβ (1–42) Aggregation",
+  "authors": "Esbjörner EK, Chan F, Rees E, Erdelyi M, Luheshi LM, Bertoncini CW, Kaminski CF, Dobson CM, Kaminski Schierle GS",
+  "journal": "Chem. Biol.",
+  "volume": "21(6)",
+  "pages": "732–742",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 152,
+  "year": 2014,
+  "title": "Ultra-high repetition rate absorption spectroscopy with low noise supercontinuum radiation generated in an all-normal dispersion fibre",
+  "authors": "Dupont S, Qu Z, Kiwanuka SS, Hooper LE, Knight JC, Keiding SR, Kaminski CF",
+  "journal": "Laser Phys. Lett.",
+  "volume": "11(7)",
+  "pages": "075601",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 153,
+  "year": 2014,
+  "title": "Multiplexed absorption tomography with calibration-free wavelength modulation spectroscopy",
+  "authors": "Cai W, Kaminski CF",
+  "journal": "Appl. Phys. Lett.",
+  "volume": "104(15)",
+  "pages": "154106",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 154,
+  "year": 2014,
+  "title": "TestSTORM: Simulator for optimizing sample labeling and image acquisition in localization based super-resolution microscopy",
+  "authors": "Sinkó J, Kákonyi R, Rees E, Metcalf D, Knight AE, Kaminski CF, Szabó G, Erdélyi M",
+  "journal": "Biomed. Opt. Express",
+  "volume": "5(3)",
+  "pages": "778–787",
+  "tags": [
+   "instrumentation",
+   "superres"
+  ]
+ },
+ {
+  "n": 155,
+  "year": 2014,
+  "title": "Extracellular monomeric tau protein is sufficient to initiate the spread of tau protein pathology",
+  "authors": "Michel CH, Kumar S, Pinotsi D, Tunnacliffe A, St George-Hyslop P, Mandelkow E, Mandelkow EM, Kaminski CF, Kaminski Schierle GS",
+  "journal": "J. Biol. Chem.",
+  "volume": "289(2)",
+  "pages": "956–967",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 156,
+  "year": 2014,
+  "title": "A tomographic technique for the simultaneous imaging of temperature, chemical species, and pressure in reactive flows using absorption spectroscopy with frequency-agile lasers",
+  "authors": "Cai W, Kaminski CF",
+  "journal": "Appl. Phys. Lett.",
+  "volume": "104(3)",
+  "pages": "034101",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 157,
+  "year": 2014,
+  "title": "Direct observation of heterogeneous amyloid fibril growth kinetics via two-color super-resolution microscopy",
+  "authors": "Pinotsi D, Buell AK, Galvagnion C, Dobson CM, Kaminski Schierle GS, Kaminski CF",
+  "journal": "Nano Lett.",
+  "volume": "14(1)",
+  "pages": "339–345",
+  "tags": [
+   "instrumentation",
+   "neurodegeneration",
+   "superres"
+  ]
+ },
+ {
+  "n": 158,
+  "year": 2013,
+  "title": "Lifetime imaging of a fluorescent protein sensor reveals surprising stability of ER thiol redox",
+  "authors": "Avezov E, Cross BCS, Kaminski Schierle GS, Winters M, Harding HP, Pinho Melo E, Kaminski CF, Ron D",
+  "journal": "J. Cell Biol.",
+  "volume": "201(2)",
+  "pages": "337–349",
+  "tags": [
+   "flim",
+   "instrumentation",
+   "neurodegeneration",
+   "sensing"
+  ]
+ },
+ {
+  "n": 159,
+  "year": 2013,
+  "title": "Monodisperse water-in-oil-in-water (W/O/W) double emulsion droplets as uniform compartments for high-throughput analysis via flow cytometry",
+  "authors": "Yan J, Bauer WAC, Fischlechner M, Hollfelder F, Kaminski CF, Huck WTS",
+  "journal": "Micromachines",
+  "volume": "4(4)",
+  "pages": "402–413",
+  "tags": []
+ },
+ {
+  "n": 160,
+  "year": 2013,
+  "title": "High sensitivity liquid phase measurements using broadband cavity enhanced absorption spectroscopy (BBCEAS) featuring a low cost webcam based prism spectrometer",
+  "authors": "Qu Z, Engström J, Wong D, Islam M, Kaminski CF",
+  "journal": "Analyst",
+  "volume": "138(21)",
+  "pages": "6372–6379",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 161,
+  "year": 2013,
+  "title": "A cancer-associated BRCA2 mutation reveals masked nuclear export signals controlling localization",
+  "authors": "Jeyasekharan AD, Liu Y, Hattori H, Pisupati V, Jonsdottir AB, Rajendra E, Lee M, Sundaramoorthy E, Schlachter S, Kaminski CF, Rosenfeld Y, Sato K, Savill J, Ayoub N, Venkitaraman AR",
+  "journal": "Nat. Struct. Mol. Biol.",
+  "volume": "20(10)",
+  "pages": "1191–1198",
+  "tags": [
+   "cancer",
+   "neurodegeneration",
+   "organelles",
+   "superres"
+  ]
+ },
+ {
+  "n": 162,
+  "year": 2013,
+  "title": "Correcting chromatic offset in multicolor super-resolution localization microscopy",
+  "authors": "Erdelyi M, Rees E, Metcalf D, Kaminski Schierle GS, Dudas L, Sinko J, Knight AE, Kaminski CF",
+  "journal": "Opt. Express",
+  "volume": "21(9)",
+  "pages": "10978–10988",
+  "tags": [
+   "instrumentation",
+   "storm",
+   "superres"
+  ]
+ },
+ {
+  "n": 163,
+  "year": 2013,
+  "title": "Elements of image processing in localization microscopy",
+  "authors": "Rees EJ, Erdelyi M, Kaminski Schierle GS, Knight A, Kaminski CF",
+  "journal": "J. Opt.",
+  "volume": "15(9)",
+  "pages": "094012",
+  "tags": [
+   "instrumentation",
+   "storm",
+   "superres"
+  ]
+ },
+ {
+  "n": 164,
+  "year": 2013,
+  "title": "MBNL1 and PTB cooperate to repress splicing of Tpm1 exon 3",
+  "authors": "Gooding C, Edge C, Lorenz M, Coelho MB, Winters M, Kaminski CF, Cherny D, Eperon IC, Smith CWJ",
+  "journal": "Nucleic Acids Res.",
+  "volume": "41(9)",
+  "pages": "4765–4782",
+  "tags": []
+ },
+ {
+  "n": 165,
+  "year": 2013,
+  "title": "A label-free, quantitative assay of amyloid fibril growth based on intrinsic fluorescence",
+  "authors": "Pinotsi D, Buell AK, Dobson CM, Kaminski Schierle GS, Kaminski CF",
+  "journal": "ChemBioChem",
+  "volume": "14(7)",
+  "pages": "846–850",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 166,
+  "year": 2013,
+  "title": "Protein amyloids develop an intrinsic fluorescence signature during aggregation",
+  "authors": "Chan FTS, Kaminski Schierle GS, Kumita JR, Bertoncini CW, Dobson CM, Kaminski CF",
+  "journal": "Analyst",
+  "volume": "138(7)",
+  "pages": "2156–2162",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 167,
+  "year": 2013,
+  "title": "Temperature response of an acoustically forced turbulent lean premixed flame: A quantitative experimental determination",
+  "authors": "Chrystie RSM, Burns IS, Kaminski CF",
+  "journal": "Combust. Sci. Technol.",
+  "volume": "185(1)",
+  "pages": "180–199",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 168,
+  "year": 2012,
+  "title": "Blind assessment of localisation microscope image resolution",
+  "authors": "Rees EJ, Erdelyi M, Pinotsi D, Knight A, Metcalf D, Kaminski CF",
+  "journal": "Opt. Nanoscopy",
+  "volume": "1(1)",
+  "pages": "12",
+  "tags": [
+   "instrumentation",
+   "superres"
+  ]
+ },
+ {
+  "n": 169,
+  "year": 2012,
+  "title": "Analysis of the native structure, stability and aggregation of biotinylated human lysozyme",
+  "authors": "Ahn M, De Genst E, Kaminski Schierle GS, Erdelyi M, Kaminski CF, Dobson CM, Kumita JR",
+  "journal": "PLoS One",
+  "volume": "7(11)",
+  "pages": "e50192",
+  "tags": [
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 170,
+  "year": 2012,
+  "title": "Development of broadband cavity ring-down spectroscopy for biomedical diagnostics of liquid analytes",
+  "authors": "Kiwanuka SS, Laurila TK, Frank JH, Esposito A, Blomberg von der Geest K, Pancheri L, Stoppa D, Kaminski CF",
+  "journal": "Anal. Chem.",
+  "volume": "84(13)",
+  "pages": "5489–5493",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 171,
+  "year": 2012,
+  "title": "Periodic interactions between solitons and dispersive waves during the generation of non-coherent supercontinuum radiation",
+  "authors": "Liu C, Rees EJ, Laurila T, Jian S, Kaminski CF",
+  "journal": "Opt. Express",
+  "volume": "20(6)",
+  "pages": "6316–6324",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 172,
+  "year": 2012,
+  "title": "ALS mutations in FUS cause neuronal dysfunction and death in Caenorhabditis elegans by a dominant gain-of-function mechanism",
+  "authors": "Murakami T, Yang SP, Xie L, Kawano T, Fu D, Mukai A, Bohm C, Chen F, Robertson J, Suzuki H, Tartaglia GG, Vendruscolo M, Kaminski Schierle GS, Chan FTS, Moloney A, Crowther D, Kaminski CF, Zhen M, St George-Hyslop P",
+  "journal": "Hum. Mol. Genet.",
+  "volume": "21(1)",
+  "pages": "1–9",
+  "tags": [
+   "neurodegeneration",
+   "organoids"
+  ]
+ },
+ {
+  "n": 173,
+  "year": 2012,
+  "title": "Intrinsically disordered proteins as molecular shields",
+  "authors": "Chakrabortee S, Tripathi R, Watson M, Kaminski Schierle GS, Kurniawan DP, Kaminski CF, Wise MJ, Tunnacliffe A",
+  "journal": "Mol. BioSyst.",
+  "volume": "8(1)",
+  "pages": "210–219",
+  "tags": []
+ },
+ {
+  "n": 174,
+  "year": 2011,
+  "title": "Experimental research on supercontinuum generation from nanosecond pulse and conventional single mode fiber",
+  "authors": "Liu C, Rees E, Laurila T, Jian S, Kaminski CF",
+  "journal": "Chin. J. Lasers",
+  "volume": "38(7)",
+  "pages": "0705003",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 175,
+  "year": 2011,
+  "title": "Surface enhanced coherent anti-Stokes Raman scattering on nanostructured gold surfaces",
+  "authors": "Steuwe C, Kaminski CF, Baumberg JJ, Mahajan S",
+  "journal": "Nano Lett.",
+  "volume": "11(12)",
+  "pages": "5339–5343",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 176,
+  "year": 2011,
+  "title": "Diode laser induced fluorescence for gas-phase diagnostics",
+  "authors": "Burns IS, Kaminski CF",
+  "journal": "Z. Phys. Chem.",
+  "volume": "225(11-12)",
+  "pages": "1343–1366",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 177,
+  "year": 2011,
+  "title": "In situ measurements of the formation and morphology of intracellular β-amyloid fibrils by super-resolution fluorescence imaging",
+  "authors": "Kaminski Schierle GS, van de Linde S, Erdelyi M, Esbjörner EK, Klein T, Rees E, Bertoncini CW, Dobson CM, Sauer M, Kaminski CF",
+  "journal": "JACS",
+  "volume": "133(33)",
+  "pages": "12902–12905",
+  "tags": [
+   "instrumentation",
+   "neurodegeneration",
+   "superres"
+  ]
+ },
+ {
+  "n": 178,
+  "year": 2011,
+  "title": "Optical detection of the anesthetic agent propofol in the gas phase",
+  "authors": "Laurila T, Sorvajarvi T, Saarela J, Toivonen J, Wheeler DW, Ciaffoni L, Ritchie GAD, Kaminski CF",
+  "journal": "Anal. Chem.",
+  "volume": "83(10)",
+  "pages": "3963–3967",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 179,
+  "year": 2011,
+  "title": "The metathetic degradation of polyisoprene and polybutadiene in block copolymers using Grubbs second generation catalyst",
+  "authors": "Sedransk KL, Kaminski CF, Hutchings LR, Moggridge GD",
+  "journal": "Polym. Degrad. Stab.",
+  "volume": "96(6)",
+  "pages": "1074–1080",
+  "tags": [
+   "materials"
+  ]
+ },
+ {
+  "n": 180,
+  "year": 2011,
+  "title": "Theodor Förster: A Giant of Modern Photochemistry",
+  "authors": "Kaminski CF, Sackmann E, Schulten K",
+  "journal": "ChemPhysChem",
+  "volume": "12(3)",
+  "pages": "423–424",
+  "tags": []
+ },
+ {
+  "n": 181,
+  "year": 2011,
+  "title": "Design and application of a confocal microscope for spectrally resolved anisotropy imaging",
+  "authors": "Esposito A, Bader AN, Schlachter SC, van den Heuvel DJ, Kaminski Schierle GS, Venkitaraman AR, Kaminski CF, Gerritsen HC",
+  "journal": "Opt. Express",
+  "volume": "19(3)",
+  "pages": "2546–2555",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 182,
+  "year": 2011,
+  "title": "A calibration method for broad-bandwidth cavity enhanced absorption spectroscopy performed with supercontinuum radiation",
+  "authors": "Laurila T, Burns IS, Hult J, Miller JH, Kaminski CF",
+  "journal": "Appl. Phys. B",
+  "volume": "102(2)",
+  "pages": "271–278",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 183,
+  "year": 2011,
+  "title": "A FRET sensor for non-invasive imaging of amyloid formation in vivo",
+  "authors": "Kaminski Schierle GS, Bertoncini CW, Chan FTS, van der Goot AT, Schwedler S, Skepper J, Schlachter S, van Ham T, Esposito A, Kumita JR, Nollen EAA, Dobson CM, Kaminski CF",
+  "journal": "ChemPhysChem",
+  "volume": "12(3)",
+  "pages": "673–680",
+  "tags": [
+   "flim",
+   "instrumentation",
+   "neurodegeneration",
+   "sensing"
+  ]
+ },
+ {
+  "n": 184,
+  "year": 2011,
+  "title": "HomoFRET fluorescence anisotropy imaging as a tool to study molecular self-assembly in live cells",
+  "authors": "Chan FTS, Kaminski CF, Kaminski Schierle GS",
+  "journal": "ChemPhysChem",
+  "volume": "12(3)",
+  "pages": "500–509",
+  "tags": [
+   "flim",
+   "instrumentation",
+   "materials"
+  ]
+ },
+ {
+  "n": 185,
+  "year": 2011,
+  "title": "X-ray microanalysis investigation of the changes in Na, K, and hemoglobin concentration in Plasmodium falciparum-infected red blood cells",
+  "authors": "Mauritz JMA, Seear R, Esposito A, Kaminski CF, Skepper JN, Warley A, Lew VL, Tiffert T",
+  "journal": "Biophys. J.",
+  "volume": "100(6)",
+  "pages": "1438–1445",
+  "tags": [
+   "virus"
+  ]
+ },
+ {
+  "n": 186,
+  "year": 2011,
+  "title": "A method for performing high accuracy temperature measurements in low-pressure sooting flames using two-line atomic fluorescence",
+  "authors": "Burns IS, Mercier X, Wartel M, Chrystie RSM, Hult J, Kaminski CF",
+  "journal": "Proc. Combust. Inst.",
+  "volume": "33(1)",
+  "pages": "799–806",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 187,
+  "year": 2011,
+  "title": "Comparison of 2D and 3D density-weighted displacement speed statistics and implications for laser based measurements of flame displacement speed using direct numerical simulation data",
+  "authors": "Chakraborty N, Hartung G, Katragadda M, Kaminski CF",
+  "journal": "Combust. Flame",
+  "volume": "158(7)",
+  "pages": "1372–1390",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 188,
+  "year": 2010,
+  "title": "Hydrogen ion dynamics in human red blood cells",
+  "authors": "Swietach P, Tiffert T, Mauritz JMA, Seear R, Esposito A, Kaminski CF, Lew VL, Vaughan-Jones RD",
+  "journal": "J. Physiol.",
+  "volume": "588(24)",
+  "pages": "4995–5014",
+  "tags": []
+ },
+ {
+  "n": 189,
+  "year": 2010,
+  "title": "Predicting supercontinuum pulse collisions with simulations exhibiting temporal aliasing",
+  "authors": "Liu C, Rees EJ, Laurila T, Jian S, Kaminski CF",
+  "journal": "Opt. Lett.",
+  "volume": "35(24)",
+  "pages": "4145–4147",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 190,
+  "year": 2010,
+  "title": "An adaptive filter for studying the life cycle of optical rogue waves",
+  "authors": "Liu C, Rees EJ, Laurila T, Jian S, Kaminski CF",
+  "journal": "Opt. Express",
+  "volume": "18(25)",
+  "pages": "26113–26122",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 191,
+  "year": 2010,
+  "title": "Catalytic and chaperone-like functions in an intrinsically disordered protein associated with desiccation tolerance",
+  "authors": "Chakrabortee S, Meersman F, Kaminski Schierle GS, Bertoncini CW, McGee B, Kaminski CF, Tunnacliffe A",
+  "journal": "PNAS",
+  "volume": "107(37)",
+  "pages": "16084–16089",
+  "tags": []
+ },
+ {
+  "n": 192,
+  "year": 2010,
+  "title": "Sensitive method for the kinetic measurement of trace species in liquids using cavity enhanced absorption spectroscopy with broad bandwidth supercontinuum radiation",
+  "authors": "Kiwanuka SS, Laurila T, Kaminski CF",
+  "journal": "Anal. Chem.",
+  "volume": "82(17)",
+  "pages": "7498–7501",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 193,
+  "year": 2010,
+  "title": "Biophotonic techniques for the study of malaria-infected red blood cells",
+  "authors": "Mauritz JMA, Esposito A, Tiffert T, Skepper JN, Warley A, Yoon YZ, Cicuta P, Lew VL, Guck JR, Kaminski CF",
+  "journal": "Med. Biol. Eng. Comput.",
+  "volume": "48(10)",
+  "pages": "1055–1063",
+  "tags": [
+   "virus"
+  ]
+ },
+ {
+  "n": 194,
+  "year": 2010,
+  "title": "Detection of Plasmodium falciparum-infected red blood cells by optical stretching",
+  "authors": "Mauritz JMA, Tiffert T, Seear R, Lautenschläger F, Esposito A, Lew VL, Guck J, Kaminski CF",
+  "journal": "J. Biomed. Opt.",
+  "volume": "15(3)",
+  "pages": "030517",
+  "tags": [
+   "instrumentation",
+   "virus"
+  ]
+ },
+ {
+  "n": 195,
+  "year": 2010,
+  "title": "Quantitative imaging of human red blood cells infected with Plasmodium falciparum",
+  "authors": "Esposito A, Choimet JB, Skepper JN, Mauritz JMA, Lew VL, Kaminski CF, Tiffert T",
+  "journal": "Biophys. J.",
+  "volume": "99(3)",
+  "pages": "953–960",
+  "tags": [
+   "instrumentation",
+   "virus"
+  ]
+ },
+ {
+  "n": 196,
+  "year": 2010,
+  "title": "Rotaviruses associate with cellular lipid droplet components to replicate in viroplasms, and compounds disrupting or blocking lipid droplets inhibit viroplasm formation and viral replication",
+  "authors": "Cheung W, Gill M, Esposito A, Kaminski CF, Courousse N, Chwetzoff S, Trugnan G, Keshavan N, Lever A, Desselberger U",
+  "journal": "J. Virol.",
+  "volume": "84(13)",
+  "pages": "6782–6798",
+  "tags": [
+   "virus"
+  ]
+ },
+ {
+  "n": 197,
+  "year": 2010,
+  "title": "Towards multiparametric fluorescent imaging of amyloid formation: studies of a YFP model of α-synuclein aggregation",
+  "authors": "van Ham TJ, Esposito A, Kumita JR, Hsu STD, Kaminski Schierle GS, Kaminski CF, Dobson CM, Nollen EAA, Bertoncini CW",
+  "journal": "J. Mol. Biol.",
+  "volume": "395(3)",
+  "pages": "627–642",
+  "tags": [
+   "instrumentation",
+   "neurodegeneration"
+  ]
+ },
+ {
+  "n": 198,
+  "year": 2010,
+  "title": "Following interfacial kinetics in real time using broadband evanescent wave cavity-enhanced absorption spectroscopy: a comparison of light-emitting diodes and supercontinuum sources",
+  "authors": "van der Sneppen L, Hancock G, Kaminski CF, Laurila T, Mackenzie SR, Neil SRT, Peverall R, Ritchie GAD, Schnippering M, Unwin PR",
+  "journal": "Analyst",
+  "volume": "135(1)",
+  "pages": "133–139",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 199,
+  "year": 2010,
+  "title": "Imaging pharmaceutical tablets with optical coherence tomography",
+  "authors": "Mauritz JMA, Morrisby RS, Hutton RS, Legge CH, Kaminski CF",
+  "journal": "J. Pharm. Sci.",
+  "volume": "99(1)",
+  "pages": "385–391",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 200,
+  "year": 2009,
+  "title": "Cavity Enhanced Spectroscopy of High-Temperature H2O in the Near-Infrared Using a Supercontinuum Light Source",
+  "authors": "Watt RS, Laurila T, Kaminski CF, Hult J",
+  "journal": "Appl. Spectrosc.",
+  "volume": "63(12)",
+  "pages": "1389–1395",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 201,
+  "year": 2009,
+  "title": "ϕ2-FLIM: a technique for alias-free frequency domain fluorescence lifetime imaging",
+  "authors": "Elder AD, Kaminski CF, Frank JH",
+  "journal": "Opt. Express",
+  "volume": "17(25)",
+  "pages": "23181–23203",
+  "tags": [
+   "flim",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 202,
+  "year": 2009,
+  "title": "A method to unmix multiple fluorophores in microscopy images with minimal a priori information",
+  "authors": "Schlachter S, Schwedler S, Esposito A, Kaminski Schierle GS, Moggridge GD, Kaminski CF",
+  "journal": "Opt. Express",
+  "volume": "17(25)",
+  "pages": "22747–22760",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 203,
+  "year": 2009,
+  "title": "Solitary Pulse Generation by Backward Raman Scattering in H2-Filled Photonic Crystal Fibers",
+  "authors": "Abdolvand A, Nazarkin A, Chugreev AV, Kaminski CF, Russell PStJ",
+  "journal": "Phys. Rev. Lett.",
+  "volume": "103(18)",
+  "pages": "183902",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 204,
+  "year": 2009,
+  "title": "Flame front tracking in turbulent lean premixed flames using stereo PIV and time-sequenced planar LIF of OH",
+  "authors": "Hartung G, Hult J, Balachandran R, Mackley MR, Kaminski CF",
+  "journal": "Appl. Phys. B",
+  "volume": "96(4)",
+  "pages": "843–862",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 205,
+  "year": 2009,
+  "title": "High-repetition-rate combustion thermometry with two-line atomic fluorescence excited by diode lasers",
+  "authors": "Chrystie RSM, Burns IS, Hult J, Kaminski CF",
+  "journal": "Opt. Lett.",
+  "volume": "34(16)",
+  "pages": "2492–2494",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 206,
+  "year": 2009,
+  "title": "Laser diagnostic investigation of the bubble eruption patterns in the freeboard of fluidized beds: simultaneous acetone PLIF and stereoscopic PIV measurements",
+  "authors": "Müller CR, Hartung G, Hult J, Dennis JS, Kaminski CF",
+  "journal": "AIChE J.",
+  "volume": "55(6)",
+  "pages": "1369–1382",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 207,
+  "year": 2009,
+  "title": "The homeostasis of Plasmodium falciparum-infected red blood cells",
+  "authors": "Mauritz JMA, Esposito A, Ginsburg H, Kaminski CF, Tiffert T, Lew VL",
+  "journal": "PLoS Comput. Biol.",
+  "volume": "5(4)",
+  "pages": "e1000339",
+  "tags": [
+   "virus"
+  ]
+ },
+ {
+  "n": 208,
+  "year": 2009,
+  "title": "mhFLIM: resolution of heterogeneous fluorescence decays in widefield lifetime microscopy",
+  "authors": "Schlachter S, Elder AD, Esposito A, Kaminski Schierle GS, Frank JH, van Geest LK, Kaminski CF",
+  "journal": "Opt. Express",
+  "volume": "17(3)",
+  "pages": "1557–1570",
+  "tags": [
+   "flim",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 209,
+  "year": 2009,
+  "title": "Quantitative fluorescence microscopy",
+  "authors": "Kaminski CF",
+  "journal": "J. R. Soc. Interface",
+  "volume": "6(suppl_1)",
+  "pages": "S1–S2",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 210,
+  "year": 2009,
+  "title": "A quantitative protocol for dynamic measurements of protein interactions by Förster resonance energy transfer-sensitized fluorescence emission",
+  "authors": "Elder AD, Domin A, Kaminski Schierle GS, Lindon C, Pines J, Esposito A, Kaminski CF",
+  "journal": "J. R. Soc. Interface",
+  "volume": "6(suppl_1)",
+  "pages": "S59–S81",
+  "tags": []
+ },
+ {
+  "n": 211,
+  "year": 2009,
+  "title": "Temperature response of turbulent premixed flames to inlet velocity oscillations",
+  "authors": "Ayoola B, Hartung G, Armitage CA, Hult J, Cant RS, Kaminski CF",
+  "journal": "Exp. Fluids",
+  "volume": "46(1)",
+  "pages": "27–41",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 212,
+  "year": 2008,
+  "title": "FRET imaging of hemoglobin concentration in Plasmodium falciparum-infected red cells",
+  "authors": "Esposito A, Tiffert T, Mauritz JMA, Schlachter S, Bannister LH, Kaminski CF, Lew VL",
+  "journal": "PLoS One",
+  "volume": "3(11)",
+  "pages": "e3780",
+  "tags": [
+   "flim",
+   "instrumentation",
+   "virus"
+  ]
+ },
+ {
+  "n": 213,
+  "year": 2008,
+  "title": "Dynamic control of higher-order modes in hollow-core photonic crystal fibers",
+  "authors": "Euser TG, Whyte G, Scharrer M, Chen JSY, Abdolvand A, Nold J, Kaminski CF, Russell PStJ",
+  "journal": "Opt. Express",
+  "volume": "16(22)",
+  "pages": "17972–17981",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 214,
+  "year": 2008,
+  "title": "Diode laser atomic fluorescence temperature measurements in low-pressure flames",
+  "authors": "Burns IS, Lamoureux N, Kaminski CF, Hult J, Desgroux P",
+  "journal": "Appl. Phys. B",
+  "volume": "93(4)",
+  "pages": "907–914",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 215,
+  "year": 2008,
+  "title": "Direct visualization of reversible switching of micropatterned polyelectrolyte brushes on gold surfaces using laser scanning confocal microscopy",
+  "authors": "Dai X, Zhou F, Khan N, Huck WTS, Kaminski CF",
+  "journal": "Langmuir",
+  "volume": "24(22)",
+  "pages": "13182–13185",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 216,
+  "year": 2008,
+  "title": "On the improvement of two-dimensional curvature computation and its application to turbulent premixed flame correlations",
+  "authors": "Chrystie RSM, Burns IS, Hult J, Kaminski CF",
+  "journal": "Meas. Sci. Technol.",
+  "volume": "19(12)",
+  "pages": "125503",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 217,
+  "year": 2008,
+  "title": "Evanescent wave broadband cavity enhanced absorption spectroscopy using supercontinuum radiation: A new probe of electrochemical processes",
+  "authors": "Schnippering M, Unwin PR, Hult J, Laurila T, Kaminski CF, Langridge JM, Jones RL, Mazurenka M, Mackenzie SR",
+  "journal": "Electrochem. Commun.",
+  "volume": "10(12)",
+  "pages": "1827–1830",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 218,
+  "year": 2008,
+  "title": "Supercontinuum radiation for applications in chemical sensing and microscopy",
+  "authors": "Kaminski CF, Watt RS, Elder AD, Frank JH, Hult J",
+  "journal": "Appl. Phys. B",
+  "volume": "92(3)",
+  "pages": "367–378",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 219,
+  "year": 2008,
+  "title": "Spectrally resolved confocal fluorescence microscopy with supercontinuum laser",
+  "authors": "Schlachter S, Elder A, Frank J, Grudinin A, Kaminski CF",
+  "journal": "Microsc. Anal.",
+  "volume": "125",
+  "pages": "11",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 220,
+  "year": 2008,
+  "title": "Laser diagnostic investigation of the bubble eruption patterns in the freeboard of fluidized beds. 1. Optimization of Acetone planar laser induced fluorescence measurements",
+  "authors": "Hartung G, Müller CR, Hult J, Dennis JS, Kaminski CF",
+  "journal": "Ind. Eng. Chem. Res.",
+  "volume": "47(15)",
+  "pages": "5686–5697",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 221,
+  "year": 2008,
+  "title": "Cavity enhanced absorption spectroscopy of multiple trace gas species using a supercontinuum radiation source",
+  "authors": "Langridge JM, Laurila T, Watt RS, Jones RL, Kaminski CF, Hult J",
+  "journal": "Opt. Express",
+  "volume": "16(14)",
+  "pages": "10178–10188",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 222,
+  "year": 2008,
+  "title": "Effect of heat release on turbulence and scalar-turbulence interaction in premixed combustion",
+  "authors": "Hartung G, Hult J, Kaminski CF, Rogerson JW, Swaminathan N",
+  "journal": "Phys. Fluids",
+  "volume": "20(3)",
+  "pages": "035110",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 223,
+  "year": 2008,
+  "title": "From microdroplets to microfluidics: selective emulsion separation in microfluidic devices",
+  "authors": "Fidalgo LM, Whyte G, Bratton D, Kaminski CF, Abell C, Huck WTS",
+  "journal": "Angew. Chem. Int. Ed.",
+  "volume": "47(11)",
+  "pages": "2042–2045",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 224,
+  "year": 2008,
+  "title": "Fluorescence intensity and lifetime imaging of free and micellar-encapsulated doxorubicin in living cells",
+  "authors": "Dai X, Yue Z, Eccleston ME, Swartling J, Slater NKH, Kaminski CF",
+  "journal": "Nanomedicine",
+  "volume": "4(1)",
+  "pages": "49–56",
+  "tags": [
+   "flim",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 225,
+  "year": 2008,
+  "title": "Theoretical investigation of the photon efficiency in frequency-domain fluorescence lifetime imaging microscopy",
+  "authors": "Elder A, Schlachter S, Kaminski CF",
+  "journal": "J. Opt. Soc. Am. A",
+  "volume": "25(2)",
+  "pages": "452–462",
+  "tags": [
+   "flim",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 226,
+  "year": 2008,
+  "title": "Generation of supercontinuum radiation in conventional single-mode fibre and its application to broadband absorption spectroscopy",
+  "authors": "Watt RS, Kaminski CF, Hult J",
+  "journal": "Appl. Phys. B",
+  "volume": "90(1)",
+  "pages": "47–53",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 227,
+  "year": 2007,
+  "title": "A thermometry technique based on atomic lineshapes using diode laser LIF in flames",
+  "authors": "Burns IS, Hult J, Hartung G, Kaminski CF",
+  "journal": "Proc. Combust. Inst.",
+  "volume": "31(1)",
+  "pages": "775–782",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 228,
+  "year": 2007,
+  "title": "Measurement of flame surface density for turbulent premixed flames using PLIF and DNS",
+  "authors": "Hult J, Gashi S, Chakraborty N, Klein M, Jenkins KW, Cant S, Kaminski CF",
+  "journal": "Proc. Combust. Inst.",
+  "volume": "31(1)",
+  "pages": "1319–1326",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 229,
+  "year": 2007,
+  "title": "High bandwidth absorption spectroscopy with a dispersed supercontinuum source",
+  "authors": "Hult J, Watt RS, Kaminski CF",
+  "journal": "Opt. Express",
+  "volume": "15(18)",
+  "pages": "11385–11395",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 230,
+  "year": 2007,
+  "title": "A white light confocal microscope for spectrally resolved multidimensional imaging",
+  "authors": "Frank JH, Elder AD, Swartling J, Venkitaraman AR, Jeyasekharan AD, Kaminski CF",
+  "journal": "J. Microsc.",
+  "volume": "227(3)",
+  "pages": "203–215",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 231,
+  "year": 2007,
+  "title": "Dual fluorescence confocal imaging of the accessibility and binding of F(ab′)2 to an EBA resin with various immobilised antigen densities",
+  "authors": "Boushaba R, Kaminski CF, Slater NKH",
+  "journal": "Process Biochem.",
+  "volume": "42(5)",
+  "pages": "812–819",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 232,
+  "year": 2007,
+  "title": "Quantitative kinetic analysis in a microfluidic device using frequency-domain fluorescence lifetime imaging",
+  "authors": "Matthews SM, Elder AD, Yunus K, Kaminski CF, Brennan CM, Fisher AC",
+  "journal": "Anal. Chem.",
+  "volume": "79(11)",
+  "pages": "4101–4109",
+  "tags": [
+   "flim",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 233,
+  "year": 2007,
+  "title": "Dispersion measurement in optical fibers using supercontinuum pulses",
+  "authors": "Hult J, Watt RS, Kaminski CF",
+  "journal": "J. Lightwave Technol.",
+  "volume": "25(3)",
+  "pages": "820–824",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 234,
+  "year": 2007,
+  "title": "AC electrokinetic manipulation of DNA",
+  "authors": "Wälti C, Germishuizen WA, Tosch P, Kaminski CF, Davies AG",
+  "journal": "J. Phys. D: Appl. Phys.",
+  "volume": "40(1)",
+  "pages": "114–118",
+  "tags": []
+ },
+ {
+  "n": 235,
+  "year": 2006,
+  "title": "Calibration of a wide-field frequency-domain fluorescence lifetime microscopy system using light emitting diodes as light sources",
+  "authors": "Elder AD, Frank JH, Swartling J, Dai X, Kaminski CF",
+  "journal": "J. Microsc.",
+  "volume": "224(2)",
+  "pages": "166–180",
+  "tags": [
+   "flim",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 236,
+  "year": 2006,
+  "title": "A flat flame burner for the calibration of laser thermometry techniques",
+  "authors": "Hartung G, Hult J, Kaminski CF",
+  "journal": "Meas. Sci. Technol.",
+  "volume": "17(9)",
+  "pages": "2485–2493",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 237,
+  "year": 2006,
+  "title": "The application of frequency-domain Fluorescence Lifetime Imaging Microscopy as a quantitative analytical tool for microfluidic devices",
+  "authors": "Elder AD, Matthews SM, Swartling J, Yunus K, Frank JH, Brennan CM, Fisher AC, Kaminski CF",
+  "journal": "Opt. Express",
+  "volume": "14(12)",
+  "pages": "5456–5467",
+  "tags": [
+   "flim",
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 238,
+  "year": 2006,
+  "title": "The capture and release of biomass in a high voidage fibrous microstructure: Mechanisms and shear stress levels",
+  "authors": "Bustnes TE, Kaminski CF, Mackley MR",
+  "journal": "J. Membr. Sci.",
+  "volume": "276(1-2)",
+  "pages": "208–220",
+  "tags": []
+ },
+ {
+  "n": 239,
+  "year": 2006,
+  "title": "Establishment of the ac electrokinetic elongation mechanism of DNA by three-dimensional fluorescent imaging",
+  "authors": "Wälti C, Tosch P, Davies AG, Germishuizen WA, Kaminski CF",
+  "journal": "Appl. Phys. Lett.",
+  "volume": "88(15)",
+  "pages": "153901",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 240,
+  "year": 2006,
+  "title": "A spectroscopic study of the self-association and inter-molecular aggregation behaviour of pH-responsive poly(L-lysine iso-phthalamide)",
+  "authors": "Dai X, Eccleston ME, Yue Z, Slater NKH, Kaminski CF",
+  "journal": "Polymer",
+  "volume": "47(8)",
+  "pages": "2689–2698",
+  "tags": [
+   "neurodegeneration",
+   "sensing"
+  ]
+ },
+ {
+  "n": 241,
+  "year": 2006,
+  "title": "Use of 130Te2 for frequency referencing and active stabilisation of a violet extended cavity diode laser",
+  "authors": "Burns IS, Hult J, Kaminski CF",
+  "journal": "Spectrochim. Acta A",
+  "volume": "63(5)",
+  "pages": "905–909",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 242,
+  "year": 2006,
+  "title": "Spatially resolved heat release rate measurements in turbulent premixed flames",
+  "authors": "Ayoola BO, Balachandran R, Frank JH, Mastorakos E, Kaminski CF",
+  "journal": "Combust. Flame",
+  "volume": "144(1-2)",
+  "pages": "1–16",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 243,
+  "year": 2005,
+  "title": "High repetition-rate wavelength tuning of an extended cavity diode laser for gas phase sensing",
+  "authors": "Hult J, Burns IS, Kaminski CF",
+  "journal": "Appl. Phys. B",
+  "volume": "81(6)",
+  "pages": "757–760",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 244,
+  "year": 2005,
+  "title": "Experimental investigation of the nonlinear response of turbulent premixed flames to imposed inlet velocity oscillations",
+  "authors": "Balachandran R, Ayoola BO, Kaminski CF, Dowling AP, Mastorakos E",
+  "journal": "Combust. Flame",
+  "volume": "143(1-2)",
+  "pages": "37–55",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 245,
+  "year": 2005,
+  "title": "Fluorescence imaging of reactive processes",
+  "authors": "Kaminski CF",
+  "journal": "Z. Phys. Chem.",
+  "volume": "219",
+  "pages": "747–774",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 246,
+  "year": 2005,
+  "title": "Experimental analysis of local flame extinction in a turbulent jet diffusion flame by high repetition 2-D laser techniques and multi-scalar measurements",
+  "authors": "Hult J, Meier U, Meier W, Harvey A, Kaminski CF",
+  "journal": "Proc. Combust. Inst.",
+  "volume": "30(1)",
+  "pages": "701–709",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 247,
+  "year": 2005,
+  "title": "Curvature and wrinkling of premixed flame kernels—comparisons of OH PLIF and DNS data",
+  "authors": "Gashi S, Hult J, Jenkins KW, Chakraborty N, Cant S, Kaminski CF",
+  "journal": "Proc. Combust. Inst.",
+  "volume": "30(1)",
+  "pages": "809–817",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 248,
+  "year": 2005,
+  "title": "Two-line atomic fluorescence flame thermometry using diode lasers",
+  "authors": "Hult J, Burns IS, Kaminski CF",
+  "journal": "Proc. Combust. Inst.",
+  "volume": "30(1)",
+  "pages": "1535–1543",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 249,
+  "year": 2005,
+  "title": "Laser applications to chemical and environmental analysis: introduction",
+  "authors": "McNesby K, Kaminski CF, Yalin A",
+  "journal": "Appl. Opt.",
+  "volume": "44(18)",
+  "pages": "3637",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 250,
+  "year": 2005,
+  "title": "Wide-bandwidth mode-hop-free tuning of extended-cavity GaN diode lasers",
+  "authors": "Hult J, Burns IS, Kaminski CF",
+  "journal": "Appl. Opt.",
+  "volume": "44(18)",
+  "pages": "3675–3685",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 251,
+  "year": 2004,
+  "title": "Spectroscopic use of a novel blue diode laser in a wavelength region around 450 nm",
+  "authors": "Burns IS, Hult J, Kaminski CF",
+  "journal": "Appl. Phys. B",
+  "volume": "79(4)",
+  "pages": "491–495",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 252,
+  "year": 2004,
+  "title": "Direct visualization of flowing biomass capture and release within a fibrous matrix",
+  "authors": "Bustnes TE, Kaminski CF, Mackley MR",
+  "journal": "Biochem. Eng. J.",
+  "volume": "18(3)",
+  "pages": "231–234",
+  "tags": []
+ },
+ {
+  "n": 253,
+  "year": 2004,
+  "title": "Measurements of the indium hyperfine structure in an atmospheric-pressure flame by use of diode-laser-induced fluorescence",
+  "authors": "Hult J, Burns IS, Kaminski CF",
+  "journal": "Opt. Lett.",
+  "volume": "29(8)",
+  "pages": "827–829",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 254,
+  "year": 2004,
+  "title": "Optical characteristics of responsive biopolymers; co-polycondensation of tri-functional amino acids and Cy-3 bis-amine with diacylchlorides",
+  "authors": "Eccleston ME, Kaminski CF, Slater NKH, Briggs MSJ",
+  "journal": "Polymer",
+  "volume": "45(1)",
+  "pages": "25–32",
+  "tags": [
+   "instrumentation",
+   "materials",
+   "organelles"
+  ]
+ },
+ {
+  "n": 255,
+  "year": 2003,
+  "title": "Level set curve matching and particle image velocimetry for resolving chemistry and turbulence interactions in propagating flames",
+  "authors": "Abu-Gharbieh R, Hamarneh G, Gustavsson T, Kaminski CF",
+  "journal": "J. Math. Imaging Vis.",
+  "volume": "19(3)",
+  "pages": "199–218",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 256,
+  "year": 2003,
+  "title": "Maximum-likelihood curve-fitting scheme for experiments with pulsed lasers subject to intensity fluctuations",
+  "authors": "Metz T, Walewski J, Kaminski CF",
+  "journal": "Appl. Opt.",
+  "volume": "42(9)",
+  "pages": "1551–1563",
+  "tags": [
+   "instrumentation"
+  ]
+ },
+ {
+  "n": 257,
+  "year": 2002,
+  "title": "Quantitative three-dimensional imaging of soot volume fraction in turbulent non-premixed flames",
+  "authors": "Hult J, Omrane A, Nygren J, Kaminski CF, Axelsson B, Collin R, Bengtsson PE, Aldén M",
+  "journal": "Exp. Fluids",
+  "volume": "33(2)",
+  "pages": "265–269",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 258,
+  "year": 2002,
+  "title": "A high speed laser spectroscopic imaging system for cycle resolved imaging and three-dimensional imaging in IC engines",
+  "authors": "Hult J, Richter M, Nygren J, Aldén M, Hultqvist A, Christensen M, Johansson B",
+  "journal": "Appl. Opt.",
+  "volume": "41",
+  "pages": "5002–5014",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 259,
+  "year": 2002,
+  "title": "Three-dimensional laser induced fluorescence of fuel distributions in an HCCI engine",
+  "authors": "Nygren J, Hult J, Richter M, Aldén M, Christensen M, Hultqvist A, Johansson B",
+  "journal": "Proc. Combust. Inst.",
+  "volume": "29",
+  "pages": "679–685",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 260,
+  "year": 2001,
+  "title": "Dependence of partially saturated polarization spectroscopy signals on pump intensity and collision rate",
+  "authors": "Walewski J, Kaminski CF, Hanna SF, Lucht RP",
+  "journal": "Phys. Rev. A",
+  "volume": "64(6)",
+  "pages": "063816",
+  "tags": [
+   "cold",
+   "neurodegeneration",
+   "sensing"
+  ]
+ },
+ {
+  "n": 261,
+  "year": 2001,
+  "title": "Applications and evaluation of two-line atomic LIF thermometry in sooting combustion environments",
+  "authors": "Nygren J, Engström J, Walewski J, Kaminski CF, Aldén M",
+  "journal": "Meas. Sci. Technol.",
+  "volume": "12(8)",
+  "pages": "1294–1303",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 262,
+  "year": 2001,
+  "title": "Flame front tracking by laser induced fluorescence spectroscopy and advanced image analysis",
+  "authors": "Abu-Gharbieh R, Hamarneh G, Gustavsson T, Kaminski CF",
+  "journal": "Opt. Express",
+  "volume": "8(5)",
+  "pages": "278–287",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 263,
+  "year": 2000,
+  "title": "Spark ignition of turbulent methane/air mixtures revealed by time-resolved planar laser-induced fluorescence and direct numerical simulations",
+  "authors": "Kaminski CF, Hult J, Aldén M, Lindenmaier S, Dreizler A, Maas U, Baum M",
+  "journal": "Proc. Combust. Inst.",
+  "volume": "28(1)",
+  "pages": "399–405",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 264,
+  "year": 2000,
+  "title": "Nonlinear diffusion filtering of images obtained by planar laser-induced fluorescence spectroscopy",
+  "authors": "Malm H, Sparr G, Hult J, Kaminski CF",
+  "journal": "J. Opt. Soc. Am. A",
+  "volume": "17(12)",
+  "pages": "2148–2156",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 265,
+  "year": 2000,
+  "title": "Flame growth and wrinkling in a turbulent flow",
+  "authors": "Kaminski CF, Bai XS, Hult J, Dreizler A, Lindenmaier S, Fuchs L",
+  "journal": "Appl. Phys. B",
+  "volume": "71(5)",
+  "pages": "711–716",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 266,
+  "year": 2000,
+  "title": "Two-line atomic fluorescence as a temperature probe for highly sooting flames",
+  "authors": "Engström J, Nygren J, Aldén M, Kaminski CF",
+  "journal": "Opt. Lett.",
+  "volume": "25(19)",
+  "pages": "1469–1471",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 267,
+  "year": 2000,
+  "title": "Characterisation of a spark ignition system by planar laser-induced fluorescence of OH at high repetition rates and comparison with chemical kinetic calculations",
+  "authors": "Dreizler A, Lindenmaier S, Maas U, Hult J, Aldén M, Kaminski CF",
+  "journal": "Appl. Phys. B",
+  "volume": "70(2)",
+  "pages": "287–294",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 268,
+  "year": 2000,
+  "title": "Investigation of Two-Photon-Induced Polarization Spectroscopy of the a-X (1,0) Transition in Molecular Nitrogen at Elevated Pressures",
+  "authors": "Kaminski CF, Dreier T",
+  "journal": "Appl. Opt.",
+  "volume": "39(6)",
+  "pages": "1042–1048",
+  "tags": [
+   "cold",
+   "sensing"
+  ]
+ },
+ {
+  "n": 269,
+  "year": 1999,
+  "title": "High repetition rate planar laser induced fluorescence of OH in a turbulent non-premixed flame",
+  "authors": "Kaminski CF, Hult J, Aldén M",
+  "journal": "Appl. Phys. B",
+  "volume": "68(4)",
+  "pages": "757–760",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 270,
+  "year": 1998,
+  "title": "Quasi-instantaneous two-dimensional temperature measurements in a spark ignition engine using 2-line atomic fluorescence",
+  "authors": "Kaminski CF, Engström J, Aldén M",
+  "journal": "Proc. Combust. Inst.",
+  "volume": "27(1)",
+  "pages": "85–93",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 271,
+  "year": 1997,
+  "title": "Degenerate four-wave mixing spectroscopy and spectral simulation of C2 in an atmospheric pressure oxy-acetylene flame",
+  "authors": "Kaminski CF, Hughes IG, Ewart P",
+  "journal": "J. Chem. Phys.",
+  "volume": "106(13)",
+  "pages": "5324–5332",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 272,
+  "year": 1997,
+  "title": "Multiplex H2 coherent anti-Stokes Raman scattering thermometry with a modeless laser",
+  "authors": "Kaminski CF, Ewart P",
+  "journal": "Appl. Opt.",
+  "volume": "36(3)",
+  "pages": "731–734",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 273,
+  "year": 1996,
+  "title": "Multiplex H2 CARS thermometry in a microwave assisted diamond CVD plasma",
+  "authors": "Kaminski CF, Ewart P",
+  "journal": "Appl. Phys. B",
+  "volume": "64(1)",
+  "pages": "103–109",
+  "tags": [
+   "sensing",
+   "sted",
+   "superres"
+  ]
+ },
+ {
+  "n": 274,
+  "year": 1996,
+  "title": "Two-photon polarization spectroscopy and (2+3)-photon laser induced fluorescence of N2",
+  "authors": "Kaminski CF, Löfstedt B, Fritzon R, Aldén M",
+  "journal": "Opt. Commun.",
+  "volume": "129(1-2)",
+  "pages": "38–43",
+  "tags": [
+   "cold",
+   "instrumentation",
+   "sensing"
+  ]
+ },
+ {
+  "n": 275,
+  "year": 1996,
+  "title": "Thermometry of an oxy-acetylene flame using multiplex degenerate four-wave mixing of C2",
+  "authors": "Kaminski CF, Hughes IG, Lloyd GM, Ewart P",
+  "journal": "Appl. Phys. B",
+  "volume": "62(1)",
+  "pages": "39–44",
+  "tags": [
+   "sensing"
+  ]
+ },
+ {
+  "n": 276,
+  "year": 1995,
+  "title": "Absolute concentration measurements of C2 in a diamond CVD reactor by laser-induced fluorescence",
+  "authors": "Kaminski CF, Ewart P",
+  "journal": "Appl. Phys. B",
+  "volume": "61(6)",
+  "pages": "585–592",
+  "tags": [
+   "instrumentation",
+   "sensing"
+  ]
+ }
+]
