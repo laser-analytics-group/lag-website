@@ -9,8 +9,7 @@ export default function (eleventyConfig) {
   // Self-hosted fonts (no Google Fonts calls, so no third-party requests)
   eleventyConfig.addPassthroughCopy({
     "node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": "assets/fonts/inter-latin-wght-normal.woff2",
-    "node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-600-normal.woff2": "assets/fonts/source-serif-4-latin-600-normal.woff2",
-    "node_modules/@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2": "assets/fonts/montserrat-latin-wght-normal.woff2"
+    "node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-600-normal.woff2": "assets/fonts/source-serif-4-latin-600-normal.woff2"
   });
   eleventyConfig.addCollection("news", (api) =>
     api.getFilteredByGlob("src/news/*.md").sort((a, b) => b.date - a.date)

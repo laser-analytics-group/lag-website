@@ -17,10 +17,7 @@
   <span><a href="{{ site.universityUrl }}">{{ site.university }}</a> · <a href="{{ site.departmentUrl }}">{{ site.department }}</a></span>
 </div></div>
 <header class="group"><div class="wrap">
-  <a class="logo" href="/" aria-label="Laser Analytics, Kaminski Group: home">
-    <svg class="mark" viewBox="-206 -160 412 320" aria-hidden="true"><circle r="150" fill="none" stroke="currentColor" stroke-width="11"/><circle r="40" class="dot"/><path d="M-204 0H-66M66 0H204" class="beam" stroke-width="11"/></svg>
-    <span class="word" aria-hidden="true"><b>LASER</b><i>ANALYTICS</i><small>KAMINSKI GROUP</small></span>
-  </a>
+  <a class="logo" href="/"><img src="/assets/images/logo-header.png" width="1217" height="158" alt="Laser Analytics, Kaminski Group: home"></a>
   <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
   <nav class="main" id="mainnav" aria-label="Main">
     {% for item in site.nav %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
