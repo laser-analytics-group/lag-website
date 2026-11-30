@@ -1,6 +1,9 @@
+"""Build the Home page photo banner: slow zoom on each photo, crossfades, seamless loop.
+Usage: PHOTO_DIR=path/to/photos/ python3 tools/make-photo-banner.py  -> banner.mp4
+Edit the `shots` list to change photos, crop and zoom focus."""
 import subprocess, os
 from PIL import Image
-U='/root/.claude/uploads/d6335414-0212-5ecb-a5e2-a3ae8652e962/'
+U=os.environ.get('PHOTO_DIR','source-photos/')  # folder holding the original photos named below
 # (file, crop width as fraction of max 16:9 box, centre x frac, centre y frac, zoom in?, focus x, focus y)
 shots=[
  ('cf6bdf1c-image.jpg',1.0,0.5,0.5,True,0.6,0.45),   # researcher at green laser
