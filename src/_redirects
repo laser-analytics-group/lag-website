@@ -1,0 +1,15 @@
+# Old laser.ceb.cam.ac.uk paths -> new paths (permanent)
+/research/our-equipment   /facilities/   301
+/research/resources       /software/     301
+/research/sponsors        /work-with-us/ 301
+/research/molecular-mechanisms-of-disease  /research/mechanisms-of-disease/  301
+/research/microscopy-development           /research/instruments-automation-ai/  301
+/research/molecular-sensing                /research/instruments-automation-ai/  301
+/research/dynamic-live-cell-super-resolution-imaging-sub-zero-temperatures  /research/projects/life-in-freezing-water/  301
+/directory                /people/       301
+/directory/*              /people/       301
+/sd-classification/*      /people/       301
+/about-us                 /contact/      301
+/about-us/*               /contact/      301
+/jobs                     /join-us/      301
+/publications             /publications/ 301

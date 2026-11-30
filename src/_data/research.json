@@ -1,0 +1,214 @@
+{
+  "intro": "Life is organised across scales: molecules assemble into machines, machines build organelles, organelles cooperate in cells, and cells form tissues and organisms. We have methods to watch each level as it changes. Choose a scale to see what we look at and how.",
+  "scales": [
+    {
+      "id": "molecule",
+      "label": "Molecule",
+      "size": "~1–10 nm",
+      "title": "Single molecules",
+      "text": "We follow individual protein molecules as they move through the cell, and make them blink on and off to build maps with nanometre detail and count how many molecules make up a structure.",
+      "methods": [
+        "dSTORM",
+        "DNA-PAINT",
+        "Single-molecule tracking"
+      ],
+      "question": "How do the first few misfolded proteins come together in Alzheimer's disease?",
+      "media": {
+        "video": "/assets/video/research-scale-molecule-er-lumen-tracks.mp4",
+        "poster": "/assets/images/research/research-scale-molecule-er-lumen-tracks.jpg",
+        "fit": "contain",
+        "alt": "Coloured tracks traced by single protein molecules as they move inside the endoplasmic reticulum, each colour one molecule"
+      },
+      "caption": "Single proteins moving inside the endoplasmic reticulum. Each coloured line is the path of one molecule."
+    },
+    {
+      "id": "machine",
+      "label": "Molecular machine",
+      "size": "~10–100 nm",
+      "title": "Molecular machines and assemblies",
+      "text": "Proteins form machines, motors and assemblies. We see how they work inside living cells, and can even switch them on with light.",
+      "methods": [
+        "STED",
+        "FLIM-FRET",
+        "Optogenetics"
+      ],
+      "question": "Can we steer the cell's own transport machinery with light?",
+      "media": {
+        "video": "/assets/video/research-scale-machine-lysosomes.mp4",
+        "poster": "/assets/images/research/research-scale-machine-lysosomes.jpg",
+        "alt": "Time-lapse over four minutes: light couples lysosomes (green) to kinesin motor proteins, which carry them out to the edges of the cell"
+      },
+      "caption": "Optogenetics in action: a flash of light couples lysosomes (green) to kinesin motors, which haul them to the edge of the cell."
+    },
+    {
+      "id": "organelle",
+      "label": "Organelle",
+      "size": "~0.1–10 µm",
+      "title": "Organelles",
+      "text": "Organelles such as the endoplasmic reticulum and mitochondria move and reshape every second. Fast live super-resolution lets us film them.",
+      "methods": [
+        "SIM",
+        "Live-cell super-resolution",
+        "Machine-learning analysis"
+      ],
+      "question": "How does the ER network reorganise when a cell is under stress?",
+      "media": {
+        "video": "/assets/video/home-banner-er-network.mp4",
+        "poster": "/assets/images/home/home-banner-er-network.jpg",
+        "alt": "Lysosomes (green) pulling the endoplasmic reticulum network (magenta) through a living cell"
+      },
+      "caption": "Lysosomes (green) act as active transporters, pulling and dragging the endoplasmic reticulum (magenta) to different parts of the cell."
+    },
+    {
+      "id": "cell",
+      "label": "Cell",
+      "size": "~10–100 µm",
+      "title": "Whole cells",
+      "text": "We follow whole cells as they divide, and as they respond to disease, infection and extreme environments.",
+      "methods": [
+        "Expansion microscopy",
+        "Confocal and TCSPC",
+        "Cold microscope",
+        "Robotic imaging"
+      ],
+      "question": "What goes wrong when cells divide in cancer?",
+      "media": {
+        "image": "/assets/images/research/research-scale-cell-mitosis.jpg",
+        "alt": "A cell dividing: the mitotic spindle of microtubules (orange) stretches across the cell while the chromosomes (blue) are pulled apart"
+      },
+      "caption": "A cell going into division. The spindle of microtubules (orange) is pulling the chromosomes (blue) apart. Imaged with expansion microscopy."
+    },
+    {
+      "id": "organism",
+      "label": "Organoid and organism",
+      "size": "~0.1–10 mm",
+      "title": "Organoids and small organisms",
+      "text": "Light-sheet and lifetime microscopes let us image brain organoids and small organisms such as nematode worms for days, gently.",
+      "methods": [
+        "Light-sheet (SPIM, OPM)",
+        "Fluorescence lifetime imaging",
+        "Automated long-term imaging"
+      ],
+      "question": "How does disease develop across a whole mini-brain?",
+      "media": {
+        "video": "/assets/video/home-gallery-worm-flim.mp4",
+        "poster": "/assets/images/home/home-gallery-worm-flim.jpg",
+        "alt": "Fluorescence lifetime movie of a living nematode worm moving"
+      }
+    }
+  ],
+  "filters": [
+    {
+      "id": "disease",
+      "label": "Disease"
+    },
+    {
+      "id": "extreme",
+      "label": "Life at the extremes"
+    },
+    {
+      "id": "machinery",
+      "label": "Cell machinery"
+    },
+    {
+      "id": "tech",
+      "label": "New instruments"
+    }
+  ],
+  "projects": [
+    {
+      "tags": [
+        "extreme"
+      ],
+      "tag": "Life at the extremes",
+      "title": "How do cells work in freezing water?",
+      "text": "Antarctic fish live at –2 °C. With the British Antarctic Survey, we built a microscope that images their living cells below zero, to learn how life copes with the cold.",
+      "url": "/news/2026-09-28-antarctic-cells-sub-zero/",
+      "media": {
+        "video": "/assets/video/home-gallery-cold-mitochondria.mp4",
+        "poster": "/assets/images/home/home-gallery-cold-mitochondria-poster.jpg",
+        "alt": "Mitochondria moving in cold-adapted cells"
+      }
+    },
+    {
+      "tags": [
+        "disease"
+      ],
+      "tag": "Disease",
+      "title": "Where does Alzheimer's begin?",
+      "text": "Fibrils of tau protein and amyloid-beta come together into the plaques found in the brains of people with Alzheimer's disease. We follow how these proteins clump together inside cells and organoids, to find the earliest steps that harm neurons.",
+      "media": {
+        "image": "/assets/images/research/research-project-alzheimers-fibrils.jpg",
+        "alt": "Super-resolution image of tau protein fibrils (orange) and amyloid-beta (blue) gathering into plaques like those found in the brains of people with Alzheimer's disease"
+      }
+    },
+    {
+      "tags": [
+        "machinery"
+      ],
+      "tag": "Cell machinery",
+      "title": "How does the ER keep reshaping itself?",
+      "text": "The endoplasmic reticulum is a network that rearranges every second. Fast super-resolution imaging lets us see how it does this, and why it matters for the cell.",
+      "media": {
+        "video": "/assets/video/research-scale-molecule-er-tracking.mp4",
+        "poster": "/assets/images/research/research-scale-molecule-er-tracking.jpg",
+        "alt": "Single molecules (green) moving through the endoplasmic reticulum network (magenta)"
+      }
+    },
+    {
+      "tags": [
+        "disease"
+      ],
+      "tag": "Disease",
+      "title": "How do infections take over a cell?",
+      "text": "From malaria parasites remodelling red blood cells to viruses assembling inside host cells, we watch infection as it happens.",
+      "media": {
+        "image": "/assets/images/home/home-gallery-sars-cov-2.jpg",
+        "alt": "SARS-CoV-2 assembling inside a cell"
+      }
+    },
+    {
+      "tags": [
+        "tech"
+      ],
+      "tag": "New instruments",
+      "title": "Robotic microscopes that learn",
+      "text": "This whole slice of mouse brain is stitched together from many individual tiles, each imaged at high resolution, for example with light-sheet microscopy, and assembled into one picture automatically. Our automated platforms use AI to image thousands of samples like this and find rare events, without a human at the controls.",
+      "media": {
+        "image": "/assets/images/research/research-project-robotic-brain-section.jpg",
+        "alt": "A whole slice of mouse brain, stitched together from many high-resolution image tiles"
+      }
+    },
+    {
+      "tags": [
+        "tech",
+        "machinery"
+      ],
+      "tag": "New instruments",
+      "title": "Faster, gentler light-sheet imaging",
+      "text": "Light-sheet microscopes let us image whole networks of neurons, like this one, and film organoids and small organisms for days without harming them.",
+      "media": {
+        "image": "/assets/images/research/research-project-lightsheet-neurons.jpg",
+        "alt": "A dense network of neurons (blue) with their branching connections, imaged by light-sheet microscopy"
+      }
+    }
+  ],
+  "themes": [
+    {
+      "title": "The molecular machinery of life",
+      "text": "How proteins and organelles organise the living cell, seen in real time."
+    },
+    {
+      "title": "Mechanisms of disease",
+      "text": "Neurodegeneration, cancer and infection, studied in cells, organoids and model organisms with our partners."
+    },
+    {
+      "title": "Life at the extremes",
+      "text": "How biology works at the limits of temperature and environment."
+    },
+    {
+      "title": "Instruments, automation and AI",
+      "text": "New microscopes, robotic platforms and analysis methods, built for the questions above."
+    }
+  ]
+}

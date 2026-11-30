@@ -1,0 +1,54 @@
+// Mobile menu
+const btn = document.querySelector(".menu-btn");
+const nav = document.getElementById("mainnav");
+if (btn && nav) {
+  btn.addEventListener("click", () => {
+    const open = nav.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
+  });
+}
+
+// Hero movie: pause control (WCAG 2.2.2), and respect reduced-motion settings
+const hero = document.querySelector(".hero video");
+const pause = document.querySelector(".hero .pause");
+if (hero && pause) {
+  const setState = (paused) => {
+    pause.textContent = paused ? "Play movie" : "Pause movie";
+    pause.setAttribute("aria-pressed", String(paused));
+  };
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    hero.pause();
+    hero.removeAttribute("autoplay");
+    setState(true);
+  }
+  pause.addEventListener("click", () => {
+    if (hero.paused) { hero.play(); setState(false); } else { hero.pause(); setState(true); }
+  });
+}
+
+// Research: scale explorer tabs
+const tabs = [...document.querySelectorAll('.scale [role="tab"]')];
+const selectTab = (t) => {
+  tabs.forEach((x) => {
+    const on = x === t;
+    x.setAttribute("aria-selected", String(on));
+    x.tabIndex = on ? 0 : -1;
+    document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+  });
+};
+tabs.forEach((t, i) => {
+  t.addEventListener("click", () => selectTab(t));
+  t.addEventListener("keydown", (e) => {
+    const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+    if (d) { const n = tabs[(i + d + tabs.length) % tabs.length]; selectTab(n); n.focus(); }
+  });
+});
+
+// Research: project filters
+const fbtns = [...document.querySelectorAll(".filters button")];
+fbtns.forEach((b) => b.addEventListener("click", () => {
+  fbtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  document.querySelectorAll(".proj").forEach((c) => {
+    c.hidden = b.dataset.f !== "all" && !c.dataset.tags.split(" ").includes(b.dataset.f);
+  });
+}));

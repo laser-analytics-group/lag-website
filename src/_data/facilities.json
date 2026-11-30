@@ -1,0 +1,83 @@
+{
+  "intro": "We have almost every modern optical imaging method in one lab, from super-resolution to fast light-sheet. Collaborators and partners can use them with our help.",
+  "tour": {
+    "video": "/assets/video/facilities-lab-tour.mp4",
+    "poster": "/assets/images/facilities/facilities-lab-tour-poster.jpg",
+    "title": "Inside the Laser Lab",
+    "text": "A 74-second film from the Department of Chemical Engineering and Biotechnology. Subtitles are built in."
+  },
+  "methods": [
+    {
+      "name": "dSTORM and DNA-PAINT",
+      "bestFor": "Counting and mapping single molecules",
+      "resolution": "~15–40 nm",
+      "live": "Fixed"
+    },
+    {
+      "name": "Single-molecule tracking",
+      "bestFor": "Following individual molecules as they move",
+      "resolution": "~20–40 nm (localisation)",
+      "live": "Yes"
+    },
+    {
+      "name": "STED",
+      "bestFor": "Nanoscale structure in cells",
+      "resolution": "30–90 nm",
+      "live": "Yes"
+    },
+    {
+      "name": "Structured illumination (SIM)",
+      "bestFor": "Fast super-resolution in living cells",
+      "resolution": "~100 nm",
+      "live": "Yes"
+    },
+    {
+      "name": "Expansion microscopy",
+      "bestFor": "Nanoscale detail with standard microscopes",
+      "resolution": "~25–70 nm",
+      "live": "Fixed"
+    },
+    {
+      "name": "Light-sheet (SPIM, OPM)",
+      "bestFor": "Organoids and small organisms over days",
+      "resolution": "Cellular",
+      "live": "Yes"
+    },
+    {
+      "name": "FLIM and FRET",
+      "bestFor": "Molecular interactions and environment",
+      "resolution": "Diffraction-limited",
+      "live": "Yes"
+    },
+    {
+      "name": "Optogenetics",
+      "bestFor": "Switching proteins on and off with light",
+      "resolution": "Diffraction-limited",
+      "live": "Yes"
+    },
+    {
+      "name": "Cold microscope",
+      "bestFor": "Live imaging below 0 °C",
+      "resolution": "Diffraction-limited",
+      "live": "Yes"
+    },
+    {
+      "name": "Atomic force microscopy",
+      "bestFor": "Surface structure and mechanics",
+      "resolution": "Nanometre",
+      "live": "Yes"
+    },
+    {
+      "name": "Robotic imaging platforms",
+      "bestFor": "High-throughput, automated screens",
+      "resolution": "Varies",
+      "live": "Yes"
+    }
+  ],
+  "note": "Plus molecular biology, cell culture and model-organism facilities, shared with the Molecular Neuroscience Group.",
+  "banner": {
+    "video": "/assets/video/facilities-banner-lab.mp4",
+    "poster": "/assets/images/facilities/facilities-banner-lab.jpg",
+    "alt": "Laser beams and microscope objectives at work in the lab"
+  }
+}

@@ -1,0 +1,30 @@
+---
+layout: base.njk
+title: Facilities
+description: "Almost every modern optical imaging method in one lab, from super-resolution to fast light-sheet."
+---
+<section class="hero hero-sm">
+  <video class="hero-media" autoplay muted loop playsinline poster="{{ facilities.banner.poster }}" aria-label="{{ facilities.banner.alt }}"><source src="{{ facilities.banner.video }}" type="video/mp4"></video>
+  <button class="pause" aria-pressed="false">Pause movie</button>
+  <div class="shade"></div>
+  <div class="wrap hero-text"><h1>Facilities and capabilities</h1><p class="lead">{{ facilities.intro }}</p></div>
+</section>
+
+<section class="band"><div class="wrap">
+  <figure class="tour">
+    {% if facilities.tour.video %}<video src="{{ facilities.tour.video }}" poster="{{ facilities.tour.poster }}" controls playsinline preload="metadata" aria-label="{{ facilities.tour.title }}"></video><figcaption><b>{{ facilities.tour.title }}.</b> {{ facilities.tour.text }}</figcaption>
+    {% else %}<div class="tour-ph"><span class="play" aria-hidden="true">▶</span><b>{{ facilities.tour.title }}</b><span>{{ facilities.tour.text }}</span></div>{% endif %}
+  </figure>
+</div></section>
+
+<section class="band soft"><div class="wrap">
+  <h2>What we can image</h2>
+  <div class="tablewrap"><table class="methods">
+    <thead><tr><th scope="col">Method</th><th scope="col">Best for</th><th scope="col">Resolution</th><th scope="col">Live samples</th></tr></thead>
+    <tbody>
+    {% for m in facilities.methods %}<tr><th scope="row">{{ m.name }}</th><td>{{ m.bestFor }}</td><td>{{ m.resolution }}</td><td>{{ m.live }}</td></tr>
+    {% endfor %}</tbody>
+  </table></div>
+  <p>{{ facilities.note }}</p>
+  <p><a class="btn" href="/work-with-us/">Ask about using our facilities</a></p>
+</div></section>

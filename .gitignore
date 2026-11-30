@@ -1,0 +1,4 @@
+node_modules/
+_site/
+preview-site/
+.DS_Store

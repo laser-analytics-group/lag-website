@@ -1,0 +1,49 @@
+{
+  "name": "Laser Analytics Group",
+  "strapline": "Imaging the machinery of life",
+  "university": "University of Cambridge",
+  "department": "Department of Chemical Engineering and Biotechnology",
+  "departmentUrl": "https://www.ceb.cam.ac.uk/",
+  "universityUrl": "https://www.cam.ac.uk/",
+  "email": "laser@ceb.cam.ac.uk",
+  "address": "Philippa Fawcett Drive, Cambridge CB3 0AS",
+  "nav": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "Research",
+      "url": "/research/"
+    },
+    {
+      "label": "Facilities",
+      "url": "/facilities/"
+    },
+    {
+      "label": "People",
+      "url": "/people/"
+    },
+    {
+      "label": "Publications",
+      "url": "/publications/"
+    },
+    {
+      "label": "Join us",
+      "url": "/join-us/"
+    },
+    {
+      "label": "Work with us",
+      "url": "/work-with-us/"
+    },
+    {
+      "label": "News and outreach",
+      "url": "/news/"
+    },
+    {
+      "label": "Software",
+      "url": "/software/"
+    }
+  ],
+  "noindex": true
+}

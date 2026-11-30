@@ -1,0 +1,15 @@
+---
+layout: base.njk
+title: News and outreach
+intro: "What we have been up to, and ways for everyone to explore life inside cells."
+---
+<div class="pagehead"><div class="wrap"><h1>{{ title }}</h1><p class="lead-sm">{{ intro }}</p></div></div>
+<section class="band"><div class="wrap">
+  <h2>Latest news</h2>
+  <div class="cards three">
+    {% for n in collections.news %}
+    <a class="card news" href="{{ n.url }}"><div class="body"><span class="tag">{{ n.data.category }}</span><h3>{{ n.data.title }}</h3><p>{{ n.data.summary }}</p><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time></div></a>
+    {% endfor %}
+  </div>
+  <p class="note">Outreach, open days and the virtual lab tour will be added when we review this page.</p>
+</div></section>

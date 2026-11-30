@@ -1,0 +1,22 @@
+import { HtmlBasePlugin } from "@11ty/eleventy";
+
+export default function (eleventyConfig) {
+  // Rewrites root-relative links (/assets/..., /news/...) when the site is served from a sub-path,
+  // e.g. GitHub Pages at /lag-website/. Set with: npx @11ty/eleventy --pathprefix=/lag-website/
+  eleventyConfig.addPlugin(HtmlBasePlugin);
+  eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+  eleventyConfig.addPassthroughCopy({ "src/_redirects": "_redirects" });
+  // Self-hosted fonts (no Google Fonts calls, so no third-party requests)
+  eleventyConfig.addPassthroughCopy({
+    "node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": "assets/fonts/inter-latin-wght-normal.woff2",
+    "node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-600-normal.woff2": "assets/fonts/source-serif-4-latin-600-normal.woff2"
+  });
+  eleventyConfig.addCollection("news", (api) =>
+    api.getFilteredByGlob("src/news/*.md").sort((a, b) => b.date - a.date)
+  );
+  eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
+  eleventyConfig.addFilter("niceDate", (d) =>
+    new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
+  );
+  return { dir: { input: "src", includes: "_includes", data: "_data", output: "_site" } };
+}

@@ -1,0 +1,67 @@
+---
+layout: base.njk
+---
+<section class="hero">
+  {% if home.banner.video %}
+  <video class="hero-media" autoplay muted loop playsinline poster="{{ home.banner.poster }}" aria-label="{{ home.banner.alt }}">
+    <source src="{{ home.banner.video }}" type="video/mp4">
+  </video>
+  <button class="pause" aria-pressed="false">Pause movie</button>
+  {% else %}
+  <img class="hero-media" src="{{ home.banner.poster }}" alt="{{ home.banner.alt }}">
+  {% endif %}
+  <div class="shade"></div>
+  <div class="wrap hero-text">
+    <p class="kicker">{{ site.name }} · Cambridge</p>
+    <h1>{{ home.headline }}</h1>
+    <p class="lead">{{ home.lead }}</p>
+  </div>
+  <p class="hero-caption">{{ home.banner.caption }}</p>
+</section>
+
+<div class="wrap">
+  <nav class="doors" aria-label="Where to start">
+    {% for d in home.doors %}<a class="door" href="{{ d.url }}"><b>{{ d.title }} <span aria-hidden="true">→</span></b><span>{{ d.text }}</span></a>{% endfor %}
+  </nav>
+</div>
+
+<section class="band"><div class="wrap two">
+  <div>
+    <h2>Who we are</h2>
+    {% for p in home.whoWeAre %}<p>{{ p }}</p>{% endfor %}
+  </div>
+  <blockquote class="quote">{{ home.quote }}</blockquote>
+</div></section>
+
+<section class="band soft"><div class="wrap">
+  <h2>How we work</h2>
+  <ol class="ethos">
+    {% for e in home.ethos %}<li><h3>{{ e.title }}</h3><p>{{ e.text }}</p></li>{% endfor %}
+  </ol>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Seen in our lab</h2>
+  <div class="cards three">
+    {% for g in home.gallery %}
+    <figure class="card">
+      {% if g.type == "video" and g.src %}
+      <video src="{{ g.src }}" poster="{{ g.poster }}" autoplay muted loop playsinline controls aria-label="{{ g.alt }}"></video>
+      {% else %}
+      <img src="{{ g.poster or g.src }}" alt="{{ g.alt }}" loading="lazy">
+      {% endif %}
+      <figcaption><b>{{ g.title }}</b><span>{{ g.caption }}</span></figcaption>
+    </figure>
+    {% endfor %}
+  </div>
+</div></section>
+
+<section class="band soft"><div class="wrap">
+  <h2>Latest news</h2>
+  <div class="cards three">
+    {% for n in collections.news | head(3) %}
+    <a class="card news" href="{{ n.url }}"><div class="body"><span class="tag">{{ n.data.category }}</span><h3>{{ n.data.title }}</h3><p>{{ n.data.summary }}</p><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time></div></a>
+    {% endfor %}
+  </div>
+  <p><a href="/news/">All news →</a></p>
+</div></section>
