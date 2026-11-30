@@ -70,7 +70,7 @@ When someone leaves, move their name into the right list under "alumni".
 - **History of the whole site:** the **Commits** link on the repository front page.
 - **Undo a change:** open the commit, click the "..." menu and choose **Revert**
   (or ask Claude to revert it). Reverting creates a new change, so the history stays complete.
-- **Snapshots:** important versions are tagged (see **Tags**), for example `review-draft-2026-11-30`.
+- **Snapshots:** to mark an important version (for example the launch), use **Releases → Draft a new release** on the repository page and give it a name such as `launch-2027-02`.
 
 Good habits: one change per commit, a clear one-line message, and a pull request for
 anything large.
