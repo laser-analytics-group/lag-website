@@ -7,8 +7,8 @@
 <title>{% if title %}{{ title }} | {% endif %}{{ site.name }}, {{ site.university }}</title>
 <meta name="description" content="{{ description or home.lead }}">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css">
-<script src="/assets/js/site.js" defer></script>
+<link rel="stylesheet" href="/assets/css/site.css?v={{ build.v }}">
+<script src="/assets/js/site.js?v={{ build.v }}" defer></script>
 <link rel="icon" href="/assets/images/logo-mark.svg" type="image/svg+xml">
 </head>
 <body>
@@ -17,7 +17,7 @@
   <span><a href="{{ site.universityUrl }}">{{ site.university }}</a> · <a href="{{ site.departmentUrl }}">{{ site.department }}</a></span>
 </div></div>
 <header class="group"><div class="wrap">
-  <a class="logo" href="/"><img src="/assets/images/logo-header.png" width="1217" height="158" alt="Laser Analytics, Kaminski Group: home"></a>
+  <a class="logo" href="/"><img src="/assets/images/logo-header.png" width="262" height="34" style="height:34px;width:auto" alt="Laser Analytics, Kaminski Group: home"></a>
   <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
   <nav class="main" id="mainnav" aria-label="Main">
     {% for item in site.nav %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
