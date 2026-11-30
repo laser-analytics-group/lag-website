@@ -12,6 +12,8 @@ Static website built with [Eleventy](https://www.11ty.dev/). Every push to `main
 - `src/_redirects`: old-URL to new-URL map for the final host
 
 ## Editing
+See **[EDITING.md](EDITING.md)** for the editors' guide (access, news, people, version control).
+
 - Small text changes and news stories can be edited directly on github.com (pencil icon), then "Commit changes". The site updates about a minute later.
 - For bigger changes, work on a local copy:
 
