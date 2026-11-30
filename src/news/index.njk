@@ -11,5 +11,25 @@ intro: "What we have been up to, and ways for everyone to explore life inside ce
     <a class="card news" href="{{ n.url }}"><div class="body"><span class="tag">{{ n.data.category }}</span><h3>{{ n.data.title }}</h3><p>{{ n.data.summary }}</p><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time></div></a>
     {% endfor %}
   </div>
-  <p class="note">Outreach, open days and the virtual lab tour will be added when we review this page.</p>
+</div></section>
+
+<section class="band soft"><div class="wrap two">
+  <figure class="tour" style="margin:0">
+    <video src="{{ facilities.tour.video }}" poster="{{ facilities.tour.poster }}" controls playsinline preload="metadata" aria-label="{{ facilities.tour.title }}"></video>
+    <figcaption><b>{{ facilities.tour.title }}.</b> A short film about our work.</figcaption>
+  </figure>
+  <div>
+    <h2>Outreach</h2>
+    <p>We love showing people what lives inside a cell. Members of the group take part in the department's work with schools, open days and science festivals, and bring microscopes and movies of living cells along.</p>
+    <p>If you are a teacher or organise a public event and would like us to visit, or to bring a group to see the lab, get in touch.</p>
+    <p><a class="btn" href="mailto:{{ site.email }}?subject=Outreach">Email us</a> &nbsp; <a href="https://www.ceb.cam.ac.uk/news-and-events/outreach/">Department outreach and schools</a></p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Our seminar series</h2>
+  <p>We regularly invite scientists from around the world to talk to the group. Recent speakers:</p>
+  <ul class="speakers">
+  {% for s in speakers %}<li><b>{{ s[0] }}</b>, {{ s[1] }} <span>{{ s[2] }}</span></li>{% endfor %}
+  </ul>
 </div></section>

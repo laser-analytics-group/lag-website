@@ -1,0 +1,20 @@
+{
+  "current": [
+    {"name":"FidlTrack","what":"High-fidelity, structure-aware single-particle tracking that follows molecules moving inside organelles.","paper":"FidlTrack: high-fidelity structure-aware single particle tracking resolves intracellular molecular motion in organelles sensing APP processing","journal":"Nature Communications, 2026","tags":["Single molecule","Tracking"]},
+    {"name":"FLIMPA","what":"Versatile software for phasor analysis of fluorescence lifetime imaging (FLIM) data.","paper":"FLIMPA: A versatile software for Fluorescence Lifetime Imaging Microscopy Phasor Analysis","journal":"Analytical Chemistry, 2025","tags":["FLIM"]},
+    {"name":"Deep learning FLIM","what":"Deep learning that predicts fluorescence lifetimes, for high-throughput imaging in living organisms.","paper":"Deep learning for fluorescence lifetime predictions enables high-throughput in vivo imaging","journal":"JACS, 2025","tags":["FLIM","AI"]},
+    {"name":"PseudoSorter","what":"Self-supervised spike sorting for recordings of neuronal activity.","paper":"PseudoSorter: A self-supervised spike sorting approach applied to reveal Tau-induced reductions in neuronal activity","journal":"Science Advances, 2025","tags":["Neurons","AI"]},
+    {"name":"Autofocus","what":"An enhanced mountain-climbing search for fast, accurate autofocusing in high-resolution microscopy.","paper":"An Enhanced Mountain Climbing Search Algorithm to Enable Fast and Accurate Autofocusing in High Resolution Fluorescence Microscopy","journal":"Methods and Applications in Fluorescence, 2025","tags":["Automation"]},
+    {"name":"ERnet","what":"Deep learning segmentation and quantitative analysis of endoplasmic reticulum network shape.","paper":"ERnet: a tool for the semantic segmentation and quantitative analysis of endoplasmic reticulum topology","journal":"Nature Methods, 2023","tags":["Organelles","AI"]},
+    {"name":"TestSTORM","what":"Simulator for planning labelling and image acquisition in localisation super-resolution microscopy.","paper":"TestSTORM: Simulator for optimizing sample labeling and image acquisition in localization based super-resolution microscopy","journal":"Biomedical Optics Express, 2014","tags":["STORM"]}
+  ],
+  "legacy": [
+    {"name":"rainSTORM","what":"MATLAB program for processing single-molecule localisation microscopy images, with user guide.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
+    {"name":"Ellipsoid localisation microscopy","what":"Infers the size and order of fluorescent layers in concentric protein shells, such as bacterial spores.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
+    {"name":"jRL-MSIM","what":"Joint Richardson-Lucy reconstruction for multifocal structured illumination microscopy.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
+    {"name":"SROS-SIM","what":"Reconstruction for super-resolution optical-sectioning structured illumination microscopy.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
+    {"name":"Multichannel FLIM-FRET","what":"Phasor analysis that recovers bound donor and acceptor fractions and binding constants.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
+    {"name":"seFRET","what":"Sensitised-emission FRET analysis, with sample data.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
+    {"name":"Flat-flame calibration burner","what":"Design for a stable laminar flat-flame burner for calibrating laser thermometry.","url":"https://laser.ceb.cam.ac.uk/research/resources"}
+  ]
+}

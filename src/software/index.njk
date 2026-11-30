@@ -1,5 +1,29 @@
 ---
-layout: stub.njk
+layout: base.njk
 title: Software
-intro: "Free, open tools from our research."
+description: "Free software and tools from the Laser Analytics Group for microscopy, FLIM, single-molecule tracking and image analysis."
 ---
+<div class="pagehead"><div class="wrap"><h1>Software</h1><p class="lead-sm">We share the tools we build, so that others can use our methods in their own labs. Everything here is free for research.</p></div></div>
+
+<section class="band"><div class="wrap">
+  <h2>Recent tools</h2>
+  <div class="cards three">
+  {% for s in software.current %}
+    <div class="card"><div class="body">
+      <ul class="chips">{% for t in s.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+      <h3>{{ s.name }}</h3>
+      <p>{{ s.what }}</p>
+      <p class="small">Paper: <a href="{% if s.code %}{{ s.code }}{% else %}https://scholar.google.com/scholar?q={{ ('"' + s.paper + '"') | urlencode }}{% endif %}">{{ s.journal }}</a>{% if s.code %} · <a href="{{ s.code }}">Code</a>{% endif %}</p>
+    </div></div>
+  {% endfor %}
+  </div>
+  <p class="note" style="margin-top:20px">You can find the code for each tool through its paper. Direct links to the code will be added here.</p>
+</div></section>
+
+<section class="band soft"><div class="wrap">
+  <h2>Classic downloads</h2>
+  <p>Earlier tools, mostly written in MATLAB, that are still widely used.</p>
+  <ul class="swlist">
+  {% for s in software.legacy %}<li><b>{{ s.name }}</b> {{ s.what }} <a href="{{ s.url }}">Download</a></li>{% endfor %}
+  </ul>
+</div></section>

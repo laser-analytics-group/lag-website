@@ -197,3 +197,19 @@ table.methods tr:last-child th,table.methods tr:last-child td{border-bottom:0}
 .publist .pjour{font-size:.9rem}
 .ptags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
 .ptags span{font-size:.75rem;background:var(--bg-soft);border:1px solid var(--line);border-radius:99px;padding:1px 9px;color:var(--ink-2)}
+/* software, outreach, visit */
+.small{font-size:.88rem;color:var(--ink-2)}
+.card .chips{margin-bottom:8px}
+.swlist{list-style:none;padding:0;margin:0}
+.swlist li{padding:12px 0;border-top:1px solid var(--line)}
+.swlist b{display:block}
+.speakers{list-style:none;padding:0;margin:0;columns:2 300px;column-gap:32px}
+.speakers li{break-inside:avoid;padding:6px 0;border-top:1px solid var(--line);font-size:.93rem}
+.speakers span{color:var(--ink-2)}
+.mapwrap{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:var(--bg-soft)}
+.mapwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pin{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 0 3px #fff;pointer-events:none}
+.pin::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:3px solid var(--accent-2);animation:ping 2s ease-out infinite}
+@keyframes ping{from{transform:scale(1);opacity:.9}to{transform:scale(4);opacity:0}}
+@media (prefers-reduced-motion:reduce){.pin::after{animation:none}}
+.addr{font-style:normal;line-height:1.7}
