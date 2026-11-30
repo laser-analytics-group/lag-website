@@ -5,7 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% if site.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
 <title>{% if title %}{{ title }} | {% endif %}{{ site.name }}, {{ site.university }}</title>
-<meta name="description" content="{{ description or home.lead }}">
+{% set desc = description or summary or home.lead %}<meta name="description" content="{{ desc }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ title or site.name }}">
+<meta property="og:description" content="{{ desc }}">
+<meta property="og:image" content="{{ site.url }}{{ ogImage or '/assets/images/home/home-banner-lab-life.jpg' }}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css?v={{ build.v }}">
 <script src="/assets/js/site.js?v={{ build.v }}" defer></script>
@@ -13,9 +19,9 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="inst"><div class="wrap">
+<nav class="inst" aria-label="University and department"><div class="wrap">
   <span><a href="{{ site.universityUrl }}">{{ site.university }}</a> · <a href="{{ site.departmentUrl }}">{{ site.department }}</a></span>
-</div></div>
+</div></nav>
 <header class="group"><div class="wrap">
   <a class="logo" href="/"><img src="/assets/images/logo-header.png" width="262" height="34" style="height:34px;width:auto" alt="Laser Analytics, Kaminski Group: home"></a>
   <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>

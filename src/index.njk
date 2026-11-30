@@ -46,7 +46,7 @@ layout: base.njk
     {% for g in home.gallery %}
     <figure class="card">
       {% if g.type == "video" and g.src %}
-      <video src="{{ g.src }}" poster="{{ g.poster }}" autoplay muted loop playsinline controls aria-label="{{ g.alt }}"></video>
+      <video src="{{ g.src }}" poster="{{ g.poster }}" muted loop playsinline controls preload="none" data-lazyplay aria-label="{{ g.alt }}"></video>
       {% else %}
       <img src="{{ g.poster or g.src }}" alt="{{ g.alt }}" loading="lazy">
       {% endif %}

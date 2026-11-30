@@ -80,3 +80,18 @@ if (plist) {
     run();
   }));
 }
+
+// Play inline movies only while they are on screen (saves data); none if reduced motion is requested
+const lazy = [...document.querySelectorAll("video[data-lazyplay]")];
+if (lazy.length) {
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (still || !("IntersectionObserver" in window)) {
+    lazy.forEach((v) => { v.controls = true; v.preload = "metadata"; });
+  } else {
+    const io = new IntersectionObserver((es) => es.forEach((e) => {
+      const v = e.target;
+      if (e.isIntersecting) { v.play().catch(() => { v.controls = true; }); } else { v.pause(); }
+    }), { rootMargin: "200px" });
+    lazy.forEach((v) => io.observe(v));
+  }
+}

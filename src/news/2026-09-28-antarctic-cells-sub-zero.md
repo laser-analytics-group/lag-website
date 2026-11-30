@@ -5,7 +5,7 @@ category: Research
 summary: With the British Antarctic Survey, we have built a microscope that films proteins inside living Antarctic fish cells below 0 °C, for the first time.
 ---
 <figure class="story-media">
-<video src="/assets/video/home-gallery-cold-mitochondria.mp4" poster="/assets/images/home/home-gallery-cold-mitochondria-poster.jpg" autoplay muted loop playsinline controls aria-label="Mitochondria and RNA machinery moving inside cold-adapted cells"></video>
+<video src="/assets/video/home-gallery-cold-mitochondria.mp4" poster="/assets/images/home/home-gallery-cold-mitochondria-poster.jpg" muted preload="none" data-lazyplay loop playsinline controls aria-label="Mitochondria and RNA machinery moving inside cold-adapted cells"></video>
 <figcaption>Mitochondria and RNA machinery on the move in cells adapted to the cold.</figcaption>
 </figure>
 
