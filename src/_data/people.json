@@ -1,0 +1,83 @@
+{
+  "intro": "Physicists, chemists, engineers and biologists working side by side, together with our partner group in molecular neuroscience.",
+  "pi": {
+    "name": "Professor Clemens Kaminski FREng",
+    "role": "Group leader",
+    "photo": "/assets/images/people/people-clemens-kaminski.jpg",
+    "alt": "Portrait of Clemens Kaminski",
+    "titles": [
+      "Professor of Chemical Physics",
+      "Head of the Department of Chemical Engineering and Biotechnology",
+      "Director of the EPSRC Centre for Doctoral Training in Sensor Technologies",
+      "Director of CamBridgeSens"
+    ],
+    "bio": "Clemens started the Laser Analytics Group and still loves nothing more than building a new instrument to answer a real biological question. His optical sensing methods have found their way into clean energy, aerospace, the car industry, pharmaceuticals and biomedical science, and in 2026 he was elected a Fellow of the Royal Academy of Engineering. He also co-founded initiatives that bring sensor technologies to researchers in low- and middle-income countries and to groups under-represented in science and engineering.",
+    "email": "cfk23@cam.ac.uk"
+  },
+  "partner": {
+    "name": "Molecular Neuroscience Group",
+    "leader": "Professor Gabriele Kaminski Schierle",
+    "email": "gsk20@cam.ac.uk",
+    "text": "We work hand in hand with the Molecular Neuroscience Group, led by Gabi Kaminski Schierle. Gabi's group studies how proteins misfold and clump together in Alzheimer's, Parkinson's and other neurodegenerative diseases, using brain organoids, neurons and cell models. Together we share instruments, projects and lab meetings, so our methods meet their biology every day."
+  },
+  "groups": [
+    {
+      "title": "Postdoctoral researchers",
+      "members": [
+        { "name": "Dr Nino Läubli", "role": "Postdoctoral researcher, Molecular Neuroscience Group", "college": "Bye-Fellow, Homerton College", "email": "nl431@cam.ac.uk" },
+        { "name": "Dr Anne-Pia Marty", "role": "EPSRC Doctoral Prize Fellow", "email": "apmm3@cam.ac.uk" },
+        { "name": "Dr Amir Rahmani", "role": "Postdoctoral researcher", "college": "College Research Associate, Wolfson College", "email": "ar2368@cam.ac.uk" },
+        { "name": "Dr Francesca van Tartwijk", "role": "Postdoctoral researcher", "college": "Rokos PDRA, Queens' College", "email": "fwv21@cam.ac.uk" },
+        { "name": "Dr Edward Ward", "role": "Assistant Research Professor", "college": "Senior Member, Robinson College", "email": "ew535@cam.ac.uk" },
+        { "name": "Dr Yutong Yuan", "role": "Postdoctoral researcher", "college": "CDT in Connected Electronic and Photonic Systems", "email": "yy498@cam.ac.uk" }
+      ]
+    },
+    {
+      "title": "PhD students",
+      "members": [
+        { "name": "S.E. Cesar-Alberi", "role": "PhD student", "college": "Fitzwilliam College", "email": "sec212@cam.ac.uk" },
+        { "name": "Stephen Devlin", "role": "PhD student", "college": "Sidney Sussex College", "email": "sd2030@cam.ac.uk" },
+        { "name": "Delong Fan", "role": "PhD student", "email": "df448@cam.ac.uk" },
+        { "name": "Yuetong Jia", "role": "PhD student", "email": "yj368@cam.ac.uk" },
+        { "name": "Anmin Li", "role": "PhD student", "college": "Hughes Hall", "email": "al2277@cam.ac.uk" },
+        { "name": "Rebecca McClelland", "role": "PhD student", "college": "Darwin College", "email": "rm994@cam.ac.uk" }
+      ]
+    }
+  ],
+  "alumni": {
+    "intro": "Many people have passed through the lab over more than twenty years. They now work in universities, industry, medicine and start-ups around the world.",
+    "phd": [
+      ["Dr Anna Scheeder", 2025, "Design and evaluation of nanoparticle systems for bacterial targeting"],
+      ["Dr Marius Brockhoff", 2024, "A machine learning approach to spike sorting to reveal neuronal signalling defects in models of neurodegeneration"],
+      ["Dr Jacob Lamb", 2024, "Development of a high resolution light sheet microscope utilising remote refocussing"],
+      ["Dr Sagnik Middya", 2023, "Transparent neural interfaces for simultaneous electrophysiology and advanced brain imaging"],
+      ["Dr Charles Christensen", 2023, "Application of machine learning to optical microscopy"],
+      ["Dr Lisa Hecker", 2021, "High speed imaging of synaptic morphology with a novel structured illumination microscope"],
+      ["Dr Sara Wagner-Valladolid", 2021, "Fluorescence-lifetime imaging microscopy to investigate protein aggregation in ageing and neurodegeneration"],
+      ["Dr Oliver Vanderpoorten", 2021, "Aberration-reduced STED microscopy for imaging in thick tissue cultures"],
+      ["Dr Pedro Vallejo Ramirez", 2020, "dSTORM superresolution imaging to study fundamental mechanisms of neurodegeneration"],
+      ["Dr Chetan Poudel", 2020, "Fluorescence lifetime imaging microscopy"],
+      ["Dr Miranda Robbins", 2019, "Can tau trafficking be inhibited by antibodies?"],
+      ["Dr Laurence Young", 2016, "Imaging protein aggregation"],
+      ["Dr Weiyue Chen", 2016, "Fluorescence lifetime imaging microscopy for quantitative biological imaging"],
+      ["Dr Aleks Chmielewski", 2015, "Development of light sheet fluorescence microscopy for applications in embryonic studies"],
+      ["Dr Jing Yan", 2014, "Microfluidic sensor platforms to investigate mechanisms of protein aggregation"],
+      ["Dr Christian Steuwe", 2013, "Surface enhanced CARS microscopy on plasmonic substrates"],
+      ["Dr Ssegawa-Ssekintu Kiwanuka", 2013, "Supercontinuum radiation for ultra-high sensitivity liquid phase sensing"],
+      ["Dr Fiona Chan", 2013, "Biophysics of protein misfolding and aggregation"],
+      ["Dr Rosalynne Watt", 2009, ""],
+      ["Dr Robin Chrystie", 2009, ""],
+      ["Dr Georg Hartung", 2008, "Laser diagnostic investigations of flame turbulence interactions under lean-premixed conditions"],
+      ["Dr Xiaowen Dai", 2008, ""],
+      ["Dr Alan Elder", 2008, ""],
+      ["Dr Iain Burns", 2006, "A sensor for combustion thermometry based on blue diode lasers"],
+      ["Dr Alex Domin", 2006, "Fluorescence resonance energy transfer analysis in living cells"],
+      ["Dr Sara Gashi", 2006, "Investigation of flame front behaviour in turbulent pre-mixed combustion systems"],
+      ["Dr Babatunde Ayoola", 2005, "Laser-based measurement of heat release rate and temperature in turbulent premixed flames"]
+    ],
+    "postdocs": ["Dr Bismoy Mazumder","Dr Meng Lu","Dr Amberley Stephens","Dr Stanislaw Makarchuk","Dr Florian Ströhl","Dr Anders Kyrsting","Dr Dora Pinotsi","Dr Weiwei Cai","Dr Pierre Mahou","Dr Zhechao Qu","Dr Toni Laurila","Dr Alessandro Esposito","Dr Johan Hult","Dr Iain Burns","Frithjof Scheel","Dr Johannes Swartling","Dr Alex Riley","Dr Laure Pillier","Dr Romain Laine","Dr Christopher Rowlands","Dr Ajay Mishra","Dr Colin Hockings"],
+    "visitors": ["Ellen Hubin","Dr Kristina Noack","Martin Hofmann","Dr Robert Kakonyi","Dr Markus Klein","József Sinkó","Amanda Haack","Ryan Greenhalgh","Loïc Reymond"],
+    "mphil": ["Kai Kronewiter","Cameron Smith","Hermes Alvarez","Mario Chemnitz","Benedicte Slee","Gabriel Obaje","Hyungsun Kim"],
+    "project": ["Rhea Middlemass","Isa Hussain","Ziqi Zhou","Stephen Devlin","Junqing Wang","Greg Chu","Martin Chan","Karol Jaworski","Jennifer Jones","Kadi Liis Saar","Rafael Siblio","Yeonju Cho","Suil Collins","James Lee","Richard Colchester","James Manton","Joanna Andrews","Tim Beeson-Jones","Gengshi Chen","Isabel Dafione","Julia Engström","Luiza Guiamaraes"]
+  }
+}

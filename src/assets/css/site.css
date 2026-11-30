@@ -161,3 +161,22 @@ table.methods tr:last-child th,table.methods tr:last-child td{border-bottom:0}
 .tour figcaption{font-size:.88rem;color:var(--ink-2);margin-top:8px}
 .hero-sm{min-height:min(52vh,440px)}.hero-sm .hero-text{padding-bottom:48px}.hero-sm .pause{bottom:16px}
 .hero h1{max-width:760px}
+/* people */
+.pi{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start}
+.pi img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid var(--accent-bright)}
+.pi h2{margin-top:0}
+.titles{list-style:none;padding:0;margin:0 0 14px;color:var(--ink-2);font-size:.95rem}
+@media (max-width:700px){.pi{grid-template-columns:1fr;gap:20px}.pi img{max-width:200px}}
+.people{list-style:none;padding:0;margin:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.person{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.person img,.person .avatar{flex:0 0 72px;width:72px;height:72px;border-radius:50%;object-fit:cover}
+.person .avatar{display:grid;place-items:center;background:var(--brand);color:var(--brand-ink);font-weight:600;font-size:1.2rem;letter-spacing:.03em}
+.person div{display:flex;flex-direction:column;min-width:0;font-size:.9rem;color:var(--ink-2)}
+.person b{color:var(--ink);font-size:1rem}
+.person a{overflow-wrap:anywhere}
+.alumni{border-top:1px solid var(--line);padding:12px 0}
+.alumni summary{cursor:pointer;font-weight:600}
+.alumni .phd{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.alumni .yr{color:var(--accent);font-weight:600;font-size:.85rem}
+.alumni .thesis{display:block;color:var(--ink-2);font-size:.88rem;font-style:italic}
+.alumni .names{line-height:1.9}

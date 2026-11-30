@@ -1,5 +1,61 @@
 ---
-layout: stub.njk
+layout: base.njk
 title: People
-intro: "The physicists, chemists, engineers and biologists of the group."
+description: "The people of the Laser Analytics Group and our partner, the Molecular Neuroscience Group."
 ---
+<div class="pagehead"><div class="wrap"><h1>People</h1><p class="lead-sm">{{ people.intro }}</p></div></div>
+
+<section class="band"><div class="wrap">
+  <div class="pi">
+    <img src="{{ people.pi.photo }}" alt="{{ people.pi.alt }}" width="480" height="480">
+    <div>
+      <span class="tag">{{ people.pi.role }}</span>
+      <h2>{{ people.pi.name }}</h2>
+      <ul class="titles">{% for t in people.pi.titles %}<li>{{ t }}</li>{% endfor %}</ul>
+      <p>{{ people.pi.bio }}</p>
+      <p><a href="mailto:{{ people.pi.email }}">{{ people.pi.email }}</a></p>
+    </div>
+  </div>
+</div></section>
+
+{% for g in people.groups %}
+<section class="band{% if loop.index % 2 %} soft{% endif %}"><div class="wrap">
+  <h2>{{ g.title }}</h2>
+  <ul class="people">
+  {% for p in g.members %}
+    <li class="person">
+      {% if p.photo %}<img src="{{ p.photo }}" alt="Portrait of {{ p.name }}" width="240" height="240">{% else %}<span class="avatar" aria-hidden="true">{{ p.name | initials }}</span>{% endif %}
+      <div><b>{{ p.name }}</b><span>{{ p.role }}</span>{% if p.college %}<span>{{ p.college }}</span>{% endif %}{% if p.email %}<a href="mailto:{{ p.email }}">{{ p.email }}</a>{% endif %}</div>
+    </li>
+  {% endfor %}
+  </ul>
+</div></section>
+{% endfor %}
+
+<section class="band soft"><div class="wrap narrow partner">
+  <div>
+    <span class="tag">Partner group</span>
+    <h2>{{ people.partner.name }}</h2>
+    <p>{{ people.partner.text }}</p>
+    <p><b>{{ people.partner.leader }}</b><br><a href="mailto:{{ people.partner.email }}">{{ people.partner.email }}</a></p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Alumni</h2>
+  <p>{{ people.alumni.intro }}</p>
+  <details class="alumni" open><summary>PhD graduates</summary>
+    <ul class="phd">{% for a in people.alumni.phd %}<li><b>{{ a[0] }}</b> <span class="yr">{{ a[1] }}</span>{% if a[2] %}<span class="thesis">{{ a[2] }}</span>{% endif %}</li>{% endfor %}</ul>
+  </details>
+  <details class="alumni"><summary>Former postdoctoral researchers</summary><p class="names">{{ people.alumni.postdocs | join(" · ") }}</p></details>
+  <details class="alumni"><summary>Former visiting researchers</summary><p class="names">{{ people.alumni.visitors | join(" · ") }}</p></details>
+  <details class="alumni"><summary>Former MPhil students</summary><p class="names">{{ people.alumni.mphil | join(" · ") }}</p></details>
+  <details class="alumni"><summary>Former project students</summary><p class="names">{{ people.alumni.project | join(" · ") }}</p></details>
+  <p>Were you part of the group? We'd love to hear what you're doing now: <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+</div></section>
+
+<section class="band soft"><div class="wrap narrow">
+  <h2>Join us</h2>
+  <p>We are always keen to hear from curious people, whether you come from physics, chemistry, engineering, biology or computing.</p>
+  <p><a class="btn" href="/join-us/">See how to join the group</a></p>
+</div></section>

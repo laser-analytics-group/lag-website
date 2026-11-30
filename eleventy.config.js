@@ -15,6 +15,7 @@ export default function (eleventyConfig) {
     api.getFilteredByGlob("src/news/*.md").sort((a, b) => b.date - a.date)
   );
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
+  eleventyConfig.addFilter("initials", (name) => { const w = String(name).replace(/^(Dr\.?|Professor|Prof\.?)\s+/i, "").split(/\s+/).filter(Boolean); return ((w[0]||"")[0] + (w.length > 1 ? w[w.length-1][0] : "")).toUpperCase(); });
   eleventyConfig.addFilter("niceDate", (d) =>
     new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })
   );
