@@ -1,0 +1,16 @@
+[
+  {"id":"neurodegeneration","label":"Neurodegeneration","words":["neurodegenerat","alzheimer","parkinson","huntington","amyloid"," tau","synuclein","prion","aggregat","misfold","als ","tdp-43","fus "]},
+  {"id":"cancer","label":"Cancer","words":["cancer","tumour","tumor","oncog","carcinoma","glioblastoma","leukaem","leukem","metasta"]},
+  {"id":"virus","label":"Viruses and infection","words":["virus","viral","sars","covid","hiv","influenza","herpes","rsv","infection","bacteri","antibiotic","pathogen"]},
+  {"id":"flim","label":"FLIM","words":["flim","fluorescence lifetime","lifetime imaging","fret"]},
+  {"id":"sted","label":"STED","words":["sted","stimulated emission depletion"]},
+  {"id":"storm","label":"STORM / single molecule","words":[" storm","dstorm"," palm","single-molecule","single molecule","localization microscopy","localisation microscopy","smlm","single particle track"]},
+  {"id":"lightsheet","label":"Light-sheet","words":["light sheet","light-sheet","lightsheet","spim","selective plane"]},
+  {"id":"sim","label":"SIM","words":["structured illumination"," sim ","sim)","(sim"]},
+  {"id":"expansion","label":"Expansion microscopy","words":["expansion microscopy"]},
+  {"id":"ai","label":"AI and machine learning","words":["machine learning","deep learning","neural network","artificial intelligence","segmentation","denois"]},
+  {"id":"organelles","label":"Organelles","words":["endoplasmic reticulum","mitochondri","lysosom","organelle","golgi","nucleus","nuclear"]},
+  {"id":"organoids","label":"Organoids and neurons","words":["organoid","neuron","neural","brain","synap","astrocyte","microglia"]},
+  {"id":"sensing","label":"Sensing and spectroscopy","words":["sensor","sensing","spectroscop","supercontinuum","absorption","raman","cars ","combustion","flame","laser-induced"]},
+  {"id":"instrumentation","label":"Instruments and methods","words":["microscope","instrument","open-source","open source","optical","adaptive optics","novel method"]}
+]

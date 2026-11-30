@@ -180,3 +180,20 @@ table.methods tr:last-child th,table.methods tr:last-child td{border-bottom:0}
 .alumni .yr{color:var(--accent);font-weight:600;font-size:.85rem}
 .alumni .thesis{display:block;color:var(--ink-2);font-size:.88rem;font-style:italic}
 .alumni .names{line-height:1.9}
+/* publications */
+.pubsearch{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:16px}
+.pubsearch input{flex:1 1 280px;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.pubsearch select{font:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.pubsearch label{font-weight:600;font-size:.9rem}
+.pubtopics{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.pubtopics button{font:inherit;font-size:.88rem;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:5px 13px;cursor:pointer}
+.pubtopics button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pubcount{color:var(--ink-2);font-size:.9rem}
+.publist{list-style:none;padding:0;margin:0}
+.publist li{padding:14px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:2px}
+.publist .ptitle{font-weight:600}
+.publist .ptitle a{color:var(--ink);text-decoration-color:var(--accent-bright)}
+.publist .pauth{font-size:.9rem;color:var(--ink-2)}
+.publist .pjour{font-size:.9rem}
+.ptags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.ptags span{font-size:.75rem;background:var(--bg-soft);border:1px solid var(--line);border-radius:99px;padding:1px 9px;color:var(--ink-2)}

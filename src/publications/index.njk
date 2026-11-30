@@ -1,5 +1,34 @@
 ---
-layout: stub.njk
+layout: base.njk
 title: Publications
-intro: "Recent highlights and our full publication list."
+description: "Search the Laser Analytics Group's publications by keyword, topic and year."
 ---
+<div class="pagehead"><div class="wrap"><h1>Publications</h1><p class="lead-sm">Our papers, searchable by keyword, topic and method.</p></div></div>
+
+<section class="band"><div class="wrap">
+{% if publications.length %}
+  <div class="pubsearch">
+    <label for="pubq">Search</label>
+    <input id="pubq" type="search" placeholder="Title, author, journal or keyword" autocomplete="off">
+    <label for="pubyear">Year</label>
+    <select id="pubyear"><option value="">All years</option>{% set yrs = [] %}{% for p in publications %}{% if not (p.year in yrs) %}{% set yrs = (yrs.push(p.year), yrs) %}<option>{{ p.year }}</option>{% endif %}{% endfor %}</select>
+  </div>
+  <div class="pubtopics" role="group" aria-label="Filter by topic">
+    <button type="button" aria-pressed="true" data-t="">All topics</button>{% for t in pubtopics %}<button type="button" aria-pressed="false" data-t="{{ t.id }}">{{ t.label }}</button>{% endfor %}
+  </div>
+  <p class="pubcount" aria-live="polite"><span id="pubn">{{ publications.length }}</span> of {{ publications.length }} publications</p>
+  <ol class="publist">
+  {% for p in publications %}
+    <li data-year="{{ p.year }}" data-tags="{{ p.tags | join(' ') }}">
+      <span class="ptitle">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
+      <span class="pauth">{{ p.authors }}</span>
+      <span class="pjour"><i>{{ p.journal }}</i>{% if p.volume %} {{ p.volume }}{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %} ({{ p.year }})</span>
+      {% if p.tags.length %}<span class="ptags">{% for t in p.tags %}{% for x in pubtopics %}{% if x.id == t %}<span>{{ x.label }}</span>{% endif %}{% endfor %}{% endfor %}</span>{% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+  <p id="pubnone" class="note" hidden>No publications match. Try another word or topic.</p>
+{% else %}
+  <p class="note">The full publication list is being added.</p>
+{% endif %}
+</div></section>

@@ -52,3 +52,31 @@ fbtns.forEach((b) => b.addEventListener("click", () => {
     c.hidden = b.dataset.f !== "all" && !c.dataset.tags.split(" ").includes(b.dataset.f);
   });
 }));
+
+// Publications: search, topic and year filters
+const plist = document.querySelector(".publist");
+if (plist) {
+  const items = [...plist.children];
+  const q = document.getElementById("pubq"), yr = document.getElementById("pubyear");
+  const tbtns = [...document.querySelectorAll(".pubtopics button")];
+  let topic = "";
+  const run = () => {
+    const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let n = 0;
+    items.forEach((li) => {
+      const text = li.textContent.toLowerCase();
+      const ok = (!topic || li.dataset.tags.split(" ").includes(topic))
+        && (!yr.value || li.dataset.year === yr.value)
+        && words.every((w) => text.includes(w));
+      li.hidden = !ok; if (ok) n++;
+    });
+    document.getElementById("pubn").textContent = n;
+    document.getElementById("pubnone").hidden = n > 0;
+  };
+  q.addEventListener("input", run); yr.addEventListener("change", run);
+  tbtns.forEach((b) => b.addEventListener("click", () => {
+    topic = b.dataset.t;
+    tbtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    run();
+  }));
+}
