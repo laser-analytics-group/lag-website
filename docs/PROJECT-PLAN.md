@@ -137,6 +137,8 @@ in `src/_redirects`.
 
 ## Change log
 
+- 1 Dec 2026 (later): 273 of 276 papers now have DOIs and link straight to the paper; 223 abstracts are searched (not shown), loaded only when someone types. GitHub job "Fetch DOIs and abstracts" (Actions tab, Run workflow) tops them up. Topic suggestions from abstracts in docs/topic-suggestions.md.
+
 - 1 Dec 2026: Visit the lab map now uses OpenStreetMap's own marker, so the pin stays on the building when you pan or zoom. Publications re-tagged by hand (20 topics, including a new Reviews and perspectives category); search explained on the page.
 
 | Date | Change |
