@@ -98,9 +98,19 @@
     "intro": "Many people have passed through the lab over more than twenty years. They now work in universities, industry, medicine and start-ups around the world.",
     "phd": [
       [
+        "Dr Yutong Yuan",
+        2026,
+        "Quantitative single particle tracking for studying protein dynamics and interactions in live cells"
+      ],
+      [
         "Dr Anna Scheeder",
         2025,
         "Design and evaluation of nanoparticle systems for bacterial targeting"
+      ],
+      [
+        "Dr Anne-Pia Marty",
+        2025,
+        "Cool microscopes and cold fish: uncovering mechanisms of cold adaptation at the subcellular and molecular level in <i>H. antarcticus</i>"
       ],
       [
         "Dr Marius Brockhoff",
@@ -121,6 +131,11 @@
         "Dr Charles Christensen",
         2023,
         "Application of machine learning to optical microscopy"
+      ],
+      [
+        "Dr Lucia Wunderlich",
+        2023,
+        "Development and application of optical microscopy tools for the study of axon guidance"
       ],
       [
         "Dr Lisa Hecker",
