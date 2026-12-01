@@ -28,7 +28,8 @@ jobs:
       - run: npm ci
       # The site is served from https://<org>.github.io/lag-website/ until it moves to its own domain.
       # When a custom domain is set up, remove --pathprefix.
-      - run: npx @11ty/eleventy --pathprefix=/${{ github.event.repository.name }}/
+      # - run: npx @11ty/eleventy --pathprefix=/${{ github.event.repository.name }}/
+      - run: npx @11ty/eleventy 
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
