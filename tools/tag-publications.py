@@ -1,21 +1,22 @@
 #!/usr/bin/env python3
-"""Add topic tags to src/_data/publications.json from keywords in title/abstract.
+"""Suggest topic tags for NEW papers in src/_data/publications.json.
 
-Keeps any tags already set by hand (field "tags"); only adds new ones.
-Keywords live in src/_data/pubtopics.json, so edit that file to tune tagging.
+Tags on existing papers were checked by hand and are never changed by this script.
+It only fills in papers that have no "tags" field yet, using keywords from
+src/_data/pubtopics.json. Check its suggestions before publishing.
 Run:  python3 tools/tag-publications.py
 """
 import json, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent / "src" / "_data"
 topics = json.loads((root / "pubtopics.json").read_text())
 pubs = json.loads((root / "publications.json").read_text())
+new = 0
 for p in pubs:
-    text = " " + " ".join([p.get("title", ""), p.get("abstract", ""), p.get("keywords", "")]).lower() + " "
-    tags = set(p.get("tags", []))
-    for t in topics:
-        if any(w in text for w in t["words"]):
-            tags.add(t["id"])
-    p["tags"] = sorted(tags)
+    if "tags" in p:
+        continue
+    text = " " + " ".join([p.get("title", ""), p.get("journal", "")]).lower() + " "
+    p["tags"] = sorted({t["id"] for t in topics if any(w in text for w in t["words"])})
+    new += 1
 pubs.sort(key=lambda p: (-int(p.get("year", 0)), p.get("n", 0)))
 (root / "publications.json").write_text(json.dumps(pubs, ensure_ascii=False, indent=1) + "\n")
-print(f"Tagged {len(pubs)} publications")
+print(f"Suggested tags for {new} new paper(s); {len(pubs)} in total")

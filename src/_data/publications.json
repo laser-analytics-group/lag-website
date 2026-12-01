@@ -8,7 +8,7 @@
   "volume": "",
   "pages": "",
   "tags": [
-   "instrumentation",
+   "instruments",
    "superres"
   ]
  },
@@ -22,7 +22,8 @@
   "pages": "033101",
   "tags": [
    "cold",
-   "instrumentation"
+   "instruments",
+   "review"
   ]
  },
  {
@@ -33,7 +34,11 @@
   "journal": "J. Cell Sci.",
   "volume": "139(21)",
   "pages": "jcs265374",
-  "tags": []
+  "tags": [
+   "organelles",
+   "review",
+   "superres"
+  ]
  },
  {
   "n": 4,
@@ -45,7 +50,7 @@
   "pages": "",
   "tags": [
    "flim",
-   "instrumentation",
+   "instruments",
    "neurodegeneration"
   ]
  },
@@ -58,7 +63,9 @@
   "volume": "10(2)",
   "pages": "2401757",
   "tags": [
-   "instrumentation",
+   "ai",
+   "instruments",
+   "review",
    "superres"
   ]
  },
@@ -71,9 +78,10 @@
   "volume": "17(1)",
   "pages": "2639",
   "tags": [
+   "neurodegeneration",
    "organelles",
-   "sensing",
-   "storm"
+   "smlm",
+   "software"
   ]
  },
  {
@@ -85,8 +93,8 @@
   "volume": "e25762",
   "pages": "",
   "tags": [
-   "materials",
-   "virus"
+   "infection",
+   "materials"
   ]
  },
  {
@@ -99,7 +107,7 @@
   "pages": "11382–11387",
   "tags": [
    "flim",
-   "instrumentation"
+   "software"
   ]
  },
  {
@@ -112,7 +120,7 @@
   "pages": "2401682",
   "tags": [
    "cold",
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -125,8 +133,7 @@
   "pages": "22609–22621",
   "tags": [
    "ai",
-   "flim",
-   "instrumentation"
+   "flim"
   ]
  },
  {
@@ -138,7 +145,7 @@
   "volume": "7(2)",
   "pages": "026005",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -150,8 +157,10 @@
   "volume": "11(11)",
   "pages": "eadr4155",
   "tags": [
+   "ai",
    "neurodegeneration",
-   "organoids"
+   "neurons",
+   "software"
   ]
  },
  {
@@ -163,8 +172,8 @@
   "volume": "37(51)",
   "pages": "e01985",
   "tags": [
-   "organelles",
-   "virus"
+   "infection",
+   "spectroscopy"
   ]
  },
  {
@@ -176,8 +185,9 @@
   "volume": "",
   "pages": "",
   "tags": [
-   "instrumentation",
-   "organelles"
+   "organelles",
+   "review",
+   "superres"
   ]
  },
  {
@@ -202,7 +212,8 @@
   "volume": "13",
   "pages": "045001",
   "tags": [
-   "instrumentation"
+   "instruments",
+   "software"
   ]
  },
  {
@@ -214,8 +225,7 @@
   "volume": "16(1)",
   "pages": "10285",
   "tags": [
-   "neurodegeneration",
-   "organelles"
+   "neurodegeneration"
   ]
  },
  {
@@ -227,7 +237,7 @@
   "volume": "72(10)",
   "pages": "1915–1929",
   "tags": [
-   "organoids"
+   "neurons"
   ]
  },
  {
@@ -239,7 +249,7 @@
   "volume": "146(46)",
   "pages": "31529–31537",
   "tags": [
-   "organelles"
+   "materials"
   ]
  },
  {
@@ -264,8 +274,8 @@
   "pages": "2402967",
   "tags": [
    "ai",
-   "instrumentation",
-   "organoids",
+   "instruments",
+   "neurons",
    "sim",
    "superres"
   ]
@@ -280,7 +290,8 @@
   "pages": "1074–1088",
   "tags": [
    "ai",
-   "instrumentation"
+   "instruments",
+   "sim"
   ]
  },
  {
@@ -293,7 +304,7 @@
   "pages": "e2148232024",
   "tags": [
    "neurodegeneration",
-   "organoids"
+   "neurons"
   ]
  },
  {
@@ -305,7 +316,7 @@
   "volume": "229(3)",
   "pages": "680–690",
   "tags": [
-   "virus"
+   "infection"
   ]
  },
  {
@@ -318,7 +329,8 @@
   "pages": "569–579",
   "tags": [
    "ai",
-   "organelles"
+   "organelles",
+   "software"
   ]
  },
  {
@@ -330,8 +342,8 @@
   "volume": "145(51)",
   "pages": "28240–28250",
   "tags": [
-   "materials",
-   "virus"
+   "infection",
+   "materials"
   ]
  },
  {
@@ -343,8 +355,8 @@
   "volume": "15(10)",
   "pages": "12766",
   "tags": [
-   "sensing",
-   "virus"
+   "infection",
+   "spectroscopy"
   ]
  },
  {
@@ -368,7 +380,7 @@
   "volume": "15(29)",
   "pages": "12245–12254",
   "tags": [
-   "organoids"
+   "neurons"
   ]
  },
  {
@@ -380,7 +392,7 @@
   "volume": "23(5)",
   "pages": "1629–1636",
   "tags": [
-   "storm"
+   "smlm"
   ]
  },
  {
@@ -392,7 +404,7 @@
   "volume": "17(8)",
   "pages": "679–687",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -405,7 +417,7 @@
   "pages": "526",
   "tags": [
    "neurodegeneration",
-   "organoids"
+   "neurons"
   ]
  },
  {
@@ -417,8 +429,9 @@
   "volume": "14(2)",
   "pages": "834–845",
   "tags": [
-   "instrumentation",
-   "lightsheet"
+   "instruments",
+   "lightsheet",
+   "software"
   ]
  },
  {
@@ -430,9 +443,8 @@
   "volume": "9(6)",
   "pages": "3632–3642",
   "tags": [
-   "organelles",
-   "sensing",
-   "virus"
+   "infection",
+   "spectroscopy"
   ]
  },
  {
@@ -457,9 +469,8 @@
   "pages": "7836",
   "tags": [
    "ai",
-   "instrumentation",
+   "instruments",
    "sim",
-   "sted",
    "superres"
   ]
  },
@@ -472,7 +483,8 @@
   "volume": "6(11)",
   "pages": "2101328",
   "tags": [
-   "organelles"
+   "organelles",
+   "review"
   ]
  },
  {
@@ -484,7 +496,8 @@
   "volume": "287(3)",
   "pages": "138–147",
   "tags": [
-   "flim"
+   "flim",
+   "software"
   ]
  },
  {
@@ -497,6 +510,7 @@
   "pages": "100277",
   "tags": [
    "organelles",
+   "smlm",
    "superres"
   ]
  },
@@ -509,10 +523,9 @@
   "volume": "18(7)",
   "pages": "e1010629",
   "tags": [
-   "instrumentation",
-   "neurodegeneration",
-   "organelles",
-   "virus"
+   "infection",
+   "instruments",
+   "organelles"
   ]
  },
  {
@@ -524,8 +537,8 @@
   "volume": "122(15)",
   "pages": "12495–12543",
   "tags": [
-   "instrumentation",
    "materials",
+   "review",
    "superres"
   ]
  },
@@ -538,9 +551,8 @@
   "volume": "38(29)",
   "pages": "8773",
   "tags": [
-   "instrumentation",
-   "organelles",
-   "virus"
+   "infection",
+   "instruments"
   ]
  },
  {
@@ -552,7 +564,8 @@
   "volume": "94(13)",
   "pages": "5367–5374",
   "tags": [
-   "neurodegeneration"
+   "neurodegeneration",
+   "spectroscopy"
   ]
  },
  {
@@ -564,7 +577,6 @@
   "volume": "8(14)",
   "pages": "eabm2094",
   "tags": [
-   "materials",
    "organelles"
   ]
  },
@@ -577,7 +589,7 @@
   "volume": "5(2)",
   "pages": "1995–2005",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -589,8 +601,9 @@
   "volume": "8(1)",
   "pages": "eabl4895",
   "tags": [
+   "infection",
    "organelles",
-   "virus"
+   "superres"
   ]
  },
  {
@@ -602,7 +615,7 @@
   "volume": "12(1)",
   "pages": "6580",
   "tags": [
-   "virus"
+   "infection"
   ]
  },
  {
@@ -614,7 +627,9 @@
   "volume": "61(13)",
   "pages": "e202112218",
   "tags": [
-   "sensing"
+   "infection",
+   "review",
+   "spectroscopy"
   ]
  },
  {
@@ -626,7 +641,7 @@
   "volume": "9(9)",
   "pages": "2103835",
   "tags": [
-   "instrumentation",
+   "instruments",
    "superres"
   ]
  },
@@ -651,7 +666,8 @@
   "volume": "10",
   "pages": "258",
   "tags": [
-   "instrumentation"
+   "neurons",
+   "review"
   ]
  },
  {
@@ -663,9 +679,9 @@
   "volume": "159",
   "pages": "105475",
   "tags": [
-   "instrumentation",
    "neurodegeneration",
    "organelles",
+   "review",
    "superres"
   ]
  },
@@ -678,7 +694,7 @@
   "volume": "64(9)",
   "pages": "294211",
   "tags": [
-   "instrumentation",
+   "instruments",
    "superres"
   ]
  },
@@ -690,7 +706,9 @@
   "journal": "PNAS",
   "volume": "118(46)",
   "pages": "e2017708118",
-  "tags": []
+  "tags": [
+   "cancer"
+  ]
  },
  {
   "n": 55,
@@ -701,7 +719,7 @@
   "volume": "22(12)",
   "pages": "439–453",
   "tags": [
-   "virus"
+   "infection"
   ]
  },
  {
@@ -736,7 +754,9 @@
   "journal": "Oxid. Med. Cell. Longev.",
   "volume": "2021",
   "pages": "8842926",
-  "tags": []
+  "tags": [
+   "neurons"
+  ]
  },
  {
   "n": 59,
@@ -747,8 +767,9 @@
   "volume": "12(5)",
   "pages": "2720–2733",
   "tags": [
-   "instrumentation",
+   "ai",
    "sim",
+   "software",
    "superres"
   ]
  },
@@ -761,7 +782,7 @@
   "volume": "413(4)",
   "pages": "1203–1214",
   "tags": [
-   "instrumentation",
+   "instruments",
    "superres"
   ]
  },
@@ -774,7 +795,7 @@
   "volume": "296",
   "pages": "",
   "tags": [
-   "virus"
+   "infection"
   ]
  },
  {
@@ -786,7 +807,7 @@
   "volume": "5(1)",
   "pages": "",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -798,7 +819,7 @@
   "volume": "21(2)",
   "pages": "938–945",
   "tags": [
-   "instrumentation",
+   "materials",
    "neurodegeneration"
   ]
  },
@@ -811,7 +832,7 @@
   "volume": "589(7842)",
   "pages": "468–473",
   "tags": [
-   "neurodegeneration"
+   "materials"
   ]
  },
  {
@@ -823,8 +844,8 @@
   "volume": "13(6)",
   "pages": "e201960222",
   "tags": [
-   "instrumentation",
-   "organoids"
+   "instruments",
+   "neurons"
   ]
  },
  {
@@ -836,7 +857,7 @@
   "volume": "9(1)",
   "pages": "165",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -860,8 +881,9 @@
   "volume": "4(6)",
   "pages": "555–566",
   "tags": [
-   "neurodegeneration",
-   "virus"
+   "infection",
+   "materials",
+   "review"
   ]
  },
  {
@@ -873,7 +895,7 @@
   "volume": "45(17)",
   "pages": "4931–4934",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -885,10 +907,10 @@
   "volume": "11(9)",
   "pages": "5032–5044",
   "tags": [
-   "instrumentation",
+   "expansion",
+   "infection",
    "lightsheet",
-   "superres",
-   "virus"
+   "superres"
   ]
  },
  {
@@ -913,7 +935,7 @@
   "volume": "11(2)",
   "pages": "e02684-19",
   "tags": [
-   "virus"
+   "infection"
   ]
  },
  {
@@ -925,8 +947,8 @@
   "volume": "59(31)",
   "pages": "12698–12702",
   "tags": [
-   "materials",
-   "virus"
+   "infection",
+   "materials"
   ]
  },
  {
@@ -938,7 +960,7 @@
   "volume": "11(4)",
   "pages": "2098–2108",
   "tags": [
-   "instrumentation",
+   "instruments",
    "sim",
    "superres"
   ]
@@ -952,7 +974,7 @@
   "volume": "30(2)",
   "pages": "753–766",
   "tags": [
-   "organoids"
+   "neurons"
   ]
  },
  {
@@ -965,7 +987,7 @@
   "pages": "024005",
   "tags": [
    "flim",
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -977,7 +999,8 @@
   "volume": "3(1)",
   "pages": "31–42",
   "tags": [
-   "instrumentation"
+   "instruments",
+   "spectroscopy"
   ]
  },
  {
@@ -989,8 +1012,8 @@
   "volume": "17(2)",
   "pages": "021001",
   "tags": [
-   "instrumentation",
-   "neurodegeneration"
+   "neurodegeneration",
+   "review"
   ]
  },
  {
@@ -1015,7 +1038,8 @@
   "volume": "9(1)",
   "pages": "15693",
   "tags": [
-   "instrumentation"
+   "instruments",
+   "software"
   ]
  },
  {
@@ -1027,7 +1051,7 @@
   "volume": "5(1)",
   "pages": "40",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -1039,8 +1063,8 @@
   "volume": "29(11)",
   "pages": "3605–3619.e10",
   "tags": [
-   "organelles",
-   "organoids"
+   "neurons",
+   "organelles"
   ]
  },
  {
@@ -1052,7 +1076,7 @@
   "volume": "8",
   "pages": "e48718",
   "tags": [
-   "organoids"
+   "neurons"
   ]
  },
  {
@@ -1064,7 +1088,7 @@
   "volume": "27(18)",
   "pages": "25280–25292",
   "tags": [
-   "instrumentation",
+   "instruments",
    "superres"
   ]
  },
@@ -1077,7 +1101,7 @@
   "volume": "29(27)",
   "pages": "1900126",
   "tags": [
-   "instrumentation",
+   "instruments",
    "materials",
    "superres"
   ]
@@ -1091,8 +1115,7 @@
   "volume": "9(1)",
   "pages": "6425",
   "tags": [
-   "cold",
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -1117,7 +1140,6 @@
   "pages": "1628–1636",
   "tags": [
    "flim",
-   "instrumentation",
    "neurodegeneration"
   ]
  },
@@ -1130,7 +1152,6 @@
   "volume": "294(5)",
   "pages": "1478–1487",
   "tags": [
-   "instrumentation",
    "neurodegeneration"
   ]
  },
@@ -1143,7 +1164,6 @@
   "volume": "294(1)",
   "pages": "257–268",
   "tags": [
-   "instrumentation",
    "neurodegeneration",
    "superres"
   ]
@@ -1157,8 +1177,9 @@
   "volume": "36(2)",
   "pages": "A139–A153",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "instruments",
+   "review",
+   "spectroscopy"
   ]
  },
  {
@@ -1182,7 +1203,7 @@
   "volume": "31(23)",
   "pages": "9887–9894",
   "tags": [
-   "instrumentation",
+   "instruments",
    "materials"
   ]
  },
@@ -1196,10 +1217,9 @@
   "pages": "e40183",
   "tags": [
    "ai",
-   "instrumentation",
+   "infection",
    "sim",
-   "superres",
-   "virus"
+   "superres"
   ]
  },
  {
@@ -1223,7 +1243,8 @@
   "volume": "20(10)",
   "pages": "1118–1125",
   "tags": [
-   "organelles"
+   "organelles",
+   "smlm"
   ]
  },
  {
@@ -1247,8 +1268,8 @@
   "volume": "8(1)",
   "pages": "5630",
   "tags": [
-   "instrumentation",
-   "storm",
+   "instruments",
+   "smlm",
    "superres"
   ]
  },
@@ -1284,7 +1305,9 @@
   "journal": "ACS Appl. Mater. Interfaces",
   "volume": "10(24)",
   "pages": "20783–20789",
-  "tags": []
+  "tags": [
+   "materials"
+  ]
  },
  {
   "n": 102,
@@ -1296,7 +1319,7 @@
   "pages": "712",
   "tags": [
    "neurodegeneration",
-   "organoids"
+   "neurons"
   ]
  },
  {
@@ -1308,7 +1331,7 @@
   "volume": "43(4)",
   "pages": "663–666",
   "tags": [
-   "instrumentation",
+   "instruments",
    "lightsheet"
   ]
  },
@@ -1333,8 +1356,7 @@
   "volume": "6(1)",
   "pages": "014004",
   "tags": [
-   "instrumentation",
-   "materials"
+   "instruments"
   ]
  },
  {
@@ -1346,8 +1368,6 @@
   "volume": "19",
   "pages": "27987–27996",
   "tags": [
-   "cold",
-   "instrumentation",
    "neurodegeneration"
   ]
  },
@@ -1372,7 +1392,7 @@
   "volume": "95(4)",
   "pages": "852–868.e8",
   "tags": [
-   "organoids"
+   "neurons"
   ]
  },
  {
@@ -1384,7 +1404,6 @@
   "volume": "42(13)",
   "pages": "2511–2514",
   "tags": [
-   "instrumentation",
    "sim",
    "superres"
   ]
@@ -1410,9 +1429,8 @@
   "volume": "7(1)",
   "pages": "709",
   "tags": [
-   "instrumentation",
-   "organoids",
-   "storm"
+   "neurons",
+   "smlm"
   ]
  },
  {
@@ -1424,11 +1442,7 @@
   "volume": "11",
   "pages": "104",
   "tags": [
-   "cold",
-   "instrumentation",
-   "neurodegeneration",
-   "organelles",
-   "organoids",
+   "neurons",
    "sted",
    "superres"
   ]
@@ -1442,8 +1456,8 @@
   "volume": "15(1)",
   "pages": "24",
   "tags": [
-   "instrumentation",
-   "organelles"
+   "organelles",
+   "spectroscopy"
   ]
  },
  {
@@ -1467,7 +1481,8 @@
   "volume": "27(7)",
   "pages": "468–479",
   "tags": [
-   "neurodegeneration"
+   "neurodegeneration",
+   "review"
   ]
  },
  {
@@ -1479,7 +1494,6 @@
   "volume": "9(3)",
   "pages": "206–210",
   "tags": [
-   "instrumentation",
    "neurodegeneration",
    "superres"
   ]
@@ -1492,7 +1506,9 @@
   "journal": "Anal. Chem.",
   "volume": "89(2)",
   "pages": "1092–1101",
-  "tags": []
+  "tags": [
+   "instruments"
+  ]
  },
  {
   "n": 118,
@@ -1503,7 +1519,7 @@
   "volume": "11",
   "pages": "69",
   "tags": [
-   "instrumentation"
+   "software"
   ]
  },
  {
@@ -1515,7 +1531,9 @@
   "volume": "59",
   "pages": "1–31",
   "tags": [
-   "sensing"
+   "combustion",
+   "review",
+   "spectroscopy"
   ]
  },
  {
@@ -1563,7 +1581,7 @@
   "volume": "111",
   "pages": "e53988",
   "tags": [
-   "instrumentation",
+   "instruments",
    "sim",
    "superres"
   ]
@@ -1577,7 +1595,8 @@
   "volume": "6(4)",
   "pages": "20160034",
   "tags": [
-   "sensing"
+   "review",
+   "spectroscopy"
   ]
  },
  {
@@ -1589,6 +1608,7 @@
   "volume": "354(6313)",
   "pages": "aah4949",
   "tags": [
+   "materials",
    "neurodegeneration"
   ]
  },
@@ -1602,7 +1622,7 @@
   "pages": "12563",
   "tags": [
    "neurodegeneration",
-   "organoids"
+   "neurons"
   ]
  },
  {
@@ -1614,10 +1634,9 @@
   "volume": "4",
   "pages": "022004",
   "tags": [
-   "instrumentation",
-   "organoids",
-   "sensing",
-   "storm",
+   "neurons",
+   "review",
+   "smlm",
    "superres"
   ]
  },
@@ -1630,8 +1649,8 @@
   "volume": "3(4)",
   "pages": "041807",
   "tags": [
-   "instrumentation",
    "neurodegeneration",
+   "review",
    "superres"
   ]
  },
@@ -1644,7 +1663,7 @@
   "volume": "3(6)",
   "pages": "667–677",
   "tags": [
-   "instrumentation",
+   "review",
    "sim",
    "superres"
   ]
@@ -1658,9 +1677,7 @@
   "volume": "6(4)",
   "pages": "20160018",
   "tags": [
-   "sensing",
-   "sted",
-   "superres"
+   "spectroscopy"
   ]
  },
  {
@@ -1673,7 +1690,8 @@
   "pages": "3815–3819",
   "tags": [
    "neurodegeneration",
-   "organoids"
+   "neurons",
+   "superres"
   ]
  },
  {
@@ -1684,7 +1702,9 @@
   "journal": "JACS",
   "volume": "138(9)",
   "pages": "3046–3057",
-  "tags": []
+  "tags": [
+   "neurodegeneration"
+  ]
  },
  {
   "n": 133,
@@ -1695,7 +1715,7 @@
   "volume": "17(1)",
   "pages": "21–39",
   "tags": [
-   "virus"
+   "infection"
   ]
  },
  {
@@ -1720,8 +1740,8 @@
   "volume": "",
   "pages": "",
   "tags": [
-   "instrumentation",
-   "storm",
+   "smlm",
+   "software",
    "superres"
   ]
  },
@@ -1734,7 +1754,6 @@
   "volume": "21(51)",
   "pages": "18539–18542",
   "tags": [
-   "instrumentation",
    "materials",
    "superres"
   ]
@@ -1747,7 +1766,9 @@
   "journal": "Interface Focus",
   "volume": "5(4)",
   "pages": "20150052",
-  "tags": []
+  "tags": [
+   "review"
+  ]
  },
  {
   "n": 138,
@@ -1758,6 +1779,7 @@
   "volume": "3",
   "pages": "030201",
   "tags": [
+   "review",
    "superres"
   ]
  },
@@ -1771,7 +1793,7 @@
   "pages": "23511–23525",
   "tags": [
    "flim",
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -1795,7 +1817,7 @@
   "volume": "15(5)",
   "pages": "3217–3223",
   "tags": [
-   "storm",
+   "smlm",
    "superres"
   ]
  },
@@ -1808,7 +1830,7 @@
   "volume": "5",
   "pages": "9385",
   "tags": [
-   "instrumentation",
+   "instruments",
    "lightsheet"
   ]
  },
@@ -1845,9 +1867,8 @@
   "volume": "6",
   "pages": "5980",
   "tags": [
-   "instrumentation",
-   "superres",
-   "virus"
+   "infection",
+   "superres"
   ]
  },
  {
@@ -1871,8 +1892,8 @@
   "volume": "3(1)",
   "pages": "014002",
   "tags": [
-   "instrumentation",
    "sim",
+   "software",
    "superres"
   ]
  },
@@ -1885,7 +1906,8 @@
   "volume": "119(1)",
   "pages": "29–35",
   "tags": [
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -1897,7 +1919,7 @@
   "volume": "9(6)",
   "pages": "e100526",
   "tags": [
-   "instrumentation",
+   "instruments",
    "organelles"
   ]
  },
@@ -1910,8 +1932,7 @@
   "volume": "137(11)",
   "pages": "2909–2915",
   "tags": [
-   "neurodegeneration",
-   "organoids"
+   "neurodegeneration"
   ]
  },
  {
@@ -1935,8 +1956,7 @@
   "volume": "11(7)",
   "pages": "075601",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -1948,7 +1968,8 @@
   "volume": "104(15)",
   "pages": "154106",
   "tags": [
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -1960,7 +1981,8 @@
   "volume": "5(3)",
   "pages": "778–787",
   "tags": [
-   "instrumentation",
+   "smlm",
+   "software",
    "superres"
   ]
  },
@@ -1985,8 +2007,8 @@
   "volume": "104(3)",
   "pages": "034101",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -1998,7 +2020,6 @@
   "volume": "14(1)",
   "pages": "339–345",
   "tags": [
-   "instrumentation",
    "neurodegeneration",
    "superres"
   ]
@@ -2013,9 +2034,7 @@
   "pages": "337–349",
   "tags": [
    "flim",
-   "instrumentation",
-   "neurodegeneration",
-   "sensing"
+   "organelles"
   ]
  },
  {
@@ -2026,7 +2045,9 @@
   "journal": "Micromachines",
   "volume": "4(4)",
   "pages": "402–413",
-  "tags": []
+  "tags": [
+   "instruments"
+  ]
  },
  {
   "n": 160,
@@ -2037,7 +2058,7 @@
   "volume": "138(21)",
   "pages": "6372–6379",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2050,9 +2071,7 @@
   "pages": "1191–1198",
   "tags": [
    "cancer",
-   "neurodegeneration",
-   "organelles",
-   "superres"
+   "organelles"
   ]
  },
  {
@@ -2064,8 +2083,7 @@
   "volume": "21(9)",
   "pages": "10978–10988",
   "tags": [
-   "instrumentation",
-   "storm",
+   "smlm",
    "superres"
   ]
  },
@@ -2078,8 +2096,8 @@
   "volume": "15(9)",
   "pages": "094012",
   "tags": [
-   "instrumentation",
-   "storm",
+   "review",
+   "smlm",
    "superres"
   ]
  },
@@ -2126,7 +2144,7 @@
   "volume": "185(1)",
   "pages": "180–199",
   "tags": [
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -2138,7 +2156,7 @@
   "volume": "1(1)",
   "pages": "12",
   "tags": [
-   "instrumentation",
+   "smlm",
    "superres"
   ]
  },
@@ -2163,7 +2181,7 @@
   "volume": "84(13)",
   "pages": "5489–5493",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2175,7 +2193,7 @@
   "volume": "20(6)",
   "pages": "6316–6324",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2188,7 +2206,7 @@
   "pages": "1–9",
   "tags": [
    "neurodegeneration",
-   "organoids"
+   "neurons"
   ]
  },
  {
@@ -2210,8 +2228,7 @@
   "volume": "38(7)",
   "pages": "0705003",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2223,7 +2240,7 @@
   "volume": "11(12)",
   "pages": "5339–5343",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2235,8 +2252,9 @@
   "volume": "225(11-12)",
   "pages": "1343–1366",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion",
+   "review",
+   "spectroscopy"
   ]
  },
  {
@@ -2248,7 +2266,6 @@
   "volume": "133(33)",
   "pages": "12902–12905",
   "tags": [
-   "instrumentation",
    "neurodegeneration",
    "superres"
   ]
@@ -2262,7 +2279,7 @@
   "volume": "83(10)",
   "pages": "3963–3967",
   "tags": [
-   "instrumentation"
+   "spectroscopy"
   ]
  },
  {
@@ -2285,7 +2302,9 @@
   "journal": "ChemPhysChem",
   "volume": "12(3)",
   "pages": "423–424",
-  "tags": []
+  "tags": [
+   "review"
+  ]
  },
  {
   "n": 181,
@@ -2296,7 +2315,7 @@
   "volume": "19(3)",
   "pages": "2546–2555",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -2308,7 +2327,7 @@
   "volume": "102(2)",
   "pages": "271–278",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2321,9 +2340,7 @@
   "pages": "673–680",
   "tags": [
    "flim",
-   "instrumentation",
-   "neurodegeneration",
-   "sensing"
+   "neurodegeneration"
   ]
  },
  {
@@ -2335,9 +2352,7 @@
   "volume": "12(3)",
   "pages": "500–509",
   "tags": [
-   "flim",
-   "instrumentation",
-   "materials"
+   "flim"
   ]
  },
  {
@@ -2349,7 +2364,7 @@
   "volume": "100(6)",
   "pages": "1438–1445",
   "tags": [
-   "virus"
+   "infection"
   ]
  },
  {
@@ -2361,7 +2376,8 @@
   "volume": "33(1)",
   "pages": "799–806",
   "tags": [
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -2373,8 +2389,7 @@
   "volume": "158(7)",
   "pages": "1372–1390",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -2396,7 +2411,7 @@
   "volume": "35(24)",
   "pages": "4145–4147",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2408,7 +2423,7 @@
   "volume": "18(25)",
   "pages": "26113–26122",
   "tags": [
-   "instrumentation"
+   "spectroscopy"
   ]
  },
  {
@@ -2430,7 +2445,7 @@
   "volume": "82(17)",
   "pages": "7498–7501",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2442,7 +2457,8 @@
   "volume": "48(10)",
   "pages": "1055–1063",
   "tags": [
-   "virus"
+   "infection",
+   "review"
   ]
  },
  {
@@ -2454,8 +2470,8 @@
   "volume": "15(3)",
   "pages": "030517",
   "tags": [
-   "instrumentation",
-   "virus"
+   "infection",
+   "instruments"
   ]
  },
  {
@@ -2467,8 +2483,7 @@
   "volume": "99(3)",
   "pages": "953–960",
   "tags": [
-   "instrumentation",
-   "virus"
+   "infection"
   ]
  },
  {
@@ -2480,7 +2495,7 @@
   "volume": "84(13)",
   "pages": "6782–6798",
   "tags": [
-   "virus"
+   "infection"
   ]
  },
  {
@@ -2492,7 +2507,6 @@
   "volume": "395(3)",
   "pages": "627–642",
   "tags": [
-   "instrumentation",
    "neurodegeneration"
   ]
  },
@@ -2505,7 +2519,7 @@
   "volume": "135(1)",
   "pages": "133–139",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2517,7 +2531,7 @@
   "volume": "99(1)",
   "pages": "385–391",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -2529,7 +2543,7 @@
   "volume": "63(12)",
   "pages": "1389–1395",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2542,7 +2556,7 @@
   "pages": "23181–23203",
   "tags": [
    "flim",
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -2554,7 +2568,8 @@
   "volume": "17(25)",
   "pages": "22747–22760",
   "tags": [
-   "instrumentation"
+   "instruments",
+   "software"
   ]
  },
  {
@@ -2566,8 +2581,7 @@
   "volume": "103(18)",
   "pages": "183902",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2579,7 +2593,7 @@
   "volume": "96(4)",
   "pages": "843–862",
   "tags": [
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -2591,8 +2605,8 @@
   "volume": "34(16)",
   "pages": "2492–2494",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -2604,8 +2618,7 @@
   "volume": "55(6)",
   "pages": "1369–1382",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2617,7 +2630,7 @@
   "volume": "5(4)",
   "pages": "e1000339",
   "tags": [
-   "virus"
+   "infection"
   ]
  },
  {
@@ -2630,7 +2643,7 @@
   "pages": "1557–1570",
   "tags": [
    "flim",
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -2642,7 +2655,8 @@
   "volume": "6(suppl_1)",
   "pages": "S1–S2",
   "tags": [
-   "instrumentation"
+   "instruments",
+   "review"
   ]
  },
  {
@@ -2653,7 +2667,9 @@
   "journal": "J. R. Soc. Interface",
   "volume": "6(suppl_1)",
   "pages": "S59–S81",
-  "tags": []
+  "tags": [
+   "flim"
+  ]
  },
  {
   "n": 211,
@@ -2664,7 +2680,7 @@
   "volume": "46(1)",
   "pages": "27–41",
   "tags": [
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -2677,8 +2693,7 @@
   "pages": "e3780",
   "tags": [
    "flim",
-   "instrumentation",
-   "virus"
+   "infection"
   ]
  },
  {
@@ -2690,7 +2705,7 @@
   "volume": "16(22)",
   "pages": "17972–17981",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -2702,8 +2717,8 @@
   "volume": "93(4)",
   "pages": "907–914",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -2715,7 +2730,7 @@
   "volume": "24(22)",
   "pages": "13182–13185",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -2727,7 +2742,7 @@
   "volume": "19(12)",
   "pages": "125503",
   "tags": [
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -2739,7 +2754,7 @@
   "volume": "10(12)",
   "pages": "1827–1830",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2751,8 +2766,9 @@
   "volume": "92(3)",
   "pages": "367–378",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "instruments",
+   "review",
+   "spectroscopy"
   ]
  },
  {
@@ -2764,8 +2780,7 @@
   "volume": "125",
   "pages": "11",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "instruments"
   ]
  },
  {
@@ -2777,8 +2792,7 @@
   "volume": "47(15)",
   "pages": "5686–5697",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2790,7 +2804,7 @@
   "volume": "16(14)",
   "pages": "10178–10188",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2802,7 +2816,7 @@
   "volume": "20(3)",
   "pages": "035110",
   "tags": [
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -2814,7 +2828,7 @@
   "volume": "47(11)",
   "pages": "2042–2045",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -2826,8 +2840,8 @@
   "volume": "4(1)",
   "pages": "49–56",
   "tags": [
-   "flim",
-   "instrumentation"
+   "cancer",
+   "flim"
   ]
  },
  {
@@ -2839,8 +2853,7 @@
   "volume": "25(2)",
   "pages": "452–462",
   "tags": [
-   "flim",
-   "instrumentation"
+   "flim"
   ]
  },
  {
@@ -2852,8 +2865,7 @@
   "volume": "90(1)",
   "pages": "47–53",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2865,8 +2877,8 @@
   "volume": "31(1)",
   "pages": "775–782",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -2878,7 +2890,7 @@
   "volume": "31(1)",
   "pages": "1319–1326",
   "tags": [
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -2890,7 +2902,7 @@
   "volume": "15(18)",
   "pages": "11385–11395",
   "tags": [
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2902,7 +2914,7 @@
   "volume": "227(3)",
   "pages": "203–215",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -2914,7 +2926,7 @@
   "volume": "42(5)",
   "pages": "812–819",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -2927,7 +2939,7 @@
   "pages": "4101–4109",
   "tags": [
    "flim",
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -2939,8 +2951,7 @@
   "volume": "25(3)",
   "pages": "820–824",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -2963,7 +2974,7 @@
   "pages": "166–180",
   "tags": [
    "flim",
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -2975,8 +2986,9 @@
   "volume": "17(9)",
   "pages": "2485–2493",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion",
+   "instruments",
+   "spectroscopy"
   ]
  },
  {
@@ -2988,8 +3000,7 @@
   "volume": "14(12)",
   "pages": "5456–5467",
   "tags": [
-   "flim",
-   "instrumentation"
+   "flim"
   ]
  },
  {
@@ -3011,7 +3022,7 @@
   "volume": "88(15)",
   "pages": "153901",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -3023,8 +3034,7 @@
   "volume": "47(8)",
   "pages": "2689–2698",
   "tags": [
-   "neurodegeneration",
-   "sensing"
+   "materials"
   ]
  },
  {
@@ -3036,7 +3046,7 @@
   "volume": "63(5)",
   "pages": "905–909",
   "tags": [
-   "instrumentation"
+   "spectroscopy"
   ]
  },
  {
@@ -3048,7 +3058,7 @@
   "volume": "144(1-2)",
   "pages": "1–16",
   "tags": [
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3060,8 +3070,7 @@
   "volume": "81(6)",
   "pages": "757–760",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -3073,7 +3082,7 @@
   "volume": "143(1-2)",
   "pages": "37–55",
   "tags": [
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3085,8 +3094,9 @@
   "volume": "219",
   "pages": "747–774",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion",
+   "review",
+   "spectroscopy"
   ]
  },
  {
@@ -3098,8 +3108,7 @@
   "volume": "30(1)",
   "pages": "701–709",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3111,7 +3120,7 @@
   "volume": "30(1)",
   "pages": "809–817",
   "tags": [
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3123,8 +3132,8 @@
   "volume": "30(1)",
   "pages": "1535–1543",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -3136,7 +3145,8 @@
   "volume": "44(18)",
   "pages": "3637",
   "tags": [
-   "instrumentation"
+   "review",
+   "spectroscopy"
   ]
  },
  {
@@ -3148,7 +3158,7 @@
   "volume": "44(18)",
   "pages": "3675–3685",
   "tags": [
-   "instrumentation"
+   "spectroscopy"
   ]
  },
  {
@@ -3160,8 +3170,7 @@
   "volume": "79(4)",
   "pages": "491–495",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -3183,8 +3192,8 @@
   "volume": "29(8)",
   "pages": "827–829",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -3196,9 +3205,7 @@
   "volume": "45(1)",
   "pages": "25–32",
   "tags": [
-   "instrumentation",
-   "materials",
-   "organelles"
+   "materials"
   ]
  },
  {
@@ -3210,7 +3217,7 @@
   "volume": "19(3)",
   "pages": "199–218",
   "tags": [
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3222,7 +3229,7 @@
   "volume": "42(9)",
   "pages": "1551–1563",
   "tags": [
-   "instrumentation"
+   "instruments"
   ]
  },
  {
@@ -3234,8 +3241,7 @@
   "volume": "33(2)",
   "pages": "265–269",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3247,8 +3253,8 @@
   "volume": "41",
   "pages": "5002–5014",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion",
+   "instruments"
   ]
  },
  {
@@ -3260,8 +3266,7 @@
   "volume": "29",
   "pages": "679–685",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3273,9 +3278,7 @@
   "volume": "64(6)",
   "pages": "063816",
   "tags": [
-   "cold",
-   "neurodegeneration",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -3287,7 +3290,8 @@
   "volume": "12(8)",
   "pages": "1294–1303",
   "tags": [
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -3299,8 +3303,7 @@
   "volume": "8(5)",
   "pages": "278–287",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3312,8 +3315,7 @@
   "volume": "28(1)",
   "pages": "399–405",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3325,8 +3327,7 @@
   "volume": "17(12)",
   "pages": "2148–2156",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3338,7 +3339,7 @@
   "volume": "71(5)",
   "pages": "711–716",
   "tags": [
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3350,7 +3351,8 @@
   "volume": "25(19)",
   "pages": "1469–1471",
   "tags": [
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -3362,8 +3364,7 @@
   "volume": "70(2)",
   "pages": "287–294",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3375,8 +3376,7 @@
   "volume": "39(6)",
   "pages": "1042–1048",
   "tags": [
-   "cold",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -3388,8 +3388,7 @@
   "volume": "68(4)",
   "pages": "757–760",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion"
   ]
  },
  {
@@ -3401,7 +3400,8 @@
   "volume": "27(1)",
   "pages": "85–93",
   "tags": [
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -3413,7 +3413,8 @@
   "volume": "106(13)",
   "pages": "5324–5332",
   "tags": [
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -3425,8 +3426,8 @@
   "volume": "36(3)",
   "pages": "731–734",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -3438,9 +3439,7 @@
   "volume": "64(1)",
   "pages": "103–109",
   "tags": [
-   "sensing",
-   "sted",
-   "superres"
+   "spectroscopy"
   ]
  },
  {
@@ -3452,9 +3451,7 @@
   "volume": "129(1-2)",
   "pages": "38–43",
   "tags": [
-   "cold",
-   "instrumentation",
-   "sensing"
+   "spectroscopy"
   ]
  },
  {
@@ -3466,7 +3463,8 @@
   "volume": "62(1)",
   "pages": "39–44",
   "tags": [
-   "sensing"
+   "combustion",
+   "spectroscopy"
   ]
  },
  {
@@ -3478,8 +3476,7 @@
   "volume": "61(6)",
   "pages": "585–592",
   "tags": [
-   "instrumentation",
-   "sensing"
+   "spectroscopy"
   ]
  }
 ]

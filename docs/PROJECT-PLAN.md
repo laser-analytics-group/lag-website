@@ -137,6 +137,8 @@ in `src/_redirects`.
 
 ## Change log
 
+- 1 Dec 2026: Visit the lab map now uses OpenStreetMap's own marker, so the pin stays on the building when you pan or zoom. Publications re-tagged by hand (20 topics, including a new Reviews and perspectives category); search explained on the page.
+
 | Date | Change |
 | --- | --- |
 | 2026-12-01 | Plan moved into the repository as the master copy. |

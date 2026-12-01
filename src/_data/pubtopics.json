@@ -1,21 +1,42 @@
 [
  {
+  "id": "review",
+  "label": "Reviews and perspectives",
+  "words": [
+   "review",
+   "perspective",
+   "advances in",
+   "frontiers in",
+   "where next",
+   "how far have we come",
+   "introduction"
+  ]
+ },
+ {
   "id": "neurodegeneration",
-  "label": "Neurodegeneration",
+  "label": "Neurodegeneration and protein aggregation",
   "words": [
    "neurodegenerat",
    "alzheimer",
    "parkinson",
-   "huntington",
    "amyloid",
-   " tau",
+   " tau ",
    "synuclein",
-   "prion",
-   "aggregat",
    "misfold",
-   "als ",
-   "tdp-43",
+   "aggregation",
    "fus "
+  ]
+ },
+ {
+  "id": "neurons",
+  "label": "Neurons and the brain",
+  "words": [
+   "neuron",
+   "neural",
+   "brain",
+   "synap",
+   "axon",
+   "astrocyte"
   ]
  },
  {
@@ -25,70 +46,37 @@
    "cancer",
    "tumour",
    "tumor",
-   "oncog",
-   "carcinoma",
-   "glioblastoma",
-   "leukaem",
-   "leukem",
-   "metasta"
+   "brca",
+   "doxorubicin"
   ]
  },
  {
-  "id": "virus",
-  "label": "Viruses and infection",
+  "id": "infection",
+  "label": "Viruses and bacteria",
   "words": [
    "virus",
    "viral",
    "sars",
-   "covid",
    "hiv",
-   "influenza",
-   "herpes",
-   "rsv",
-   "infection",
+   "hsv",
    "bacteri",
+   "antimicrobial",
    "antibiotic",
    "pathogen",
    "plasmodium",
-   "malaria",
-   "pseudomonas",
-   "antimicrobial"
+   "malaria"
   ]
  },
  {
-  "id": "superres",
-  "label": "Super-resolution",
+  "id": "organelles",
+  "label": "Organelles and cell biology",
   "words": [
-   "super-resolution",
-   "superresolution",
-   "superresolving",
-   "nanoscopy",
-   "sted",
-   "storm",
-   "structured illumination",
-   "localization",
-   "localisation"
-  ]
- },
- {
-  "id": "materials",
-  "label": "Materials and drug delivery",
-  "words": [
-   "nanoparticle",
-   "metal-organic",
-   "metal–organic",
-   "mof",
-   "drug deliver",
-   "nanocarrier",
-   "polymer",
-   "liposome",
-   "dna nanostruct",
-   "nanoformulation",
-   "perovskite",
-   "silk",
-   "peptide self-assembly",
-   "hydrogel",
-   "payload"
+   "endoplasmic reticulum",
+   "mitochondri",
+   "lysosom",
+   "organelle",
+   "golgi",
+   "condensat"
   ]
  },
  {
@@ -97,41 +85,42 @@
   "words": [
    "extreme cold",
    "cold-adapted",
-   "antarctic",
-   "polar"
+   "antarctic"
   ]
  },
  {
-  "id": "flim",
-  "label": "FLIM",
+  "id": "superres",
+  "label": "Super-resolution",
   "words": [
-   "flim",
-   "fluorescence lifetime",
-   "lifetime imaging",
-   "fret"
+   "super-resolution",
+   "superresolution",
+   "nanoscopy"
   ]
  },
  {
   "id": "sted",
   "label": "STED",
   "words": [
-   "sted",
-   "stimulated emission depletion"
+   " sted"
   ]
  },
  {
-  "id": "storm",
-  "label": "STORM / single molecule",
+  "id": "smlm",
+  "label": "STORM and single molecules",
   "words": [
-   " storm",
-   "dstorm",
-   " palm",
+   "storm",
    "single-molecule",
    "single molecule",
    "localization microscopy",
    "localisation microscopy",
-   "smlm",
-   "single particle track"
+   "single particle"
+  ]
+ },
+ {
+  "id": "sim",
+  "label": "SIM",
+  "words": [
+   "structured illumination"
   ]
  },
  {
@@ -140,26 +129,24 @@
   "words": [
    "light sheet",
    "light-sheet",
-   "lightsheet",
-   "spim",
-   "selective plane"
-  ]
- },
- {
-  "id": "sim",
-  "label": "SIM",
-  "words": [
-   "structured illumination",
-   " sim ",
-   "sim)",
-   "(sim"
+   "lightsheet"
   ]
  },
  {
   "id": "expansion",
   "label": "Expansion microscopy",
   "words": [
-   "expansion microscopy"
+   "expansion microscopy",
+   "sample expansion"
+  ]
+ },
+ {
+  "id": "flim",
+  "label": "FLIM and FRET",
+  "words": [
+   "flim",
+   "fluorescence lifetime",
+   "fret"
   ]
  },
  {
@@ -169,87 +156,58 @@
    "machine learning",
    "deep learning",
    "neural network",
-   "artificial intelligence",
-   "segmentation",
-   "denois"
+   "self-supervised"
   ]
  },
  {
-  "id": "organelles",
-  "label": "Organelles",
+  "id": "software",
+  "label": "Software and open tools",
   "words": [
-   "endoplasmic reticulum",
-   "mitochondri",
-   "lysosom",
-   "organelle",
-   "golgi",
-   "nucleus",
-   "nuclear",
-   "subcellular",
-   "microtubule",
-   "ribosom",
-   "condensat",
-   "cytoplasm",
-   "membrane"
+   "software",
+   "open-source",
+   "open source"
   ]
  },
  {
-  "id": "organoids",
-  "label": "Organoids and neurons",
-  "words": [
-   "organoid",
-   "neuron",
-   "neural",
-   "brain",
-   "synap",
-   "astrocyte",
-   "microglia",
-   "axon"
-  ]
- },
- {
-  "id": "sensing",
-  "label": "Sensing and spectroscopy",
-  "words": [
-   "sensor",
-   "sensing",
-   "spectroscop",
-   "supercontinuum",
-   "absorption",
-   "raman",
-   "cars ",
-   "combustion",
-   "flame",
-   "laser-induced",
-   "diagnostic",
-   "fluorescence imaging of reactive",
-   "engine"
-  ]
- },
- {
-  "id": "instrumentation",
+  "id": "instruments",
   "label": "Instruments and methods",
   "words": [
    "microscope",
-   "instrument",
-   "open-source",
-   "open source",
-   "optical",
-   "adaptive optics",
-   "novel method",
-   "microscopy",
-   "nanoscopy",
-   "fiber",
-   "fibre",
-   "endoscop",
-   "volumetric",
-   "microfluidic",
-   "nanofluidic",
-   "laser",
-   "on-chip",
-   "chip",
-   "autofocus",
-   "imaging"
+   "microscopy system",
+   "instrument"
+  ]
+ },
+ {
+  "id": "materials",
+  "label": "Materials and drug delivery",
+  "words": [
+   "nanoparticle",
+   "metal-organic",
+   "metal–organic",
+   "drug deliver",
+   "nanocarrier",
+   "polymer",
+   "liposome"
+  ]
+ },
+ {
+  "id": "spectroscopy",
+  "label": "Spectroscopy and sensing",
+  "words": [
+   "spectroscop",
+   "supercontinuum",
+   "absorption",
+   "sensor",
+   "sensing"
+  ]
+ },
+ {
+  "id": "combustion",
+  "label": "Combustion and flames",
+  "words": [
+   "flame",
+   "combustion",
+   "engine"
   ]
  }
 ]
