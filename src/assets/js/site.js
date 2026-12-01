@@ -26,6 +26,17 @@ if (hero && pause) {
   });
 }
 
+// Software banner: pause the panning code image
+const pan = document.querySelector(".codepan"), panBtn = document.querySelector(".pan-pause");
+if (pan && panBtn) {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) panBtn.hidden = true;
+  panBtn.addEventListener("click", () => {
+    const p = pan.classList.toggle("paused");
+    panBtn.textContent = p ? "Play animation" : "Pause animation";
+    panBtn.setAttribute("aria-pressed", String(p));
+  });
+}
+
 // Research: scale explorer tabs
 const tabs = [...document.querySelectorAll('.scale [role="tab"]')];
 const selectTab = (t) => {
