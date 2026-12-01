@@ -16,6 +16,12 @@ description: "The people of the Laser Analytics Group and our partner, the Molec
       <p><a href="mailto:{{ people.pi.email }}">{{ people.pi.email }}</a></p>
     </div>
   </div>
+  {% if people.ea %}<div class="ea">
+    <span class="avatar" aria-hidden="true">{{ people.ea.name | initials }}</span>
+    <div><h3>{{ people.ea.name }}</h3><span class="ea-role">{{ people.ea.role }}</span>
+    <p>{{ people.ea.text }}</p>
+    <p><a href="mailto:{{ people.ea.email }}">{{ people.ea.email }}</a></p></div>
+  </div>{% endif %}
 </div></section>
 
 {% for g in people.groups %}

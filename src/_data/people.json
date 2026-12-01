@@ -140,7 +140,7 @@
       [
         "Dr Pedro Vallejo Ramirez",
         2020,
-        "dSTORM superresolution imaging to study fundamental mechanisms of neurodegeneration"
+        "Optical imaging methods for the study of disease models from the nano to the mesoscale"
       ],
       [
         "Dr Chetan Poudel",
@@ -195,7 +195,7 @@
       [
         "Dr Robin Chrystie",
         2009,
-        ""
+        "Development of novel laser diagnostic techniques for the quantitative study of premixed flames"
       ],
       [
         "Dr Georg Hartung",
@@ -205,12 +205,12 @@
       [
         "Dr Xiaowen Dai",
         2008,
-        ""
+        "Studies of environmentally responsive polymer systems using fluorescence microscopy techniques"
       ],
       [
         "Dr Alan Elder",
         2008,
-        ""
+        "Quantitative fluorescence microscopy"
       ],
       [
         "Dr Iain Burns",
@@ -302,5 +302,11 @@
       "Julia Engström",
       "Luiza Guiamaraes"
     ]
+  },
+  "ea": {
+    "name": "Karen Scrivener",
+    "role": "Executive assistant to Clemens",
+    "email": "kes24@cam.ac.uk",
+    "text": "Karen is the person who keeps the group running, and sane. She organises Clemens’s diary, our visitors, events, purchasing and paperwork, and somehow finds time to help every one of us along the way. If you want something done, or don’t know who to ask, ask Karen."
   }
 }
