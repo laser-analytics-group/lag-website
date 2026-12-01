@@ -59,12 +59,18 @@ if (plist) {
   const items = [...plist.children];
   const q = document.getElementById("pubq"), yr = document.getElementById("pubyear");
   const tbtns = [...document.querySelectorAll(".pubtopics button")];
-  let topic = "";
+  let topic = "", abs = null;
+  // Abstracts are searched but not shown; fetched only once someone types
+  const loadAbs = () => {
+    if (abs || !plist.dataset.abstracts) return;
+    abs = {};
+    fetch(plist.dataset.abstracts).then((r) => r.ok ? r.json() : {}).then((d) => { abs = d; run(); }).catch(() => {});
+  };
   const run = () => {
     const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
     let n = 0;
     items.forEach((li) => {
-      const text = li.textContent.toLowerCase();
+      const text = (li.textContent + " " + ((abs && abs[li.dataset.n]) || "")).toLowerCase();
       const ok = (!topic || li.dataset.tags.split(" ").includes(topic))
         && (!yr.value || li.dataset.year === yr.value)
         && words.every((w) => text.includes(w));
@@ -73,7 +79,7 @@ if (plist) {
     document.getElementById("pubn").textContent = n;
     document.getElementById("pubnone").hidden = n > 0;
   };
-  q.addEventListener("input", run); yr.addEventListener("change", run);
+  q.addEventListener("input", () => { loadAbs(); run(); }); yr.addEventListener("change", run);
   tbtns.forEach((b) => b.addEventListener("click", () => {
     topic = b.dataset.t;
     tbtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));

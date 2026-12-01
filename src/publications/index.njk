@@ -17,9 +17,9 @@ description: "Search the Laser Analytics Group's publications by keyword, topic 
     <button type="button" aria-pressed="true" data-t="">All topics</button>{% for t in pubtopics %}<button type="button" aria-pressed="false" data-t="{{ t.id }}">{{ t.label }}</button>{% endfor %}
   </div>
   <p class="pubcount" aria-live="polite"><span id="pubn">{{ publications.length }}</span> of {{ publications.length }} publications</p>
-  <ol class="publist">
+  <ol class="publist" data-abstracts="{{ '/publications/abstracts.json' | url }}?v={{ build.v }}">
   {% for p in publications %}
-    <li data-year="{{ p.year }}" data-tags="{{ p.tags | join(' ') }}">
+    <li data-n="{{ p.n }}" data-year="{{ p.year }}" data-tags="{{ p.tags | join(' ') }}">
       <span class="ptitle"><a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}https://scholar.google.com/scholar?q={{ ('"' + p.title + '"') | urlencode }}{% endif %}">{{ p.title }}</a></span>
       <span class="pauth">{{ p.authors | replace("Kaminski CF", "<b>Kaminski CF</b>") | safe }}</span>
       <span class="pjour"><i>{{ p.journal }}</i>{% if p.volume %} {{ p.volume }}{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %} ({{ p.year }})</span>
@@ -29,6 +29,6 @@ description: "Search the Laser Analytics Group's publications by keyword, topic 
   </ol>
   <p id="pubnone" class="note" hidden>No publications match. Try another word or topic.</p>
 {% else %}
-  <p class="note">How the search works: every word you type must appear somewhere in a paper's title, authors, journal, year or topic labels. Topics were assigned by hand from the titles; if a paper is in the wrong topic, please tell us or edit <code>src/_data/publications.json</code>.</p>
+  <p class="note">How the search works: every word you type must appear somewhere in a paper's title, authors, journal, year, topic labels or abstract (where we have one; abstracts are searched but not shown). Topics were assigned by hand from the titles; if a paper is in the wrong topic, please tell us or edit <code>src/_data/publications.json</code>.</p>
 {% endif %}
 </div></section>

@@ -12,15 +12,16 @@ import json, re, time, html, difflib, pathlib, urllib.parse, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "lag-website-doi-lookup/1.0 (https://github.com/laser-analytics-group/lag-website)"}
 
-def get(url, tries=3):
+def get(url, tries=4):
+    time.sleep(0.6 if "openalex" in url else 0.2)
     for i in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
                 return r.read().decode("utf-8")
         except Exception as e:
-            if i == tries - 1:
+            if getattr(e, "code", 0) == 404 or i == tries - 1:
                 print("  fail", url[:90], e); return None
-            time.sleep(2 + 3 * i)
+            time.sleep((15 if getattr(e, "code", 0) == 429 else 2) * (i + 1))
 
 def norm(s):
     s = html.unescape(re.sub(r"<[^>]+>", " ", s or "")).lower()
@@ -98,7 +99,7 @@ def main():
         rec.update(doi=(doi or "").lower(), source=src, score=round(score, 3), matched_title=mt or "", has_abstract=bool(ab))
         if ab: abstracts[str(p["n"])] = ab
         out.append(rec)
-        print(p["n"], rec["doi"] or "-", rec["score"], "abs" if ab else "")
+        print(p["n"], rec["doi"] or "-", rec["score"], "abs" if ab else "", flush=True)
     (ROOT / "tools/data").mkdir(exist_ok=True)
     (ROOT / "tools/data/doi-matches.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
     (ROOT / "src/_data/abstracts.json").write_text(json.dumps(abstracts, ensure_ascii=False, indent=0) + "\n")
