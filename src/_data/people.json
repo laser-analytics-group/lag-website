@@ -103,6 +103,11 @@
         "Quantitative single particle tracking for studying protein dynamics and interactions in live cells"
       ],
       [
+        "Dr Sofia Kapsiani",
+        2026,
+        "Machine learning and advanced microscopy for studying protein aggregation in neurodegeneration"
+      ],
+      [
         "Dr Anna Scheeder",
         2025,
         "Design and evaluation of nanoparticle systems for bacterial targeting"
@@ -138,6 +143,16 @@
         "Development and application of optical microscopy tools for the study of axon guidance"
       ],
       [
+        "Dr Francesca van Tartwijk",
+        null,
+        "The role of RNA-binding protein FUS in axonal organisation and disease"
+      ],
+      [
+        "Dr Luca Mascheroni",
+        2022,
+        "Super-resolved volumetric optical imaging of virus-infected cells"
+      ],
+      [
         "Dr Lisa Hecker",
         2021,
         "High speed imaging of synaptic morphology with a novel structured illumination microscope"
@@ -166,6 +181,16 @@
         "Dr Miranda Robbins",
         2019,
         "Can tau trafficking be inhibited by antibodies?"
+      ],
+      [
+        "Dr Marcus Fantham",
+        2018,
+        "Hardware, software and applications of super-resolution microscopy"
+      ],
+      [
+        "Dr Florian Ströhl",
+        2017,
+        "Theoretical and experimental concepts to increase the performance of structured illumination microscopy"
       ],
       [
         "Dr Laurence Young",
@@ -203,6 +228,11 @@
         "Biophysics of protein misfolding and aggregation"
       ],
       [
+        "Dr Jakob Mauritz",
+        2011,
+        "Homeostasis and volume regulation in the <i>Plasmodium falciparum</i>-infected red blood cell"
+      ],
+      [
         "Dr Rosalynne Watt",
         2009,
         "Ultra-sensitive and high-speed gas phase sensing with supercontinuum radiation"
@@ -213,11 +243,6 @@
         "Development of novel laser diagnostic techniques for the quantitative study of premixed flames"
       ],
       [
-        "Dr Georg Hartung",
-        2008,
-        "Laser diagnostic investigations of flame turbulence interactions under lean-premixed conditions"
-      ],
-      [
         "Dr Xiaowen Dai",
         2008,
         "Studies of environmentally responsive polymer systems using fluorescence microscopy techniques"
@@ -226,6 +251,11 @@
         "Dr Alan Elder",
         2008,
         "Quantitative fluorescence microscopy"
+      ],
+      [
+        "Dr Georg Hartung",
+        2007,
+        "Laser diagnostic investigations of flame turbulence interactions under lean-premixed conditions"
       ],
       [
         "Dr Iain Burns",

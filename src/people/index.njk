@@ -51,7 +51,7 @@ description: "The people of the Laser Analytics Group and our partner, the Molec
   <h2>Alumni</h2>
   <p>{{ people.alumni.intro }}</p>
   <details class="alumni" open><summary>PhD graduates</summary>
-    <ul class="phd">{% for a in people.alumni.phd %}<li><b>{{ a[0] }}</b> <span class="yr">{{ a[1] }}</span>{% if a[2] %}<span class="thesis">{{ a[2] | safe }}</span>{% endif %}</li>{% endfor %}</ul>
+    <ul class="phd">{% for a in people.alumni.phd %}<li><b>{{ a[0] }}</b> {% if a[1] %}<span class="yr">{{ a[1] }}</span>{% endif %}{% if a[2] %}<span class="thesis">{{ a[2] | safe }}</span>{% endif %}</li>{% endfor %}</ul>
   </details>
   <details class="alumni"><summary>Former postdoctoral researchers</summary><p class="names">{{ people.alumni.postdocs | join(" · ") }}</p></details>
   <details class="alumni"><summary>Former visiting researchers</summary><p class="names">{{ people.alumni.visitors | join(" · ") }}</p></details>
