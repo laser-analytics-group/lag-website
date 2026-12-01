@@ -2,20 +2,21 @@ name: Fetch DOIs and abstracts
 on: workflow_dispatch
 permissions:
   contents: write
+concurrency: fetch-dois
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: python3 -u tools/fetch-dois.py
-        timeout-minutes: 90
-      - name: Save results to the doi-lookup branch
+        timeout-minutes: 45
+        continue-on-error: true
+      - name: Save results (even if the lookup stopped early)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git checkout -B doi-lookup
           git add tools/data/doi-matches.json src/_data/abstracts.json
-          git commit -m "DOI and abstract lookup results"
-          git push -f origin doi-lookup
+          git diff --cached --quiet || { git commit -m "Update abstracts and DOI matches [lookup]"; git pull --rebase -q origin main; git push origin HEAD:main; }

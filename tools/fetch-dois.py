@@ -2,107 +2,94 @@
 """Find DOIs and abstracts for the papers in src/_data/publications.json.
 
 Runs in GitHub Actions (workflow "Fetch DOIs and abstracts"), because the
-databases are not reachable from every machine. Matches each title against
-OpenAlex, then Crossref; fetches abstracts from OpenAlex, Crossref or PubMed.
-Writes tools/data/doi-matches.json (for review) and src/_data/abstracts.json.
-Papers that already have a "doi" in publications.json are only topped up with
-an abstract. Nothing in publications.json is changed by this script.
+databases are not reachable from every machine. Resumable: papers that already
+have an abstract in src/_data/abstracts.json are skipped, and results are saved
+every 10 papers, so a stopped run loses little.
+
+- Papers without a "doi": the title is matched in Crossref (similarity >= 0.9).
+  Matches are written to tools/data/doi-matches.json for review; they are NOT
+  added to publications.json automatically.
+- Abstracts: Crossref, then PubMed, then OpenAlex (OpenAlex rate-limits hard).
 """
 import json, re, time, html, difflib, pathlib, urllib.parse, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "lag-website-doi-lookup/1.0 (https://github.com/laser-analytics-group/lag-website)"}
+ABS = ROOT / "src/_data/abstracts.json"
+MATCH = ROOT / "tools/data/doi-matches.json"
+oa_blocked = False
 
-def get(url, tries=4):
-    time.sleep(0.6 if "openalex" in url else 0.2)
+def get(url, tries=3):
+    global oa_blocked
+    oa = "openalex" in url
+    if oa and oa_blocked: return None
+    time.sleep(0.5 if oa else 0.15)
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
                 return r.read().decode("utf-8")
         except Exception as e:
-            if getattr(e, "code", 0) == 404 or i == tries - 1:
-                print("  fail", url[:90], e); return None
-            time.sleep((15 if getattr(e, "code", 0) == 429 else 2) * (i + 1))
+            code = getattr(e, "code", 0)
+            if code == 429 and oa:
+                oa_blocked = True; print("  OpenAlex rate limit: skipping it from now on", flush=True); return None
+            if code in (400, 404) or i == tries - 1:
+                return None
+            time.sleep(3 * (i + 1))
 
 def norm(s):
     s = html.unescape(re.sub(r"<[^>]+>", " ", s or "")).lower()
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
-def sim(a, b):
-    return difflib.SequenceMatcher(None, norm(a), norm(b)).ratio()
-
-def openalex(p):
-    q = urllib.parse.quote(re.sub(r"[,:;|()]", " ", p["title"])[:250])
-    y = int(p["year"])
-    t = get(f"https://api.openalex.org/works?filter=title.search:{q},publication_year:{y-1}-{y+1}&per-page=5")
-    best = None
-    for w in (json.loads(t)["results"] if t else []):
-        s = sim(p["title"], w.get("title") or "")
-        if not best or s > best[0]: best = (s, w)
-    return best
-
-def crossref(p):
-    q = urllib.parse.quote(f'{p["title"]} {p["authors"].split(",")[0]} {p["year"]}')
-    t = get(f"https://api.crossref.org/works?query.bibliographic={q}&rows=5&select=DOI,title,abstract,issued")
-    best = None
-    for w in (json.loads(t)["message"]["items"] if t else []):
-        s = sim(p["title"], (w.get("title") or [""])[0])
-        if not best or s > best[0]: best = (s, w)
-    return best
-
-def oa_abstract(w):
-    inv = (w or {}).get("abstract_inverted_index")
-    if not inv: return ""
-    pos = sorted((i, word) for word, ids in inv.items() for i in ids)
-    return " ".join(word for _, word in pos)
-
 def clean(a):
     a = html.unescape(re.sub(r"<[^>]+>", " ", a or ""))
-    a = re.sub(r"^\s*(abstract|summary)\s*", "", re.sub(r"\s+", " ", a).strip(), flags=re.I)
-    return a
+    return re.sub(r"^\s*(abstract|summary)\s*", "", re.sub(r"\s+", " ", a).strip(), flags=re.I)
 
-def pubmed_abstract(doi):
-    t = get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&term="
-            + urllib.parse.quote(f"{doi}[doi]"))
+def crossref_search(p):
+    q = urllib.parse.quote(f'{p["title"]} {p["authors"].split(",")[0]}')
+    t = get(f"https://api.crossref.org/works?query.bibliographic={q}&rows=5&select=DOI,title,issued")
+    best = (0, None)
+    for w in (json.loads(t)["message"]["items"] if t else []):
+        s = difflib.SequenceMatcher(None, norm(p["title"]), norm((w.get("title") or [""])[0])).ratio()
+        if s > best[0]: best = (s, w)
+    return best
+
+def abstract(doi):
+    t = get("https://api.crossref.org/works/" + urllib.parse.quote(doi))
+    a = clean(json.loads(t)["message"].get("abstract")) if t else ""
+    if a: return a, "crossref"
+    t = get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&retmode=json&term=" + urllib.parse.quote(f"{doi}[doi]"))
     ids = json.loads(t)["esearchresult"]["idlist"] if t else []
-    if not ids: return ""
-    x = get(f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=xml&id={ids[0]}") or ""
-    return clean(" ".join(re.findall(r"<AbstractText[^>]*>(.*?)</AbstractText>", x, re.S)))
+    if ids:
+        x = get(f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=xml&id={ids[0]}") or ""
+        a = clean(" ".join(re.findall(r"<AbstractText[^>]*>(.*?)</AbstractText>", x, re.S)))
+        if a: return a, "pubmed"
+    t = get("https://api.openalex.org/works/doi:" + urllib.parse.quote(doi))
+    inv = (json.loads(t).get("abstract_inverted_index") if t else None) or {}
+    if inv:
+        return " ".join(w for _, w in sorted((i, w) for w, ids in inv.items() for i in ids)), "openalex"
+    return "", ""
 
 def main():
     pubs = json.loads((ROOT / "src/_data/publications.json").read_text())
-    out, abstracts = [], {}
-    for p in pubs:
-        rec = {"n": p["n"], "year": p["year"], "title": p["title"], "journal": p["journal"]}
-        doi, ab, src, score, mt = p.get("doi"), "", "", 0, ""
-        if not doi:
-            oa = openalex(p); time.sleep(0.15)
-            if oa and oa[0] >= 0.9:
-                score, mt, src = oa[0], oa[1].get("title"), "openalex"
-                doi = (oa[1].get("doi") or "").replace("https://doi.org/", "")
-                ab = oa_abstract(oa[1])
-            if not doi:
-                cr = crossref(p); time.sleep(0.3)
-                if cr and cr[0] >= 0.9:
-                    score, mt, src = cr[0], cr[1]["title"][0], "crossref"
-                    doi, ab = cr[1]["DOI"], clean(cr[1].get("abstract"))
-                elif not oa or (cr and cr[0] > oa[0]):
-                    if cr: score, mt = cr[0], cr[1]["title"][0]
-                elif oa: score, mt = oa[0], oa[1].get("title")
-        if doi and not ab:
-            t = get("https://api.openalex.org/works/doi:" + urllib.parse.quote(doi))
-            ab = oa_abstract(json.loads(t)) if t else ""
-            if not ab:
-                t = get("https://api.crossref.org/works/" + urllib.parse.quote(doi))
-                ab = clean(json.loads(t)["message"].get("abstract")) if t else ""
-            if not ab:
-                ab = pubmed_abstract(doi); time.sleep(0.4)
-        rec.update(doi=(doi or "").lower(), source=src, score=round(score, 3), matched_title=mt or "", has_abstract=bool(ab))
-        if ab: abstracts[str(p["n"])] = ab
-        out.append(rec)
-        print(p["n"], rec["doi"] or "-", rec["score"], "abs" if ab else "", flush=True)
-    (ROOT / "tools/data").mkdir(exist_ok=True)
-    (ROOT / "tools/data/doi-matches.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
-    (ROOT / "src/_data/abstracts.json").write_text(json.dumps(abstracts, ensure_ascii=False, indent=0) + "\n")
-    print(f"DOIs {sum(1 for r in out if r['doi'])}/{len(out)}, abstracts {len(abstracts)}")
+    abstracts = json.loads(ABS.read_text()) if ABS.exists() else {}
+    matches = {str(m["n"]): m for m in json.loads(MATCH.read_text())} if MATCH.exists() else {}
+    def save():
+        ABS.write_text(json.dumps(abstracts, ensure_ascii=False, indent=0, sort_keys=True) + "\n")
+        MATCH.parent.mkdir(exist_ok=True)
+        MATCH.write_text(json.dumps(sorted(matches.values(), key=lambda m: m["n"]), ensure_ascii=False, indent=1) + "\n")
+    for k, p in enumerate(pubs):
+        n = str(p["n"])
+        doi = p.get("doi") or matches.get(n, {}).get("doi")
+        if not doi and n not in matches:
+            s, w = crossref_search(p)
+            matches[n] = {"n": p["n"], "year": p["year"], "title": p["title"], "score": round(s, 3),
+                          "matched_title": (w["title"][0] if w else ""), "doi": (w["DOI"].lower() if w and s >= 0.9 else "")}
+            doi = matches[n]["doi"]
+        if doi and n not in abstracts:
+            a, src = abstract(doi)
+            if a: abstracts[n] = a
+            print(n, doi, src or "no abstract", flush=True)
+        if k % 10 == 9: save()
+    save()
+    print(f"Abstracts {len(abstracts)}/{len(pubs)}; new DOI matches {sum(1 for m in matches.values() if m['doi'])}")
 
 main()

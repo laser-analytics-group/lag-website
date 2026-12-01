@@ -10,7 +10,8 @@
   "tags": [
    "instruments",
    "superres"
-  ]
+  ],
+  "doi": "10.1038/s44172-026-00722-4"
  },
  {
   "n": 2,
@@ -24,7 +25,8 @@
    "cold",
    "instruments",
    "review"
-  ]
+  ],
+  "doi": "10.1088/2050-6120/ae8c12"
  },
  {
   "n": 3,
@@ -38,7 +40,8 @@
    "organelles",
    "review",
    "superres"
-  ]
+  ],
+  "doi": "10.1242/jcs.265374"
  },
  {
   "n": 4,
@@ -67,7 +70,8 @@
    "instruments",
    "review",
    "superres"
-  ]
+  ],
+  "doi": "10.1002/smtd.202401757"
  },
  {
   "n": 6,
@@ -82,7 +86,8 @@
    "organelles",
    "smlm",
    "software"
-  ]
+  ],
+  "doi": "10.1038/s41467-026-69067-y"
  },
  {
   "n": 7,
@@ -95,7 +100,8 @@
   "tags": [
    "infection",
    "materials"
-  ]
+  ],
+  "doi": "10.1002/anie.202525762"
  },
  {
   "n": 8,
@@ -108,7 +114,8 @@
   "tags": [
    "flim",
    "software"
-  ]
+  ],
+  "doi": "10.1021/acs.analchem.5c00495"
  },
  {
   "n": 9,
@@ -121,7 +128,8 @@
   "tags": [
    "cold",
    "instruments"
-  ]
+  ],
+  "doi": "10.1002/smtd.202401682"
  },
  {
   "n": 10,
@@ -134,7 +142,8 @@
   "tags": [
    "ai",
    "flim"
-  ]
+  ],
+  "doi": "10.1021/jacs.5c03749"
  },
  {
   "n": 11,
@@ -146,7 +155,8 @@
   "pages": "026005",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1117/1.ap.7.2.026005"
  },
  {
   "n": 12,
@@ -161,7 +171,8 @@
    "neurodegeneration",
    "neurons",
    "software"
-  ]
+  ],
+  "doi": "10.1126/sciadv.adr4155"
  },
  {
   "n": 13,
@@ -174,7 +185,8 @@
   "tags": [
    "infection",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1002/adma.202501985"
  },
  {
   "n": 14,
@@ -188,7 +200,8 @@
    "organelles",
    "review",
    "superres"
-  ]
+  ],
+  "doi": "10.1146/annurev-biophys-021424-011728"
  },
  {
   "n": 15,
@@ -201,7 +214,8 @@
   "tags": [
    "cancer",
    "materials"
-  ]
+  ],
+  "doi": "10.1038/s44385-025-00041-x"
  },
  {
   "n": 16,
@@ -214,7 +228,8 @@
   "tags": [
    "instruments",
    "software"
-  ]
+  ],
+  "doi": "10.1088/2050-6120/ae008f"
  },
  {
   "n": 17,
@@ -226,7 +241,8 @@
   "pages": "10285",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1038/s41467-025-65178-0"
  },
  {
   "n": 18,
@@ -238,7 +254,8 @@
   "pages": "1915–1929",
   "tags": [
    "neurons"
-  ]
+  ],
+  "doi": "10.1002/glia.24590"
  },
  {
   "n": 19,
@@ -250,7 +267,8 @@
   "pages": "31529–31537",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1021/jacs.4c08919"
  },
  {
   "n": 20,
@@ -262,7 +280,8 @@
   "pages": "117466",
   "tags": [
    "organelles"
-  ]
+  ],
+  "doi": "10.1016/j.biopha.2024.117466"
  },
  {
   "n": 21,
@@ -278,7 +297,8 @@
    "neurons",
    "sim",
    "superres"
-  ]
+  ],
+  "doi": "10.1002/advs.202402967"
  },
  {
   "n": 22,
@@ -292,7 +312,8 @@
    "ai",
    "instruments",
    "sim"
-  ]
+  ],
+  "doi": "10.1364/boe.510912"
  },
  {
   "n": 23,
@@ -305,7 +326,8 @@
   "tags": [
    "neurodegeneration",
    "neurons"
-  ]
+  ],
+  "doi": "10.1523/jneurosci.2148-23.2024"
  },
  {
   "n": 24,
@@ -317,7 +339,8 @@
   "pages": "680–690",
   "tags": [
    "infection"
-  ]
+  ],
+  "doi": "10.1093/infdis/jiad462"
  },
  {
   "n": 25,
@@ -331,7 +354,8 @@
    "ai",
    "organelles",
    "software"
-  ]
+  ],
+  "doi": "10.1038/s41592-023-01815-0"
  },
  {
   "n": 26,
@@ -344,7 +368,8 @@
   "tags": [
    "infection",
    "materials"
-  ]
+  ],
+  "doi": "10.1021/jacs.3c11463"
  },
  {
   "n": 27,
@@ -357,7 +382,8 @@
   "tags": [
    "infection",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1021/acsami.2c21556"
  },
  {
   "n": 28,
@@ -369,7 +395,8 @@
   "pages": "17485–17494",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1021/acsami.2c21586"
  },
  {
   "n": 29,
@@ -381,7 +408,8 @@
   "pages": "12245–12254",
   "tags": [
    "neurons"
-  ]
+  ],
+  "doi": "10.1039/d2nr03475a"
  },
  {
   "n": 30,
@@ -393,7 +421,8 @@
   "pages": "1629–1636",
   "tags": [
    "smlm"
-  ]
+  ],
+  "doi": "10.1021/acs.nanolett.1c04830"
  },
  {
   "n": 31,
@@ -405,7 +434,8 @@
   "pages": "679–687",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1038/s41566-023-01240-x"
  },
  {
   "n": 32,
@@ -418,7 +448,8 @@
   "tags": [
    "neurodegeneration",
    "neurons"
-  ]
+  ],
+  "doi": "10.1038/s42003-023-04884-1"
  },
  {
   "n": 33,
@@ -432,7 +463,8 @@
    "instruments",
    "lightsheet",
    "software"
-  ]
+  ],
+  "doi": "10.1364/boe.479977"
  },
  {
   "n": 34,
@@ -445,7 +477,8 @@
   "tags": [
    "infection",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1021/acsbiomaterials.3c00021"
  },
  {
   "n": 35,
@@ -457,7 +490,8 @@
   "pages": "10034–10041",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1021/jacs.2c03599"
  },
  {
   "n": 36,
@@ -472,7 +506,8 @@
    "instruments",
    "sim",
    "superres"
-  ]
+  ],
+  "doi": "10.1038/s41467-022-35307-0"
  },
  {
   "n": 37,
@@ -485,7 +520,8 @@
   "tags": [
    "organelles",
    "review"
-  ]
+  ],
+  "doi": "10.1002/adbi.202101328"
  },
  {
   "n": 38,
@@ -498,7 +534,8 @@
   "tags": [
    "flim",
    "software"
-  ]
+  ],
+  "doi": "10.1111/jmi.13128"
  },
  {
   "n": 39,
@@ -512,7 +549,8 @@
    "organelles",
    "smlm",
    "superres"
-  ]
+  ],
+  "doi": "10.1016/j.crmeth.2022.100277"
  },
  {
   "n": 40,
@@ -526,7 +564,8 @@
    "infection",
    "instruments",
    "organelles"
-  ]
+  ],
+  "doi": "10.1371/journal.ppat.1010629"
  },
  {
   "n": 41,
@@ -540,7 +579,8 @@
    "materials",
    "review",
    "superres"
-  ]
+  ],
+  "doi": "10.1021/acs.chemrev.2c00050"
  },
  {
   "n": 42,
@@ -553,7 +593,8 @@
   "tags": [
    "infection",
    "instruments"
-  ]
+  ],
+  "doi": "10.1021/acs.langmuir.2c00628"
  },
  {
   "n": 43,
@@ -566,7 +607,8 @@
   "tags": [
    "neurodegeneration",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1021/acs.analchem.1c05651"
  },
  {
   "n": 44,
@@ -578,7 +620,8 @@
   "pages": "eabm2094",
   "tags": [
    "organelles"
-  ]
+  ],
+  "doi": "10.1126/sciadv.abm2094"
  },
  {
   "n": 45,
@@ -590,7 +633,8 @@
   "pages": "1995–2005",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1021/acsanm.1c03691"
  },
  {
   "n": 46,
@@ -604,7 +648,8 @@
    "infection",
    "organelles",
    "superres"
-  ]
+  ],
+  "doi": "10.1126/sciadv.abl4895"
  },
  {
   "n": 47,
@@ -616,7 +661,8 @@
   "pages": "6580",
   "tags": [
    "infection"
-  ]
+  ],
+  "doi": "10.1038/s41598-022-10394-7"
  },
  {
   "n": 48,
@@ -630,7 +676,8 @@
    "infection",
    "review",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1002/anie.202112218"
  },
  {
   "n": 49,
@@ -643,7 +690,8 @@
   "tags": [
    "instruments",
    "superres"
-  ]
+  ],
+  "doi": "10.1002/advs.202103835"
  },
  {
   "n": 50,
@@ -655,7 +703,8 @@
   "pages": "2100293",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1002/adfm.202100293"
  },
  {
   "n": 51,
@@ -668,7 +717,8 @@
   "tags": [
    "neurons",
    "review"
-  ]
+  ],
+  "doi": "10.12688/f1000research.51755.2"
  },
  {
   "n": 52,
@@ -683,7 +733,8 @@
    "organelles",
    "review",
    "superres"
-  ]
+  ],
+  "doi": "10.1016/j.nbd.2021.105475"
  },
  {
   "n": 53,
@@ -696,7 +747,8 @@
   "tags": [
    "instruments",
    "superres"
-  ]
+  ],
+  "doi": "10.1007/s11433-020-1682-1"
  },
  {
   "n": 54,
@@ -708,7 +760,8 @@
   "pages": "e2017708118",
   "tags": [
    "cancer"
-  ]
+  ],
+  "doi": "10.1073/pnas.2017708118"
  },
  {
   "n": 55,
@@ -720,7 +773,8 @@
   "pages": "439–453",
   "tags": [
    "infection"
-  ]
+  ],
+  "doi": "10.1111/tra.12820"
  },
  {
   "n": 56,
@@ -732,7 +786,8 @@
   "pages": "282–294",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1093/jmcb/mjaa075"
  },
  {
   "n": 57,
@@ -744,7 +799,8 @@
   "pages": "552549",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.3389/fcell.2021.552549"
  },
  {
   "n": 58,
@@ -756,7 +812,8 @@
   "pages": "8842926",
   "tags": [
    "neurons"
-  ]
+  ],
+  "doi": "10.1155/2021/8842926"
  },
  {
   "n": 59,
@@ -771,7 +828,8 @@
    "sim",
    "software",
    "superres"
-  ]
+  ],
+  "doi": "10.1364/boe.414680"
  },
  {
   "n": 60,
@@ -784,7 +842,8 @@
   "tags": [
    "instruments",
    "superres"
-  ]
+  ],
+  "doi": "10.1007/s00216-020-03084-8"
  },
  {
   "n": 61,
@@ -796,7 +855,8 @@
   "pages": "",
   "tags": [
    "infection"
-  ]
+  ],
+  "doi": "10.1074/jbc.ra120.016571"
  },
  {
   "n": 62,
@@ -808,7 +868,8 @@
   "pages": "",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.5334/joh.32"
  },
  {
   "n": 63,
@@ -821,7 +882,8 @@
   "tags": [
    "materials",
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1021/acs.nanolett.0c03672"
  },
  {
   "n": 64,
@@ -833,7 +895,8 @@
   "pages": "468–473",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1038/s41586-020-03120-8"
  },
  {
   "n": 65,
@@ -846,7 +909,8 @@
   "tags": [
    "instruments",
    "neurons"
-  ]
+  ],
+  "doi": "10.1002/jbio.201960222"
  },
  {
   "n": 66,
@@ -858,7 +922,8 @@
   "pages": "165",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1038/s41377-020-00401-9"
  },
  {
   "n": 67,
@@ -870,7 +935,8 @@
   "pages": "eabc7209",
   "tags": [
    "organelles"
-  ]
+  ],
+  "doi": "10.1126/sciadv.abc7209"
  },
  {
   "n": 68,
@@ -884,7 +950,8 @@
    "infection",
    "materials",
    "review"
-  ]
+  ],
+  "doi": "10.1042/etls20200153"
  },
  {
   "n": 69,
@@ -896,7 +963,8 @@
   "pages": "4931–4934",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1364/ol.398177"
  },
  {
   "n": 70,
@@ -911,7 +979,8 @@
    "infection",
    "lightsheet",
    "superres"
-  ]
+  ],
+  "doi": "10.1364/boe.399404"
  },
  {
   "n": 71,
@@ -924,7 +993,8 @@
   "tags": [
    "neurodegeneration",
    "organelles"
-  ]
+  ],
+  "doi": "10.1074/jbc.ra119.011650"
  },
  {
   "n": 72,
@@ -936,7 +1006,8 @@
   "pages": "e02684-19",
   "tags": [
    "infection"
-  ]
+  ],
+  "doi": "10.1128/mbio.02684-19"
  },
  {
   "n": 73,
@@ -949,7 +1020,8 @@
   "tags": [
    "infection",
    "materials"
-  ]
+  ],
+  "doi": "10.1002/anie.202002740"
  },
  {
   "n": 74,
@@ -963,7 +1035,8 @@
    "instruments",
    "sim",
    "superres"
-  ]
+  ],
+  "doi": "10.1364/boe.382398"
  },
  {
   "n": 75,
@@ -975,7 +1048,8 @@
   "pages": "753–766",
   "tags": [
    "neurons"
-  ]
+  ],
+  "doi": "10.1093/cercor/bhz123"
  },
  {
   "n": 76,
@@ -988,7 +1062,8 @@
   "tags": [
    "flim",
    "instruments"
-  ]
+  ],
+  "doi": "10.1088/2050-6120/ab7364"
  },
  {
   "n": 77,
@@ -1001,7 +1076,8 @@
   "tags": [
    "instruments",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1364/osac.3.000031"
  },
  {
   "n": 78,
@@ -1014,7 +1090,8 @@
   "tags": [
    "neurodegeneration",
    "review"
-  ]
+  ],
+  "doi": "10.1088/1478-3975/ab694e"
  },
  {
   "n": 79,
@@ -1027,7 +1104,8 @@
   "tags": [
    "materials",
    "organelles"
-  ]
+  ],
+  "doi": "10.1021/jacs.0c00188"
  },
  {
   "n": 80,
@@ -1040,7 +1118,8 @@
   "tags": [
    "instruments",
    "software"
-  ]
+  ],
+  "doi": "10.1038/s41598-019-52065-0"
  },
  {
   "n": 81,
@@ -1052,7 +1131,8 @@
   "pages": "40",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1038/s41378-019-0080-3"
  },
  {
   "n": 82,
@@ -1065,7 +1145,8 @@
   "tags": [
    "neurons",
    "organelles"
-  ]
+  ],
+  "doi": "10.1016/j.celrep.2019.11.025"
  },
  {
   "n": 83,
@@ -1077,7 +1158,8 @@
   "pages": "e48718",
   "tags": [
    "neurons"
-  ]
+  ],
+  "doi": "10.7554/elife.48718"
  },
  {
   "n": 84,
@@ -1090,7 +1172,8 @@
   "tags": [
    "instruments",
    "superres"
-  ]
+  ],
+  "doi": "10.1364/oe.27.025280"
  },
  {
   "n": 85,
@@ -1104,7 +1187,8 @@
    "instruments",
    "materials",
    "superres"
-  ]
+  ],
+  "doi": "10.1002/adfm.201900126"
  },
  {
   "n": 86,
@@ -1116,7 +1200,8 @@
   "pages": "6425",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1038/s41598-019-42743-4"
  },
  {
   "n": 87,
@@ -1128,7 +1213,8 @@
   "pages": "e43059",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.7554/elife.43059"
  },
  {
   "n": 88,
@@ -1141,7 +1227,8 @@
   "tags": [
    "flim",
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1021/acschembio.9b00354"
  },
  {
   "n": 89,
@@ -1153,7 +1240,8 @@
   "pages": "1478–1487",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1074/jbc.ra118.004511"
  },
  {
   "n": 90,
@@ -1166,7 +1254,8 @@
   "tags": [
    "neurodegeneration",
    "superres"
-  ]
+  ],
+  "doi": "10.1074/jbc.ra118.003500"
  },
  {
   "n": 91,
@@ -1180,7 +1269,8 @@
    "instruments",
    "review",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1364/josab.36.00a139"
  },
  {
   "n": 92,
@@ -1192,7 +1282,8 @@
   "pages": "2926–2941",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1016/j.chempr.2019.08.015"
  },
  {
   "n": 93,
@@ -1205,7 +1296,8 @@
   "tags": [
    "instruments",
    "materials"
-  ]
+  ],
+  "doi": "10.1021/acs.chemmater.9b04120"
  },
  {
   "n": 94,
@@ -1220,7 +1312,8 @@
    "infection",
    "sim",
    "superres"
-  ]
+  ],
+  "doi": "10.7554/elife.40183"
  },
  {
   "n": 95,
@@ -1232,7 +1325,8 @@
   "pages": "720–734.e15",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1016/j.cell.2018.03.056"
  },
  {
   "n": 96,
@@ -1245,7 +1339,8 @@
   "tags": [
    "organelles",
    "smlm"
-  ]
+  ],
+  "doi": "10.1038/s41556-018-0192-2"
  },
  {
   "n": 97,
@@ -1257,7 +1352,8 @@
   "pages": "8920–8933",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1021/acsnano.8b01353"
  },
  {
   "n": 98,
@@ -1271,7 +1367,8 @@
    "instruments",
    "smlm",
    "superres"
-  ]
+  ],
+  "doi": "10.1038/s41598-018-24052-4"
  },
  {
   "n": 99,
@@ -1283,7 +1380,8 @@
   "pages": "1378",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1038/s41467-018-03892-8"
  },
  {
   "n": 100,
@@ -1295,7 +1393,8 @@
   "pages": "6975–6983",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1021/acs.analchem.8b01264"
  },
  {
   "n": 101,
@@ -1307,7 +1406,8 @@
   "pages": "20783–20789",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1021/acsami.8b04912.s001"
  },
  {
   "n": 102,
@@ -1320,7 +1420,8 @@
   "tags": [
    "neurodegeneration",
    "neurons"
-  ]
+  ],
+  "doi": "10.1038/s41467-018-03111-4"
  },
  {
   "n": 103,
@@ -1333,7 +1434,8 @@
   "tags": [
    "instruments",
    "lightsheet"
-  ]
+  ],
+  "doi": "10.1364/ol.43.000663"
  },
  {
   "n": 104,
@@ -1345,7 +1447,8 @@
   "pages": "1700295",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1002/mabi.201700295"
  },
  {
   "n": 105,
@@ -1357,7 +1460,8 @@
   "pages": "014004",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1088/2050-6120/aa872e"
  },
  {
   "n": 106,
@@ -1369,7 +1473,8 @@
   "pages": "27987–27996",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1039/c7cp03412a"
  },
  {
   "n": 107,
@@ -1381,7 +1486,8 @@
   "pages": "70",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1186/s12951-017-0300-7"
  },
  {
   "n": 108,
@@ -1406,7 +1512,8 @@
   "tags": [
    "sim",
    "superres"
-  ]
+  ],
+  "doi": "10.1364/ol.42.002511"
  },
  {
   "n": 110,
@@ -1418,7 +1525,8 @@
   "pages": "7522–7532",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1021/jacs.7b01451"
  },
  {
   "n": 111,
@@ -1431,7 +1539,8 @@
   "tags": [
    "neurons",
    "smlm"
-  ]
+  ],
+  "doi": "10.1038/s41598-017-00695-7"
  },
  {
   "n": 112,
@@ -1445,7 +1554,8 @@
    "neurons",
    "sted",
    "superres"
-  ]
+  ],
+  "doi": "10.3389/fncel.2017.00104"
  },
  {
   "n": 113,
@@ -1458,7 +1568,8 @@
   "tags": [
    "organelles",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1186/s12915-017-0367-5"
  },
  {
   "n": 114,
@@ -1470,7 +1581,8 @@
   "pages": "e6",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1017/s0033583516000172"
  },
  {
   "n": 115,
@@ -1483,7 +1595,8 @@
   "tags": [
    "neurodegeneration",
    "review"
-  ]
+  ],
+  "doi": "10.1016/j.tcb.2017.02.002"
  },
  {
   "n": 116,
@@ -1496,7 +1609,8 @@
   "tags": [
    "neurodegeneration",
    "superres"
-  ]
+  ],
+  "doi": "10.1039/c6ib00206d"
  },
  {
   "n": 117,
@@ -1508,7 +1622,8 @@
   "pages": "1092–1101",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1021/acs.analchem.6b02528.s003"
  },
  {
   "n": 118,
@@ -1520,7 +1635,8 @@
   "pages": "69",
   "tags": [
    "software"
-  ]
+  ],
+  "doi": "10.1038/nphoton.2016.273"
  },
  {
   "n": 119,
@@ -1534,7 +1650,8 @@
    "combustion",
    "review",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1016/j.pecs.2016.11.002"
  },
  {
   "n": 120,
@@ -1546,7 +1663,8 @@
   "pages": "1507–1514",
   "tags": [
    "flim"
-  ]
+  ],
+  "doi": "10.1021/acs.jpcc.6b11235.s001"
  },
  {
   "n": 121,
@@ -1558,7 +1676,8 @@
   "pages": "1273–1276",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1039/c6cc09770g"
  },
  {
   "n": 122,
@@ -1570,7 +1689,8 @@
   "pages": "143–149",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1021/acs.nanolett.6b03686.s001"
  },
  {
   "n": 123,
@@ -1584,7 +1704,8 @@
    "instruments",
    "sim",
    "superres"
-  ]
+  ],
+  "doi": "10.3791/53988"
  },
  {
   "n": 124,
@@ -1597,7 +1718,8 @@
   "tags": [
    "review",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1098/rsfs.2016.0034"
  },
  {
   "n": 125,
@@ -1610,7 +1732,8 @@
   "tags": [
    "materials",
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1126/science.aah4949"
  },
  {
   "n": 126,
@@ -1623,7 +1746,8 @@
   "tags": [
    "neurodegeneration",
    "neurons"
-  ]
+  ],
+  "doi": "10.1038/ncomms12563"
  },
  {
   "n": 127,
@@ -1638,7 +1762,8 @@
    "review",
    "smlm",
    "superres"
-  ]
+  ],
+  "doi": "10.1088/2050-6120/4/2/022004"
  },
  {
   "n": 128,
@@ -1652,7 +1777,8 @@
    "neurodegeneration",
    "review",
    "superres"
-  ]
+  ],
+  "doi": "10.1117/1.nph.3.4.041807"
  },
  {
   "n": 129,
@@ -1666,7 +1792,8 @@
    "review",
    "sim",
    "superres"
-  ]
+  ],
+  "doi": "10.1364/optica.3.000667"
  },
  {
   "n": 130,
@@ -1678,7 +1805,8 @@
   "pages": "20160018",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1098/rsfs.2016.0018"
  },
  {
   "n": 131,
@@ -1692,7 +1820,8 @@
    "neurodegeneration",
    "neurons",
    "superres"
-  ]
+  ],
+  "doi": "10.1073/pnas.1516546113"
  },
  {
   "n": 132,
@@ -1704,7 +1833,8 @@
   "pages": "3046–3057",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1021/jacs.5b11012.s001"
  },
  {
   "n": 133,
@@ -1716,7 +1846,8 @@
   "pages": "21–39",
   "tags": [
    "infection"
-  ]
+  ],
+  "doi": "10.1111/tra.12340"
  },
  {
   "n": 134,
@@ -1729,7 +1860,8 @@
   "tags": [
    "materials",
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1016/j.neuron.2015.10.030"
  },
  {
   "n": 135,
@@ -1743,7 +1875,8 @@
    "smlm",
    "software",
    "superres"
-  ]
+  ],
+  "doi": "10.1016/j.bpj.2015.09.023"
  },
  {
   "n": 136,
@@ -1756,7 +1889,8 @@
   "tags": [
    "materials",
    "superres"
-  ]
+  ],
+  "doi": "10.1002/chem.201504100"
  },
  {
   "n": 137,
@@ -1768,7 +1902,8 @@
   "pages": "20150052",
   "tags": [
    "review"
-  ]
+  ],
+  "doi": "10.1098/rsfs.2015.0052"
  },
  {
   "n": 138,
@@ -1781,7 +1916,8 @@
   "tags": [
    "review",
    "superres"
-  ]
+  ],
+  "doi": "10.1088/2050-6120/3/3/030201"
  },
  {
   "n": 139,
@@ -1794,7 +1930,8 @@
   "tags": [
    "flim",
    "instruments"
-  ]
+  ],
+  "doi": "10.1364/oe.23.023511"
  },
  {
   "n": 140,
@@ -1806,7 +1943,8 @@
   "pages": "",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1007/s00018-015-1983-2"
  },
  {
   "n": 141,
@@ -1819,7 +1957,8 @@
   "tags": [
    "smlm",
    "superres"
-  ]
+  ],
+  "doi": "10.1021/acs.nanolett.5b00405"
  },
  {
   "n": 142,
@@ -1832,7 +1971,8 @@
   "tags": [
    "instruments",
    "lightsheet"
-  ]
+  ],
+  "doi": "10.1038/srep09385"
  },
  {
   "n": 143,
@@ -1844,7 +1984,8 @@
   "pages": "e1002121",
   "tags": [
    "organelles"
-  ]
+  ],
+  "doi": "10.1371/journal.pbio.1002121"
  },
  {
   "n": 144,
@@ -1856,7 +1997,8 @@
   "pages": "999–1002",
   "tags": [
    "flim"
-  ]
+  ],
+  "doi": "10.1016/j.bpj.2015.01.012"
  },
  {
   "n": 145,
@@ -1869,7 +2011,8 @@
   "tags": [
    "infection",
    "superres"
-  ]
+  ],
+  "doi": "10.1038/ncomms6980"
  },
  {
   "n": 146,
@@ -1881,7 +2024,8 @@
   "pages": "2",
   "tags": [
    "organelles"
-  ]
+  ],
+  "doi": "10.1186/s12915-014-0112-2"
  },
  {
   "n": 147,
@@ -1895,7 +2039,8 @@
    "sim",
    "software",
    "superres"
-  ]
+  ],
+  "doi": "10.1364/cleo_at.2015.am2j.2"
  },
  {
   "n": 148,
@@ -1908,7 +2053,8 @@
   "tags": [
    "combustion",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1007/s00340-015-6012-5"
  },
  {
   "n": 149,
@@ -1921,7 +2067,8 @@
   "tags": [
    "instruments",
    "organelles"
-  ]
+  ],
+  "doi": "10.1371/journal.pone.0100526"
  },
  {
   "n": 150,
@@ -1933,7 +2080,8 @@
   "pages": "2909–2915",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1093/brain/awu255"
  },
  {
   "n": 151,
@@ -1945,7 +2093,8 @@
   "pages": "732–742",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1016/j.chembiol.2014.03.014"
  },
  {
   "n": 152,
@@ -1957,7 +2106,8 @@
   "pages": "075601",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1088/1612-2011/11/7/075601"
  },
  {
   "n": 153,
@@ -1970,7 +2120,8 @@
   "tags": [
    "combustion",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1063/1.4871976"
  },
  {
   "n": 154,
@@ -1984,7 +2135,8 @@
    "smlm",
    "software",
    "superres"
-  ]
+  ],
+  "doi": "10.1364/boe.5.000778"
  },
  {
   "n": 155,
@@ -1996,7 +2148,8 @@
   "pages": "956–967",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1074/jbc.m113.515445"
  },
  {
   "n": 156,
@@ -2009,7 +2162,8 @@
   "tags": [
    "combustion",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1063/1.4862754"
  },
  {
   "n": 157,
@@ -2022,7 +2176,8 @@
   "tags": [
    "neurodegeneration",
    "superres"
-  ]
+  ],
+  "doi": "10.1021/nl4041093"
  },
  {
   "n": 158,
@@ -2035,7 +2190,8 @@
   "tags": [
    "flim",
    "organelles"
-  ]
+  ],
+  "doi": "10.1083/jcb.201211155"
  },
  {
   "n": 159,
@@ -2047,7 +2203,8 @@
   "pages": "402–413",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.3390/mi4040402"
  },
  {
   "n": 160,
@@ -2059,7 +2216,8 @@
   "pages": "6372–6379",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1039/c3an01441j"
  },
  {
   "n": 161,
@@ -2072,7 +2230,8 @@
   "tags": [
    "cancer",
    "organelles"
-  ]
+  ],
+  "doi": "10.1038/nsmb.2666"
  },
  {
   "n": 162,
@@ -2085,7 +2244,8 @@
   "tags": [
    "smlm",
    "superres"
-  ]
+  ],
+  "doi": "10.1364/oe.21.010978"
  },
  {
   "n": 163,
@@ -2099,7 +2259,8 @@
    "review",
    "smlm",
    "superres"
-  ]
+  ],
+  "doi": "10.1088/2040-8978/15/9/094012"
  },
  {
   "n": 164,
@@ -2109,7 +2270,8 @@
   "journal": "Nucleic Acids Res.",
   "volume": "41(9)",
   "pages": "4765–4782",
-  "tags": []
+  "tags": [],
+  "doi": "10.1093/nar/gkt168"
  },
  {
   "n": 165,
@@ -2121,7 +2283,8 @@
   "pages": "846–850",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1002/cbic.201300103"
  },
  {
   "n": 166,
@@ -2133,7 +2296,8 @@
   "pages": "2156–2162",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1039/c3an36798c"
  },
  {
   "n": 167,
@@ -2145,7 +2309,8 @@
   "pages": "180–199",
   "tags": [
    "combustion"
-  ]
+  ],
+  "doi": "10.1080/00102202.2012.714020"
  },
  {
   "n": 168,
@@ -2158,7 +2323,8 @@
   "tags": [
    "smlm",
    "superres"
-  ]
+  ],
+  "doi": "10.1186/2192-2853-1-12"
  },
  {
   "n": 169,
@@ -2170,7 +2336,8 @@
   "pages": "e50192",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1371/journal.pone.0050192"
  },
  {
   "n": 170,
@@ -2182,7 +2349,8 @@
   "pages": "5489–5493",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1021/ac301108q"
  },
  {
   "n": 171,
@@ -2194,7 +2362,8 @@
   "pages": "6316–6324",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1364/oe.20.006316"
  },
  {
   "n": 172,
@@ -2207,7 +2376,8 @@
   "tags": [
    "neurodegeneration",
    "neurons"
-  ]
+  ],
+  "doi": "10.1093/hmg/ddr417"
  },
  {
   "n": 173,
@@ -2217,7 +2387,8 @@
   "journal": "Mol. BioSyst.",
   "volume": "8(1)",
   "pages": "210–219",
-  "tags": []
+  "tags": [],
+  "doi": "10.1039/c1mb05263b"
  },
  {
   "n": 174,
@@ -2229,7 +2400,8 @@
   "pages": "0705003",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.3788/cjl201138.0705003"
  },
  {
   "n": 175,
@@ -2241,7 +2413,8 @@
   "pages": "5339–5343",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1021/nl202875w"
  },
  {
   "n": 176,
@@ -2255,7 +2428,8 @@
    "combustion",
    "review",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1524/zpch.2011.0182"
  },
  {
   "n": 177,
@@ -2268,7 +2442,8 @@
   "tags": [
    "neurodegeneration",
    "superres"
-  ]
+  ],
+  "doi": "10.1021/ja201651w"
  },
  {
   "n": 178,
@@ -2280,7 +2455,8 @@
   "pages": "3963–3967",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1021/ac200690f"
  },
  {
   "n": 179,
@@ -2292,7 +2468,8 @@
   "pages": "1074–1080",
   "tags": [
    "materials"
-  ]
+  ],
+  "doi": "10.1016/j.polymdegradstab.2011.03.007"
  },
  {
   "n": 180,
@@ -2304,7 +2481,8 @@
   "pages": "423–424",
   "tags": [
    "review"
-  ]
+  ],
+  "doi": "10.1002/cphc.201100041"
  },
  {
   "n": 181,
@@ -2316,7 +2494,8 @@
   "pages": "2546–2555",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1364/oe.19.002546"
  },
  {
   "n": 182,
@@ -2328,7 +2507,8 @@
   "pages": "271–278",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1007/s00340-010-4044-4"
  },
  {
   "n": 183,
@@ -2341,7 +2521,8 @@
   "tags": [
    "flim",
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1002/cphc.201000996"
  },
  {
   "n": 184,
@@ -2353,7 +2534,8 @@
   "pages": "500–509",
   "tags": [
    "flim"
-  ]
+  ],
+  "doi": "10.1002/cphc.201000833"
  },
  {
   "n": 185,
@@ -2365,7 +2547,8 @@
   "pages": "1438–1445",
   "tags": [
    "infection"
-  ]
+  ],
+  "doi": "10.1016/j.bpj.2011.02.007"
  },
  {
   "n": 186,
@@ -2378,7 +2561,8 @@
   "tags": [
    "combustion",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1016/j.proci.2010.05.062"
  },
  {
   "n": 187,
@@ -2390,7 +2574,8 @@
   "pages": "1372–1390",
   "tags": [
    "combustion"
-  ]
+  ],
+  "doi": "10.1016/j.combustflame.2010.11.014"
  },
  {
   "n": 188,
@@ -2400,7 +2585,8 @@
   "journal": "J. Physiol.",
   "volume": "588(24)",
   "pages": "4995–5014",
-  "tags": []
+  "tags": [],
+  "doi": "10.1113/jphysiol.2010.197392"
  },
  {
   "n": 189,
@@ -2412,7 +2598,8 @@
   "pages": "4145–4147",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1364/ol.35.004145"
  },
  {
   "n": 190,
@@ -2424,7 +2611,8 @@
   "pages": "26113–26122",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1364/oe.18.026113"
  },
  {
   "n": 191,
@@ -2434,7 +2622,8 @@
   "journal": "PNAS",
   "volume": "107(37)",
   "pages": "16084–16089",
-  "tags": []
+  "tags": [],
+  "doi": "10.1073/pnas.1006276107"
  },
  {
   "n": 192,
@@ -2446,7 +2635,8 @@
   "pages": "7498–7501",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1021/ac1012255"
  },
  {
   "n": 193,
@@ -2459,7 +2649,8 @@
   "tags": [
    "infection",
    "review"
-  ]
+  ],
+  "doi": "10.1007/s11517-010-0668-0"
  },
  {
   "n": 194,
@@ -2472,7 +2663,8 @@
   "tags": [
    "infection",
    "instruments"
-  ]
+  ],
+  "doi": "10.1117/1.3458919"
  },
  {
   "n": 195,
@@ -2484,7 +2676,8 @@
   "pages": "953–960",
   "tags": [
    "infection"
-  ]
+  ],
+  "doi": "10.1016/j.bpj.2010.04.065"
  },
  {
   "n": 196,
@@ -2496,7 +2689,8 @@
   "pages": "6782–6798",
   "tags": [
    "infection"
-  ]
+  ],
+  "doi": "10.1128/jvi.01757-09"
  },
  {
   "n": 197,
@@ -2508,7 +2702,8 @@
   "pages": "627–642",
   "tags": [
    "neurodegeneration"
-  ]
+  ],
+  "doi": "10.1016/j.jmb.2009.10.066"
  },
  {
   "n": 198,
@@ -2520,7 +2715,8 @@
   "pages": "133–139",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1039/b916712a"
  },
  {
   "n": 199,
@@ -2532,7 +2728,8 @@
   "pages": "385–391",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1002/jps.21844"
  },
  {
   "n": 200,
@@ -2544,7 +2741,8 @@
   "pages": "1389–1395",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1366/000370209790108987"
  },
  {
   "n": 201,
@@ -2557,7 +2755,8 @@
   "tags": [
    "flim",
    "instruments"
-  ]
+  ],
+  "doi": "10.1364/oe.17.023181"
  },
  {
   "n": 202,
@@ -2570,7 +2769,8 @@
   "tags": [
    "instruments",
    "software"
-  ]
+  ],
+  "doi": "10.1364/oe.17.022747"
  },
  {
   "n": 203,
@@ -2582,7 +2782,8 @@
   "pages": "183902",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1103/physrevlett.103.183902"
  },
  {
   "n": 204,
@@ -2594,7 +2795,8 @@
   "pages": "843–862",
   "tags": [
    "combustion"
-  ]
+  ],
+  "doi": "10.1007/s00340-009-3647-0"
  },
  {
   "n": 205,
@@ -2607,7 +2809,8 @@
   "tags": [
    "combustion",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1364/ol.34.002492"
  },
  {
   "n": 206,
@@ -2619,7 +2822,8 @@
   "pages": "1369–1382",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1002/aic.11802"
  },
  {
   "n": 207,
@@ -2631,7 +2835,8 @@
   "pages": "e1000339",
   "tags": [
    "infection"
-  ]
+  ],
+  "doi": "10.1371/journal.pcbi.1000339"
  },
  {
   "n": 208,
@@ -2644,7 +2849,8 @@
   "tags": [
    "flim",
    "instruments"
-  ]
+  ],
+  "doi": "10.1364/oe.17.001557"
  },
  {
   "n": 209,
@@ -2657,7 +2863,8 @@
   "tags": [
    "instruments",
    "review"
-  ]
+  ],
+  "doi": "10.1098/rsif.2008.0500.focus"
  },
  {
   "n": 210,
@@ -2669,7 +2876,8 @@
   "pages": "S59–S81",
   "tags": [
    "flim"
-  ]
+  ],
+  "doi": "10.1098/rsif.2008.0381.focus"
  },
  {
   "n": 211,
@@ -2681,7 +2889,8 @@
   "pages": "27–41",
   "tags": [
    "combustion"
-  ]
+  ],
+  "doi": "10.1007/s00348-008-0534-0"
  },
  {
   "n": 212,
@@ -2694,7 +2903,8 @@
   "tags": [
    "flim",
    "infection"
-  ]
+  ],
+  "doi": "10.1371/journal.pone.0003780"
  },
  {
   "n": 213,
@@ -2706,7 +2916,8 @@
   "pages": "17972–17981",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1364/oe.16.017972"
  },
  {
   "n": 214,
@@ -2719,7 +2930,8 @@
   "tags": [
    "combustion",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1007/s00340-008-3271-4"
  },
  {
   "n": 215,
@@ -2731,7 +2943,8 @@
   "pages": "13182–13185",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1021/la802066a"
  },
  {
   "n": 216,
@@ -2743,7 +2956,8 @@
   "pages": "125503",
   "tags": [
    "combustion"
-  ]
+  ],
+  "doi": "10.1088/0957-0233/19/12/125503"
  },
  {
   "n": 217,
@@ -2755,7 +2969,8 @@
   "pages": "1827–1830",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1016/j.elecom.2008.09.014"
  },
  {
   "n": 218,
@@ -2769,7 +2984,8 @@
    "instruments",
    "review",
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1007/s00340-008-3132-1"
  },
  {
   "n": 219,
@@ -2793,7 +3009,8 @@
   "pages": "5686–5697",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1021/ie0713543"
  },
  {
   "n": 221,
@@ -2805,7 +3022,8 @@
   "pages": "10178–10188",
   "tags": [
    "spectroscopy"
-  ]
+  ],
+  "doi": "10.1364/oe.16.010178"
  },
  {
   "n": 222,
@@ -2817,7 +3035,8 @@
   "pages": "035110",
   "tags": [
    "combustion"
-  ]
+  ],
+  "doi": "10.1063/1.2896285"
  },
  {
   "n": 223,
@@ -2829,7 +3048,8 @@
   "pages": "2042–2045",
   "tags": [
    "instruments"
-  ]
+  ],
+  "doi": "10.1002/anie.200704903"
  },
  {
   "n": 224,
@@ -2842,7 +3062,8 @@
   "tags": [
    "cancer",
    "flim"
-  ]
+  ],
+  "doi": "10.1201/b22358-21"
  },
  {
   "n": 225,
@@ -2854,7 +3075,8 @@
   "pages": "452–462",
   "tags": [
    "flim"
-  ]
+  ],
+  "doi": "10.1364/josaa.25.000452"
  },
  {
   "n": 226,
