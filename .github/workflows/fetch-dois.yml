@@ -1,0 +1,20 @@
+name: Fetch DOIs and abstracts
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 tools/fetch-dois.py
+      - name: Save results to the doi-lookup branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git checkout -B doi-lookup
+          git add tools/data/doi-matches.json src/_data/abstracts.json
+          git commit -m "DOI and abstract lookup results"
+          git push -f origin doi-lookup
