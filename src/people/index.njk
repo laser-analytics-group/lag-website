@@ -17,7 +17,7 @@ description: "The people of the Laser Analytics Group and our partner, the Molec
     </div>
   </div>
   {% if people.ea %}<div class="ea">
-    <span class="avatar" aria-hidden="true">{{ people.ea.name | initials }}</span>
+    {% if people.ea.photo %}<img src="{{ people.ea.photo }}" alt="Karen Scrivener raising a cup of tea" width="150" height="150">{% else %}<span class="avatar" aria-hidden="true">{{ people.ea.name | initials }}</span>{% endif %}
     <div><h3>{{ people.ea.name }}</h3><span class="ea-role">{{ people.ea.role }}</span>
     <p>{{ people.ea.text }}</p>
     <p><a href="mailto:{{ people.ea.email }}">{{ people.ea.email }}</a></p></div>
