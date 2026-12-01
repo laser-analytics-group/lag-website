@@ -11,6 +11,9 @@ Static website built with [Eleventy](https://www.11ty.dev/). Every push to `main
 - `src/assets/`: images, videos, CSS, JS. Media files are named `page-subject.ext`
 - `src/_redirects`: old-URL to new-URL map for the final host
 
+## Project plan and status
+See **[docs/PROJECT-PLAN.md](docs/PROJECT-PLAN.md)** (dated; tick items as they are done).
+
 ## Editing
 See **[EDITING.md](EDITING.md)** for the editors' guide (access, news, people, version control).
 
