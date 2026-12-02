@@ -20,7 +20,7 @@ layout: base.njk
 </section>
 
 <nav class="wrap jump" aria-label="On this page">
-  <a href="#research">Research</a><a href="#technology">Technology</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#join">Join us</a>
+  <a href="#research">Research</a><a href="#technology">Technology</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#join">Join us</a><a href="#visit">Visit the lab</a>
 </nav>
 
 <section class="band" id="research"><div class="wrap">
@@ -29,6 +29,7 @@ layout: base.njk
   <ol class="scaleteasers">
     {% for s in research.scales %}<li><a href="/research/#panel-{{ s.id }}"><span class="sz">{{ s.label }} <small>{{ s.size }}</small></span><b>{{ s.question }}</b></a></li>{% endfor %}
   </ol>
+  <h3 class="seen">Seen in our lab</h3>
   <div class="cards three gallery">
     {% for g in home.gallery %}
     <figure class="card">
@@ -96,4 +97,14 @@ layout: base.njk
     <p>Collaborators, clinicians and industry partners can use our instruments and expertise.</p>
     <p><a href="/work-with-us/">Ways to work with us →</a></p>
   </div>
+</div></section>
+
+<section class="band" id="visit"><div class="wrap two">
+  <div>
+    <h2>Visit the lab</h2>
+    <p>We are in the Department of Chemical Engineering and Biotechnology, on the University's West Cambridge site.</p>
+    <address class="addr">{{ site.address }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></address>
+    <p><a class="btn" href="/contact/">How to find us</a></p>
+  </div>
+  <figure class="card"><img src="/assets/images/visit-banner-building.jpg" alt="The Department of Chemical Engineering and Biotechnology building on the West Cambridge site" loading="lazy"></figure>
 </div></section>
