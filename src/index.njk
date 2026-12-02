@@ -19,30 +19,17 @@ layout: base.njk
   <p class="hero-caption">{{ home.banner.caption }}</p>
 </section>
 
-<div class="wrap">
-  <nav class="doors" aria-label="Where to start">
-    {% for d in home.doors %}<a class="door" href="{{ d.url }}"><b>{{ d.title }} <span aria-hidden="true">→</span></b><span>{{ d.text }}</span></a>{% endfor %}
-  </nav>
-</div>
+<nav class="wrap jump" aria-label="On this page">
+  <a href="#research">Research</a><a href="#technology">Technology</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#join">Join us</a>
+</nav>
 
-<section class="band"><div class="wrap two">
-  <div>
-    <h2>Who we are</h2>
-    {% for p in home.whoWeAre %}<p>{{ p }}</p>{% endfor %}
-  </div>
-  <blockquote class="quote">{{ home.quote }}</blockquote>
-</div></section>
-
-<section class="band soft"><div class="wrap">
-  <h2>How we work</h2>
-  <ol class="ethos">
-    {% for e in home.ethos %}<li><h3>{{ e.title }}</h3><p>{{ e.text }}</p></li>{% endfor %}
+<section class="band" id="research"><div class="wrap">
+  <div class="sechead"><h2>Research: from molecule to organism</h2><a href="/research/">Explore our research →</a></div>
+  <p class="lead-sm narrow">Life is organised across scales. We ask how it works at each one, and what goes wrong in disease.</p>
+  <ol class="scaleteasers">
+    {% for s in research.scales %}<li><a href="/research/#panel-{{ s.id }}"><span class="sz">{{ s.label }} <small>{{ s.size }}</small></span><b>{{ s.question }}</b></a></li>{% endfor %}
   </ol>
-</div></section>
-
-<section class="band"><div class="wrap">
-  <h2>Seen in our lab</h2>
-  <div class="cards three">
+  <div class="cards three gallery">
     {% for g in home.gallery %}
     <figure class="card">
       {% if g.type == "video" and g.src %}
@@ -56,12 +43,57 @@ layout: base.njk
   </div>
 </div></section>
 
-<section class="band soft"><div class="wrap">
-  <h2>Latest news</h2>
+<section class="band dark" id="technology"><div class="wrap">
+  <div class="sechead"><h2>If the technology doesn't exist, we build it</h2><a href="/technology/">All our technology →</a></div>
+  <p class="lead-sm narrow">Optics, engineering and computing, developed in the lab for the questions we ask. Talk directly to the person who runs each instrument.</p>
+  <div class="cards three">
+  {% for id in home.tech %}{% for i in facilities.instruments %}{% if i.id == id %}
+    <a class="card instrument" href="/technology/#{{ i.id }}">
+      <img src="{{ i.image }}" alt="{{ i.alt }}" loading="lazy">
+      <div class="body"><span class="tag">{{ i.area }}</span><h3>{{ i.title }}</h3><p>{{ i.text }}</p></div>
+    </a>
+  {% endif %}{% endfor %}{% endfor %}
+  </div>
+</div></section>
+
+<section class="band" id="people"><div class="wrap two">
+  <div>
+    <h2>People</h2>
+    {% for p in home.whoWeAre %}<p>{{ p }}</p>{% endfor %}
+    <p><a class="btn" href="/people/">Find the right person</a></p>
+  </div>
+  <figure class="card"><img src="/assets/images/people-banner-group.jpg" alt="The group together at a Christmas dinner" loading="lazy"><figcaption><b>The group</b><span>Physicists, chemists, engineers and biologists, together with our partner group in molecular neuroscience.</span></figcaption></figure>
+</div></section>
+
+<section class="band soft" id="publications"><div class="wrap">
+  <div class="sechead"><h2>Publications</h2><a href="/publications/">All {{ publications.length }} papers →</a></div>
+  <form class="pubjump" action="/publications/" method="get" role="search">
+    <label for="homeq">Search {{ publications.length }} papers since 1995 by keyword, method or author</label>
+    <div><input id="homeq" name="q" type="search" placeholder="e.g. light-sheet, tau, Ward"><button class="btn" type="submit">Search</button></div>
+  </form>
+  <ul class="publatest">
+    {% for p in publications | head(3) %}<li><a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}/publications/{% endif %}">{{ p.title }}</a> <span><i>{{ p.journal }}</i> ({{ p.year }})</span></li>{% endfor %}
+  </ul>
+</div></section>
+
+<section class="band" id="news"><div class="wrap">
+  <div class="sechead"><h2>Latest news</h2><a href="/news/">All news and outreach →</a></div>
   <div class="cards three">
     {% for n in collections.news | head(3) %}
     <a class="card news" href="{{ n.url }}"><div class="body"><span class="tag">{{ n.data.category }}</span><h3>{{ n.data.title }}</h3><p>{{ n.data.summary }}</p><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time></div></a>
     {% endfor %}
   </div>
-  <p><a href="/news/">All news →</a></p>
+</div></section>
+
+<section class="band soft" id="join"><div class="wrap two">
+  <div>
+    <h2>Join us</h2>
+    <p>We welcome enquiries from Master's and PhD students and postdoctoral researchers in physics, chemistry, engineering, biology and computing. We actively support applications for your own fellowship, such as a Marie Skłodowska-Curie fellowship.</p>
+    <p><a class="btn" href="/join-us/">How to join the group</a></p>
+  </div>
+  <div>
+    <h2>Work with us</h2>
+    <p>Collaborators, clinicians and industry partners can use our instruments and expertise. Find the right person on our Technology and People pages, or write to us.</p>
+    <p><a href="/work-with-us/">Ways to work with us →</a></p>
+  </div>
 </div></section>

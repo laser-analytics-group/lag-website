@@ -14,12 +14,11 @@ description: "Life is organised across scales, from single molecules to whole or
   <div class="explore" role="tabpanel" id="panel-{{ s.id }}" aria-labelledby="tab-{{ s.id }}"{% if not loop.first %} hidden{% endif %}>
     <figure class="explore-media">{% set m = s.media %}{% include "media.njk" %}{% if s.caption %}<figcaption>{{ s.caption }}</figcaption>{% endif %}</figure>
     <div>
-      <h3>{{ s.title }}</h3>
+      <p class="label">{{ s.title }}</p>
+      <h3 class="bigq">{{ s.question }}</h3>
       <p>{{ s.text }}</p>
       <p class="label">Methods</p>
       <ul class="chips">{% for x in s.methods %}<li><a href="/technology/#{{ research.methodLinks[x] or 'methods' }}">{{ x }}</a></li>{% endfor %}</ul>
-      <p class="label">Example question</p>
-      <p class="q">{{ s.question }}</p>
     </div>
   </div>
   {% endfor %}
@@ -38,12 +37,5 @@ description: "Life is organised across scales, from single molecules to whole or
       <div class="body"><span class="tag">{{ p.tag }}</span><h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3><p>{{ p.text }}</p>{% if p.methods %}<p class="label">Methods</p><ul class="chips small">{% for x in p.methods %}<li><a href="/technology/#{{ research.methodLinks[x] or 'methods' }}">{{ x }}</a></li>{% endfor %}</ul>{% endif %}{% if p.url %}<span class="more" aria-hidden="true">Read the story →</span>{% endif %}</div>
     </article>
     {% endfor %}
-  </div>
-</div></section>
-
-<section class="band"><div class="wrap">
-  <h2>Our research themes</h2>
-  <div class="themes">
-    {% for t in research.themes %}<div class="theme"><h3>{{ t.title }}</h3><p>{{ t.text }}</p></div>{% endfor %}
   </div>
 </div></section>

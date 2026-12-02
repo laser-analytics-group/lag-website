@@ -21,14 +21,13 @@ description: "Search the Laser Analytics Group's publications by keyword, topic 
   {% for p in publications %}
     <li data-n="{{ p.n }}" data-year="{{ p.year }}" data-tags="{{ p.tags | join(' ') }}">
       <span class="ptitle"><a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}https://scholar.google.com/scholar?q={{ ('"' + p.title + '"') | urlencode }}{% endif %}">{{ p.title }}</a></span>
-      <span class="pauth">{{ p.authors | replace("Kaminski CF", "<b>Kaminski CF</b>") | safe }}</span>
+      <span class="pauth">{{ p.authors | boldMembers(people) | safe }}</span>
       <span class="pjour"><i>{{ p.journal }}</i>{% if p.volume %} {{ p.volume }}{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %} ({{ p.year }})</span>
       {% if p.tags.length %}<span class="ptags">{% for t in p.tags %}{% for x in pubtopics %}{% if x.id == t %}<span>{{ x.label }}</span>{% endif %}{% endfor %}{% endfor %}</span>{% endif %}
     </li>
   {% endfor %}
   </ol>
   <p id="pubnone" class="note" hidden>No publications match. Try another word or topic.</p>
-{% else %}
-  <p class="note">How the search works: every word you type must appear somewhere in a paper's title, authors, journal, year, topic labels or abstract (we have abstracts for most papers; they are searched but not shown). Topics were assigned by hand from the titles; if a paper is in the wrong topic, please tell us or edit <code>src/_data/publications.json</code>.</p>
+  <p class="note">How the search works: every word you type must appear somewhere in a paper's title, authors, journal, year, topic labels or abstract (we have abstracts for most papers; they are searched but not shown). Names in bold are current or former members of the group. Topics were assigned by hand; if a paper is in the wrong topic, please tell us or edit <code>src/_data/publications.json</code>.</p>
 {% endif %}
 </div></section>

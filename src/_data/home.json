@@ -1,6 +1,6 @@
 {
-  "headline": "We extend the limits of microscopy to discover how life works",
-  "lead": "Every project starts with a question about how molecules and organelles organise life, and what goes wrong in disease. If the instrument to answer it doesn't exist, we build it, at every scale from single molecules to small living organisms.",
+  "headline": "How does life work? We push the limits of microscopy to find out.",
+  "lead": "We build and apply the most advanced imaging tools to see how molecules and organelles organise life, and what goes wrong in disease. Our methods span every scale, from single molecules to small living organisms.",
   "banner": {
     "video": "/assets/video/home-banner-lab-life.mp4",
     "poster": "/assets/images/home/home-banner-lab-life.jpg",
@@ -76,5 +76,10 @@
       "alt": "A swimming nematode worm with fluorescent spots along its body",
       "caption": "Imaging a whole small organism while it moves."
     }
+  ],
+  "tech": [
+    "super-resolution",
+    "light-sheet",
+    "microscopes-that-learn"
   ]
 }

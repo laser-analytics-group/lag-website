@@ -25,6 +25,14 @@ description: "If the technology doesn't exist, we build it. Our instruments, wha
   </div>
 </div></section>
 
+<section class="band" id="software"><div class="wrap">
+  <div class="sechead"><h2>Software and open tools</h2><a href="/software/">All software and downloads →</a></div>
+  <p class="lead-sm narrow">We share the tools we build, free for research.</p>
+  <ul class="swlist">
+  {% for s in software.current %}<li><b>{{ s.name }}</b> <span>{{ s.what }}</span></li>{% endfor %}
+  </ul>
+</div></section>
+
 <section class="band soft" id="methods"><div class="wrap">
   <h2>What we can image</h2>
   <div class="tablewrap"><table class="methods">

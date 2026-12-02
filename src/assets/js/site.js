@@ -71,6 +71,12 @@ tabs.forEach((t, i) => {
   });
 });
 
+// Links such as /research/#panel-cell open that scale
+if (tabs.length && location.hash.startsWith("#panel-")) {
+  const t = tabs.find((x) => "#" + x.getAttribute("aria-controls") === location.hash);
+  if (t) { selectTab(t); t.scrollIntoView({ block: "start" }); }
+}
+
 // Research: project filters
 const fbtns = [...document.querySelectorAll(".filters button")];
 fbtns.forEach((b) => b.addEventListener("click", () => {
@@ -113,7 +119,9 @@ if (plist) {
     run();
   }));
   // Allow links such as /publications/?topic=flim
-  const want = new URLSearchParams(location.search).get("topic");
+  const qs = new URLSearchParams(location.search);
+  if (qs.get("q")) { q.value = qs.get("q"); loadAbs(); run(); }
+  const want = qs.get("topic");
   const pre = want && tbtns.find((b) => b.dataset.t === want);
   if (pre) pre.click();
 }

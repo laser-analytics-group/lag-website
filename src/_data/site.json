@@ -1,6 +1,6 @@
 {
   "name": "Laser Analytics Group",
-  "strapline": "We extend the limits of microscopy to discover how life works",
+  "strapline": "How does life work? We push the limits of microscopy to find out.",
   "university": "University of Cambridge",
   "department": "Department of Chemical Engineering and Biotechnology",
   "departmentUrl": "https://www.ceb.cam.ac.uk/",
@@ -24,10 +24,6 @@
     {
       "label": "Publications",
       "url": "/publications/"
-    },
-    {
-      "label": "Software",
-      "url": "/software/"
     },
     {
       "label": "News and outreach",

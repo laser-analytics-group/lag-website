@@ -29,6 +29,11 @@ description: "The people of the Laser Analytics Group and our partner, the Molec
   </div>{% endif %}
 </div></section>
 
+<section class="band"><div class="wrap two">
+  <div><h2>Who we are</h2>{% for p in home.whoWeAre %}<p>{{ p }}</p>{% endfor %}</div>
+  <blockquote class="quote">{{ home.quote }}</blockquote>
+</div></section>
+
 <section class="band soft finder"><div class="wrap">
   <h2>Find the right person</h2>
   <p class="lead-sm narrow">Pick an area to see who to talk to, then email them directly.</p>
@@ -51,6 +56,12 @@ description: "The people of the Laser Analytics Group and our partner, the Molec
   </ul>
 </div></section>
 {% endfor %}
+
+<section class="band"><div class="wrap narrow">
+  <h2>Join us</h2>
+  <p>We welcome enquiries from Master's and PhD students and postdoctoral researchers in physics, chemistry, engineering, biology and computing, and we actively support applications for your own fellowship, such as a Marie Skłodowska-Curie fellowship.</p>
+  <p><a class="btn" href="/join-us/">How to join the group</a></p>
+</div></section>
 
 <section class="band soft"><div class="wrap narrow partner">
   <div>
