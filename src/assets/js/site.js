@@ -91,7 +91,7 @@ const plist = document.querySelector(".publist");
 if (plist) {
   const items = [...plist.children];
   const q = document.getElementById("pubq"), yr = document.getElementById("pubyear");
-  const tbtns = [...document.querySelectorAll(".pubtopics button")];
+  const tsel = document.getElementById("pubtopic");
   let topic = "", abs = null;
   // Abstracts are searched but not shown; fetched only once someone types
   const loadAbs = () => {
@@ -113,17 +113,17 @@ if (plist) {
     document.getElementById("pubnone").hidden = n > 0;
   };
   q.addEventListener("input", () => { loadAbs(); run(); }); yr.addEventListener("change", run);
-  tbtns.forEach((b) => b.addEventListener("click", () => {
-    topic = b.dataset.t;
-    tbtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    run();
-  }));
+  tsel.addEventListener("change", () => { topic = tsel.value; run(); });
+  // Clicking a topic label on a paper picks that topic
+  plist.addEventListener("click", (e) => {
+    const t = e.target.closest(".ptags button");
+    if (t) { tsel.value = t.dataset.t; topic = t.dataset.t; run(); tsel.scrollIntoView({ block: "center" }); }
+  });
   // Allow links such as /publications/?topic=flim
   const qs = new URLSearchParams(location.search);
   if (qs.get("q")) { q.value = qs.get("q"); loadAbs(); run(); }
   const want = qs.get("topic");
-  const pre = want && tbtns.find((b) => b.dataset.t === want);
-  if (pre) pre.click();
+  if (want && [...tsel.options].some((o) => o.value === want)) { tsel.value = want; topic = want; run(); }
 }
 
 // Play inline movies only while they are on screen (saves data); none if reduced motion is requested

@@ -49,7 +49,7 @@ layout: base.njk
   <div class="cards three">
   {% for id in home.tech %}{% for i in facilities.instruments %}{% if i.id == id %}
     <a class="card instrument" href="/technology/#{{ i.id }}">
-      <img src="{{ i.image }}" alt="{{ i.alt }}" loading="lazy">
+      {% if i.video %}<video src="{{ i.video }}" poster="{{ i.image }}" muted loop playsinline preload="none" data-lazyplay aria-label="{{ i.alt }}"></video>{% else %}<img src="{{ i.image }}" alt="{{ i.alt }}" loading="lazy">{% endif %}
       <div class="body"><span class="tag">{{ i.area }}</span><h3>{{ i.title }}</h3><p>{{ i.text }}</p></div>
     </a>
   {% endif %}{% endfor %}{% endfor %}
@@ -59,7 +59,7 @@ layout: base.njk
 <section class="band" id="people"><div class="wrap two">
   <div>
     <h2>People</h2>
-    {% for p in home.whoWeAre %}<p>{{ p }}</p>{% endfor %}
+    <p>Physicists, chemists, engineers and biologists working side by side, with our partner, the Molecular Neuroscience Group. Find out who does what, and contact the right person directly.</p>
     <p><a class="btn" href="/people/">Find the right person</a></p>
   </div>
   <figure class="card"><img src="/assets/images/people-banner-group.jpg" alt="The group together at a Christmas dinner" loading="lazy"><figcaption><b>The group</b><span>Physicists, chemists, engineers and biologists, together with our partner group in molecular neuroscience.</span></figcaption></figure>
@@ -88,12 +88,12 @@ layout: base.njk
 <section class="band soft" id="join"><div class="wrap two">
   <div>
     <h2>Join us</h2>
-    <p>We welcome enquiries from Master's and PhD students and postdoctoral researchers in physics, chemistry, engineering, biology and computing. We actively support applications for your own fellowship, such as a Marie Skłodowska-Curie fellowship.</p>
+    <p>PhD and Master's places, postdoc positions and support for your own fellowship application.</p>
     <p><a class="btn" href="/join-us/">How to join the group</a></p>
   </div>
   <div>
     <h2>Work with us</h2>
-    <p>Collaborators, clinicians and industry partners can use our instruments and expertise. Find the right person on our Technology and People pages, or write to us.</p>
+    <p>Collaborators, clinicians and industry partners can use our instruments and expertise.</p>
     <p><a href="/work-with-us/">Ways to work with us →</a></p>
   </div>
 </div></section>

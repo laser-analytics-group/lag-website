@@ -16,7 +16,7 @@ description: "If the technology doesn't exist, we build it. Our instruments, wha
   <div class="cards three">
   {% for i in facilities.instruments %}
     <article class="card instrument" id="{{ i.id }}">
-      <img src="{{ i.image }}" alt="{{ i.alt }}" loading="lazy">
+      {% if i.video %}<video src="{{ i.video }}" poster="{{ i.image }}" muted loop playsinline preload="none" data-lazyplay aria-label="{{ i.alt }}"></video>{% else %}<img src="{{ i.image }}" alt="{{ i.alt }}" loading="lazy">{% endif %}
       <div class="body"><span class="tag">{{ i.area }}</span><h3>{{ i.title }}</h3><p>{{ i.text }}</p>
         <p class="discuss"><a href="mailto:{{ i.email }}?subject={{ ('Question about ' + i.title) | urlencode }}">Discuss with {{ i.contact }} <span aria-hidden="true">→</span></a><br><a class="sub" href="/publications/?topic={{ i.topic }}">Related publications</a></p>
       </div>

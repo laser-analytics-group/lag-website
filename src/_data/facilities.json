@@ -90,7 +90,8 @@
       "alt": "Tracks of single protein molecules moving inside the endoplasmic reticulum",
       "contact": "Dr Amir Rahmani",
       "email": "ar2368@cam.ac.uk",
-      "topic": "superres"
+      "topic": "superres",
+      "video": "/assets/video/research-scale-molecule-er-lumen-tracks.mp4"
     },
     {
       "id": "super-resolution",
@@ -101,7 +102,8 @@
       "alt": "The endoplasmic reticulum network in a living cell, imaged with super-resolution microscopy",
       "contact": "Dr Edward Ward",
       "email": "ew535@cam.ac.uk",
-      "topic": "sim"
+      "topic": "sim",
+      "video": "/assets/video/home-banner-er-network.mp4"
     },
     {
       "id": "cold",
@@ -112,7 +114,8 @@
       "alt": "Mitochondria in cold-adapted cells",
       "contact": "Dr Anne-Pia Marty",
       "email": "apmm3@cam.ac.uk",
-      "topic": "cold"
+      "topic": "cold",
+      "video": "/assets/video/home-gallery-cold-mitochondria.mp4"
     },
     {
       "id": "light-sheet",
@@ -145,7 +148,8 @@
       "alt": "Fluorescence lifetime image of a living nematode worm",
       "contact": "Professor Clemens Kaminski",
       "email": "cfk23@cam.ac.uk",
-      "topic": "flim"
+      "topic": "flim",
+      "video": "/assets/video/home-gallery-worm-flim.mp4"
     }
   ]
 }
