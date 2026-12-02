@@ -1,0 +1,46 @@
+---
+layout: base.njk
+title: Technology
+description: "If the technology doesn't exist, we build it. Our instruments, what they can image, and who to talk to."
+---
+<section class="hero hero-sm">
+  <video class="hero-media" autoplay muted loop playsinline poster="{{ facilities.banner.poster }}" aria-label="{{ facilities.banner.alt }}"><source src="{{ facilities.banner.video }}" type="video/mp4"></video>
+  <button class="pause" aria-pressed="false">Pause movie</button>
+  <div class="shade"></div>
+  <div class="wrap hero-text"><h1>If the technology doesn't exist, we build it</h1><p class="lead">{{ facilities.intro }}</p></div>
+</section>
+
+<section class="band"><div class="wrap">
+  <h2>Our instruments</h2>
+  <p class="lead-sm narrow">Each one was built or adapted to answer a biological question. Talk directly to the person who runs it.</p>
+  <div class="cards three">
+  {% for i in facilities.instruments %}
+    <article class="card instrument" id="{{ i.id }}">
+      <img src="{{ i.image }}" alt="{{ i.alt }}" loading="lazy">
+      <div class="body"><span class="tag">{{ i.area }}</span><h3>{{ i.title }}</h3><p>{{ i.text }}</p>
+        <p class="discuss"><a href="mailto:{{ i.email }}?subject={{ ('Question about ' + i.title) | urlencode }}">Discuss with {{ i.contact }} <span aria-hidden="true">→</span></a><br><a class="sub" href="/publications/?topic={{ i.topic }}">Related publications</a></p>
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+</div></section>
+
+<section class="band soft" id="methods"><div class="wrap">
+  <h2>What we can image</h2>
+  <div class="tablewrap"><table class="methods">
+    <thead><tr><th scope="col">Method</th><th scope="col">Best for</th><th scope="col">Resolution</th><th scope="col">Live samples</th></tr></thead>
+    <tbody>
+    {% for m in facilities.methods %}<tr><th scope="row">{{ m.name }}</th><td>{{ m.bestFor }}</td><td>{{ m.resolution }}</td><td>{{ m.live }}</td></tr>
+    {% endfor %}</tbody>
+  </table></div>
+  <p>{{ facilities.note }}</p>
+  <p><a class="btn" href="/work-with-us/">Partner with us or use our instruments</a></p>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Inside the lab</h2>
+  <figure class="tour">
+    {% if facilities.tour.video %}<video src="{{ facilities.tour.video }}" poster="{{ facilities.tour.poster }}" controls playsinline preload="metadata" aria-label="{{ facilities.tour.title }}"></video><figcaption><b>{{ facilities.tour.title }}.</b> {{ facilities.tour.text }}</figcaption>
+    {% else %}<div class="tour-ph"><span class="play" aria-hidden="true">▶</span><b>{{ facilities.tour.title }}</b><span>{{ facilities.tour.text }}</span></div>{% endif %}
+  </figure>
+</div></section>

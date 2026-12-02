@@ -37,6 +37,22 @@ if (pan && panBtn) {
   });
 }
 
+// People: filter by expertise
+const abtns = [...document.querySelectorAll(".finder [data-area]")];
+if (abtns.length) {
+  const people = [...document.querySelectorAll(".pgroup .person")];
+  abtns.forEach((b) => b.addEventListener("click", () => {
+    const a = b.dataset.area;
+    abtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    let n = 0;
+    people.forEach((li) => { const ok = !a || li.dataset.areas.split(" ").includes(a); li.hidden = !ok; if (ok) n++; });
+    document.querySelectorAll(".pgroup").forEach((g) => { g.hidden = ![...g.querySelectorAll(".person")].some((li) => !li.hidden); });
+    const note = document.getElementById("areanote");
+    note.hidden = !a;
+    note.textContent = a ? `${n} ${n === 1 ? "person" : "people"} in ${b.textContent}. Not everyone has listed their expertise yet, so choose Everyone to see the whole group.` : "";
+  }));
+}
+
 // Research: scale explorer tabs
 const tabs = [...document.querySelectorAll('.scale [role="tab"]')];
 const selectTab = (t) => {
@@ -96,6 +112,10 @@ if (plist) {
     tbtns.forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
     run();
   }));
+  // Allow links such as /publications/?topic=flim
+  const want = new URLSearchParams(location.search).get("topic");
+  const pre = want && tbtns.find((b) => b.dataset.t === want);
+  if (pre) pre.click();
 }
 
 // Play inline movies only while they are on screen (saves data); none if reduced motion is requested

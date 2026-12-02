@@ -3,7 +3,7 @@ layout: base.njk
 title: Research
 description: "Life is organised across scales, from single molecules to whole organisms. Choose a scale or a project."
 ---
-<div class="pagehead"><div class="wrap"><h1>Our research</h1><p class="lead-sm narrow">{{ research.intro }}</p></div></div>
+<div class="pagehead"><div class="wrap"><h1>Our research</h1><p class="lead-sm narrow">We examine life at every scale, from molecules to organisms. {{ research.intro }}</p></div></div>
 
 <section class="band"><div class="wrap">
   <h2>From molecule to organism</h2>
@@ -17,7 +17,7 @@ description: "Life is organised across scales, from single molecules to whole or
       <h3>{{ s.title }}</h3>
       <p>{{ s.text }}</p>
       <p class="label">Methods</p>
-      <ul class="chips">{% for x in s.methods %}<li>{{ x }}</li>{% endfor %}</ul>
+      <ul class="chips">{% for x in s.methods %}<li><a href="/technology/#{{ research.methodLinks[x] or 'methods' }}">{{ x }}</a></li>{% endfor %}</ul>
       <p class="label">Example question</p>
       <p class="q">{{ s.question }}</p>
     </div>
@@ -35,7 +35,7 @@ description: "Life is organised across scales, from single molecules to whole or
     {% for p in research.projects %}
     <article class="card proj" data-tags="{{ p.tags | join(' ') }}">
       {% set m = p.media %}{% include "media.njk" %}
-      <div class="body"><span class="tag">{{ p.tag }}</span><h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3><p>{{ p.text }}</p>{% if p.url %}<span class="more" aria-hidden="true">Read the story →</span>{% endif %}</div>
+      <div class="body"><span class="tag">{{ p.tag }}</span><h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3><p>{{ p.text }}</p>{% if p.methods %}<p class="label">Methods</p><ul class="chips small">{% for x in p.methods %}<li><a href="/technology/#{{ research.methodLinks[x] or 'methods' }}">{{ x }}</a></li>{% endfor %}</ul>{% endif %}{% if p.url %}<span class="more" aria-hidden="true">Read the story →</span>{% endif %}</div>
     </article>
     {% endfor %}
   </div>

@@ -1,25 +1,21 @@
 {
   "name": "Laser Analytics Group",
-  "strapline": "Imaging the machinery of life",
+  "strapline": "We extend the limits of microscopy to discover how life works",
   "university": "University of Cambridge",
   "department": "Department of Chemical Engineering and Biotechnology",
   "departmentUrl": "https://www.ceb.cam.ac.uk/",
   "universityUrl": "https://www.cam.ac.uk/",
   "email": "laser@ceb.cam.ac.uk",
-  "url": "https://laser-analytics-group.github.io/lag-website",
+  "url": "https://www.kaminskilab.org",
   "address": "Philippa Fawcett Drive, Cambridge CB3 0AS",
   "nav": [
-    {
-      "label": "Home",
-      "url": "/"
-    },
     {
       "label": "Research",
       "url": "/research/"
     },
     {
-      "label": "Facilities",
-      "url": "/facilities/"
+      "label": "Technology",
+      "url": "/technology/"
     },
     {
       "label": "People",
@@ -30,20 +26,20 @@
       "url": "/publications/"
     },
     {
-      "label": "Join us",
-      "url": "/join-us/"
-    },
-    {
-      "label": "Work with us",
-      "url": "/work-with-us/"
+      "label": "Software",
+      "url": "/software/"
     },
     {
       "label": "News and outreach",
       "url": "/news/"
     },
     {
-      "label": "Software",
-      "url": "/software/"
+      "label": "Join us",
+      "url": "/join-us/"
+    },
+    {
+      "label": "Visit the lab",
+      "url": "/contact/"
     }
   ],
   "noindex": true

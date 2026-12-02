@@ -26,31 +26,54 @@
         {
           "name": "Dr Anne-Pia Marty",
           "role": "EPSRC Doctoral Prize Fellow",
-          "email": "apmm3@cam.ac.uk"
+          "email": "apmm3@cam.ac.uk",
+          "expertise": "Cold microscopy and how cells adapt to the cold.",
+          "areas": [
+            "microscopy",
+            "biology"
+          ]
         },
         {
           "name": "Dr Amir Rahmani",
           "role": "Postdoctoral researcher",
           "college": "College Research Associate, Wolfson College",
-          "email": "ar2368@cam.ac.uk"
+          "email": "ar2368@cam.ac.uk",
+          "expertise": "Single-molecule microscopy and DNA-PAINT.",
+          "areas": [
+            "microscopy"
+          ]
         },
         {
           "name": "Dr Francesca van Tartwijk",
           "role": "Postdoctoral researcher",
           "college": "Rokos PDRA, Queens' College",
-          "email": "fwv21@cam.ac.uk"
+          "email": "fwv21@cam.ac.uk",
+          "expertise": "Cell biology: RNA-binding proteins and how axons are organised.",
+          "areas": [
+            "biology"
+          ]
         },
         {
           "name": "Dr Edward Ward",
           "role": "Assistant Research Professor",
           "college": "Senior Member, Robinson College",
-          "email": "ew535@cam.ac.uk"
+          "email": "ew535@cam.ac.uk",
+          "expertise": "Computational microscopy, SIM and automated imaging.",
+          "areas": [
+            "microscopy",
+            "computing"
+          ]
         },
         {
           "name": "Dr Yutong Yuan",
           "role": "Postdoctoral researcher",
           "college": "CDT in Connected Electronic and Photonic Systems",
-          "email": "yy498@cam.ac.uk"
+          "email": "yy498@cam.ac.uk",
+          "expertise": "Single-particle tracking and protein dynamics inside cells.",
+          "areas": [
+            "microscopy",
+            "biology"
+          ]
         }
       ]
     },
@@ -67,7 +90,11 @@
           "name": "Stephen Devlin",
           "role": "PhD student",
           "college": "Sidney Sussex College",
-          "email": "sd2030@cam.ac.uk"
+          "email": "sd2030@cam.ac.uk",
+          "expertise": "Design engineering.",
+          "areas": [
+            "engineering"
+          ]
         },
         {
           "name": "Delong Fan",
@@ -354,5 +381,23 @@
     "email": "kes24@cam.ac.uk",
     "text": "Karen is the person who keeps the group running, and sane. She organises Clemens’s diary, our visitors, events, purchasing and paperwork, and somehow finds time to help every one of us along the way. If you want something done, or don’t know who to ask, ask Karen.",
     "photo": "/assets/images/people/people-karen-scrivener.jpg"
-  }
+  },
+  "areas": [
+    {
+      "id": "microscopy",
+      "label": "Microscopy"
+    },
+    {
+      "id": "biology",
+      "label": "Biology"
+    },
+    {
+      "id": "engineering",
+      "label": "Engineering"
+    },
+    {
+      "id": "computing",
+      "label": "Software and computing"
+    }
+  ]
 }

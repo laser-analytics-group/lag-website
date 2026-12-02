@@ -29,14 +29,23 @@ description: "The people of the Laser Analytics Group and our partner, the Molec
   </div>{% endif %}
 </div></section>
 
+<section class="band soft finder"><div class="wrap">
+  <h2>Find the right person</h2>
+  <p class="lead-sm narrow">Pick an area to see who to talk to, then email them directly.</p>
+  <div class="filters" role="group" aria-label="Filter people by expertise">
+    <button aria-pressed="true" data-area="">Everyone</button>{% for a in people.areas %}<button aria-pressed="false" data-area="{{ a.id }}">{{ a.label }}</button>{% endfor %}
+  </div>
+  <p class="note" id="areanote" aria-live="polite" hidden></p>
+</div></section>
+
 {% for g in people.groups %}
-<section class="band{% if loop.index % 2 %} soft{% endif %}"><div class="wrap">
+<section class="band{% if not loop.index % 2 %} soft{% endif %} pgroup"><div class="wrap">
   <h2>{{ g.title }}</h2>
   <ul class="people">
   {% for p in g.members %}
-    <li class="person">
+    <li class="person" data-areas="{{ (p.areas or []) | join(' ') }}">
       {% if p.photo %}<img src="{{ p.photo }}" alt="Portrait of {{ p.name }}" width="240" height="240">{% else %}<span class="avatar" aria-hidden="true">{{ p.name | initials }}</span>{% endif %}
-      <div><b>{{ p.name }}</b><span>{{ p.role }}</span>{% if p.college %}<span>{{ p.college }}</span>{% endif %}{% if p.email %}<a href="mailto:{{ p.email }}">{{ p.email }}</a>{% endif %}</div>
+      <div><b>{{ p.name }}</b><span>{{ p.role }}</span>{% if p.college %}<span>{{ p.college }}</span>{% endif %}{% if p.expertise %}<span class="expertise">{{ p.expertise }}</span>{% endif %}{% if p.email %}<a href="mailto:{{ p.email }}">{{ p.email }}</a>{% endif %}</div>
     </li>
   {% endfor %}
   </ul>

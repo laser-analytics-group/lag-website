@@ -1,6 +1,6 @@
 {
-  "headline": "Watching the machinery of life at work",
-  "lead": "We build and apply the most advanced imaging tools to see how molecules and organelles organise life, and what goes wrong in disease. Our methods span every scale, from single molecules to small living organisms.",
+  "headline": "We extend the limits of microscopy to discover how life works",
+  "lead": "Every project starts with a question about how molecules and organelles organise life, and what goes wrong in disease. If the instrument to answer it doesn't exist, we build it, at every scale from single molecules to small living organisms.",
   "banner": {
     "video": "/assets/video/home-banner-lab-life.mp4",
     "poster": "/assets/images/home/home-banner-lab-life.jpg",
@@ -10,46 +10,46 @@
   "doors": [
     {
       "title": "Explore our research",
-      "text": "From single molecules to organoids: pick a scale or a project.",
+      "text": "From single molecules to organisms: the questions we ask and the methods we use.",
       "url": "/research/"
     },
     {
-      "title": "Study or work with us",
-      "text": "PhD places, postdoc positions and visiting researchers.",
+      "title": "Our technology",
+      "text": "If the technology doesn't exist, we build it. See our instruments and who to talk to.",
+      "url": "/technology/"
+    },
+    {
+      "title": "Find the right person",
+      "text": "Search the group by expertise and get in touch directly.",
+      "url": "/people/"
+    },
+    {
+      "title": "Study, work or partner with us",
+      "text": "PhD places, postdoc positions, visiting researchers and partnerships.",
       "url": "/join-us/"
-    },
-    {
-      "title": "Partner with us",
-      "text": "For industry, clinicians, funders and government.",
-      "url": "/work-with-us/"
-    },
-    {
-      "title": "Visit the lab",
-      "text": "Take a virtual tour, see our images and read our news.",
-      "url": "/news/"
     }
   ],
   "whoWeAre": [
     "We are physicists, chemists, engineers and biologists who share one question: how does the molecular machinery inside living systems organise life? We look at proteins, organelles and whole cells as they work, in real time and at the highest resolution light allows.",
     "We use what we see to understand how diseases start. We work closely with medical and biological researchers, including our partner, the Molecular Neuroscience Group. Together we have access to world-leading model systems, such as brain organoids and cell models of Alzheimer's disease, cancer and other conditions."
   ],
-  "quote": "At the heart of everything we do is a biological hypothesis. We then build the instruments needed to test it.",
+  "quote": "If the technology doesn't exist, we build it.",
   "ethos": [
     {
       "title": "Question first",
       "text": "Each project starts with a question in biology or medicine. The technology follows from what that question needs."
     },
     {
-      "title": "Understand the method",
-      "text": "We use AI and other advanced tools, but we want to understand how they work. Our aim is to advance both the physics and the biology."
+      "title": "Build what's missing",
+      "text": "When no instrument can answer the question, we design and build one, from new microscopes to robotic imaging platforms, and we make sure we understand how every method works, AI included."
     },
     {
-      "title": "Automate and scale",
-      "text": "We build robotic and automated imaging platforms, so we can image thousands of cells and catch rare events."
+      "title": "See across scales",
+      "text": "We follow the same processes from single molecules to organelles, cells, organoids and small organisms, so we can connect molecular detail to how life works."
     },
     {
       "title": "Work across disciplines",
-      "text": "Our physicists and biologists work side by side with clinicians and partner labs, from first idea to publication."
+      "text": "Our physicists, chemists, engineers and biologists work side by side with clinicians and partner labs, from first idea to publication."
     }
   ],
   "gallery": [

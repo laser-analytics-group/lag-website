@@ -224,3 +224,13 @@ table.methods tr:last-child th,table.methods tr:last-child td{border-bottom:0}
 .codepan.paused{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){.codepan{animation:none;background-position:30% 20%}}
 .hero-code .shade{background:linear-gradient(90deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.6) 45%,rgba(0,0,0,.2) 80%),linear-gradient(0deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 60%)}
+/* Technology: instrument cards */
+.instrument img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.instrument{scroll-margin-top:90px}
+.discuss{margin-top:auto;padding-top:6px;font-weight:600}
+.discuss .sub{font-weight:400;font-size:.92rem}
+.chips a{color:inherit;text-decoration:none}.chips a:hover{color:var(--accent);text-decoration:underline}
+.chips.small li{font-size:.8rem;padding:2px 10px}
+.proj .chips{position:relative;z-index:1}
+.proj .label{margin:10px 0 4px}
+.person .expertise{color:var(--ink);font-size:.9rem;margin-top:2px}
