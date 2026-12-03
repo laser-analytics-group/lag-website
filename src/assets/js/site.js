@@ -162,3 +162,33 @@ if (lazy.length) {
     lazy.forEach((v) => io.observe(v));
   }
 }
+
+// Seen in our lab: fade between examples, dots to jump, swipe on phones, pause on hover, focus or the button
+document.querySelectorAll("[data-showcase]").forEach((box) => {
+  const slides = [...box.querySelectorAll(".slide")], dots = [...box.querySelectorAll(".dots button")], pp = box.querySelector(".playpause");
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let i = 0, timer = null, held = false, stopped = still, inView = false;
+  const media = (n, play) => { const v = slides[n].querySelector("video"); if (!v) return; if (play && !still) { v.play().catch(() => {}); } else v.pause(); };
+  const show = (n) => {
+    media(i, false);
+    slides[i].classList.remove("on"); slides[i].setAttribute("aria-hidden", "true"); dots[i].removeAttribute("aria-current");
+    i = (n + slides.length) % slides.length;
+    slides[i].classList.add("on"); slides[i].removeAttribute("aria-hidden"); dots[i].setAttribute("aria-current", "true");
+    const next = slides[(i + 1) % slides.length].querySelector("img[loading=lazy]"); if (next) next.loading = "eager";
+    if (inView) media(i, true);
+  };
+  const run = () => { clearInterval(timer); timer = null; if (!stopped && !held && inView) timer = setInterval(() => show(i + 1), 6000); };
+  const setStopped = (s) => { stopped = s; pp.setAttribute("aria-label", s ? "Play the slideshow" : "Pause the slideshow"); pp.firstElementChild.textContent = s ? "▶" : "❚❚"; run(); };
+  setStopped(stopped);
+  dots.forEach((d, n) => d.addEventListener("click", () => { show(n); run(); }));
+  pp.addEventListener("click", () => setStopped(!stopped));
+  box.addEventListener("mouseenter", () => { held = true; run(); });
+  box.addEventListener("mouseleave", () => { held = false; run(); });
+  box.addEventListener("focusin", () => { if (box.querySelector(":focus-visible")) { held = true; run(); } });
+  box.addEventListener("focusout", () => { held = false; run(); });
+  let x0 = null;
+  box.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener("touchend", (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) { show(i + (dx < 0 ? 1 : -1)); run(); } });
+  if ("IntersectionObserver" in window) new IntersectionObserver((es) => { inView = es[0].isIntersecting; media(i, inView); run(); }).observe(box);
+  else { inView = true; media(i, true); run(); }
+});

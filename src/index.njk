@@ -26,15 +26,23 @@ layout: base.njk
     <ol class="scaleteasers">
       {% for s in research.scales %}<li><a href="/research/#panel-{{ s.id }}"><span class="sz">{{ s.label }} <small>{{ s.size }}</small></span><b>{{ s.question }}</b></a></li>{% endfor %}
     </ol>
-    <h3 class="seen">Seen in our lab</h3>
-    <div class="cards three gallery">
-      {% for g in home.gallery %}
-      <figure class="card">
-        {% if g.type == "video" and g.src %}<video src="{{ g.src }}" poster="{{ g.poster }}" muted loop playsinline preload="none" data-lazyplay aria-label="{{ g.alt }}"></video>
-        {% else %}<img src="{{ g.poster or g.src }}" alt="{{ g.alt }}" loading="lazy">{% endif %}
-        <figcaption><b>{{ g.title }}</b></figcaption>
-      </figure>
+    <h3 class="seen" id="seen-h">Seen in our lab</h3>
+    <div class="showcase" data-showcase role="region" aria-roledescription="carousel" aria-labelledby="seen-h">
+      <div class="slides" aria-live="off">
+      {% for g in home.showcase %}
+        <figure class="slide{% if loop.first %} on{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ loop.index }} of {{ home.showcase | length }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
+          {% if g.type == "video" %}<video src="{{ g.src }}" poster="{{ g.poster }}" muted loop playsinline preload="none" aria-label="{{ g.alt }}"></video>
+          {% else %}<img src="{{ g.src }}" alt="{{ g.alt }}"{% if not loop.first %} loading="lazy"{% endif %}>{% endif %}
+          <figcaption><b>{{ g.title }}</b><span>{{ g.caption }}</span></figcaption>
+        </figure>
       {% endfor %}
+      </div>
+      <div class="ctl">
+        <button type="button" class="playpause" aria-label="Pause the slideshow"><span aria-hidden="true">❚❚</span></button>
+        <div class="dots">
+        {% for g in home.showcase %}<button type="button" aria-label="Show {{ g.title }}"{% if loop.first %} aria-current="true"{% endif %}></button>{% endfor %}
+        </div>
+      </div>
     </div>
     <p class="more"><a class="btn" href="/research/">More on our research</a></p>
   </div></div>

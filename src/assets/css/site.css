@@ -310,4 +310,22 @@ a.card.instrument{text-decoration:none}
 .newslist a{display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);height:100%}
 .newslist a:hover{border-color:var(--accent)}
 .newslist time{color:var(--ink-2);font-size:.85rem}
-@media (max-width:700px){.newslist{grid-template-columns:1fr}.gallery figure:nth-child(n+2){display:none}.scaleteasers b{font-size:.93rem}.scaleteasers a{padding:12px}}
+@media (max-width:700px){.newslist{grid-template-columns:1fr}.scaleteasers b{font-size:.93rem}.scaleteasers a{padding:12px}}
+
+/* Seen in our lab: one panel that fades between examples */
+.showcase .slides{position:relative;aspect-ratio:3/1;border-radius:12px;overflow:hidden;background:#0b0e12}
+.showcase .slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;transition:opacity 1s ease,visibility 0s linear 1s}
+.showcase .slide.on{opacity:1;visibility:visible;transition:opacity 1s ease;z-index:1}
+.showcase .slide img,.showcase .slide video{width:100%;height:100%;object-fit:cover;display:block}
+.showcase figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 16px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff}
+.showcase figcaption b{display:block;font-size:1.1rem}
+.showcase figcaption span{display:block;font-size:.9rem;opacity:.9}
+.showcase .ctl{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:8px}
+.showcase .dots{display:flex;flex-wrap:wrap;justify-content:center}
+.showcase .dots button,.showcase .playpause{background:none;border:0;padding:9px 5px;cursor:pointer;line-height:0}
+.showcase .dots button::before{content:"";display:block;width:9px;height:9px;border-radius:5px;background:#b8c2cc;transition:width .3s,background .3s}
+.showcase .dots button[aria-current="true"]::before{width:22px;background:var(--accent)}
+.showcase .playpause{color:var(--muted,#667);font-size:.7rem;line-height:1;padding:8px}
+@media (max-width:1000px){.showcase .slides{aspect-ratio:2/1}}
+@media (max-width:700px){.showcase .slides{aspect-ratio:4/3}.showcase figcaption{padding:32px 14px 12px}.showcase figcaption span{display:none}}
+@media (prefers-reduced-motion:reduce){.showcase .slide,.showcase .slide.on{transition:none}}

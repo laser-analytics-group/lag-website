@@ -81,5 +81,82 @@
     "super-resolution",
     "light-sheet",
     "microscopes-that-learn"
+  ],
+  "showcase": [
+    {
+      "type": "image",
+      "src": "/assets/images/home/home-gallery-sars-cov-2.jpg",
+      "title": "SARS-CoV-2 assembling inside a cell",
+      "alt": "Super-resolution image of a cell infected with SARS-CoV-2: blue nucleus surrounded by yellow endoplasmic reticulum, with magenta viral protein and cyan viral RNA",
+      "caption": "Nucleus (blue), viral N protein (magenta), ER (yellow) and viral RNA (cyan)."
+    },
+    {
+      "type": "video",
+      "src": "/assets/video/home-gallery-cold-mitochondria.mp4",
+      "poster": "/assets/images/home/home-gallery-cold-mitochondria-poster.jpg",
+      "title": "Mitochondria in cold-adapted cells",
+      "alt": "Time-lapse of orange mitochondria and RNA machinery moving around a cyan nucleus in a cold-adapted cell",
+      "caption": "Mitochondria and RNA machinery on the move in cells adapted to the cold."
+    },
+    {
+      "type": "video",
+      "src": "/assets/video/research-scale-molecule-er-lumen-tracks.mp4",
+      "poster": "/assets/images/research/research-scale-molecule-er-lumen-tracks.jpg",
+      "title": "Single molecules, tracked one by one",
+      "alt": "Coloured tracks traced by single protein molecules as they move inside the endoplasmic reticulum, each colour one molecule",
+      "caption": "Each colour is one protein molecule moving inside the endoplasmic reticulum."
+    },
+    {
+      "type": "video",
+      "src": "/assets/video/research-scale-machine-lysosomes.mp4",
+      "poster": "/assets/images/research/research-scale-machine-lysosomes.jpg",
+      "title": "Moving cell parts with light",
+      "alt": "Time-lapse over four minutes: light couples lysosomes (green) to kinesin motor proteins, which carry them out to the edges of the cell",
+      "caption": "Light switches on motor proteins that carry lysosomes (green) to the cell's edge."
+    },
+    {
+      "type": "image",
+      "src": "/assets/images/research/research-scale-cell-mitosis.jpg",
+      "title": "A cell dividing",
+      "alt": "A cell dividing: the mitotic spindle of microtubules (orange) stretches across the cell while the chromosomes (blue) are pulled apart",
+      "caption": "The spindle (orange) pulls the chromosomes (blue) apart."
+    },
+    {
+      "type": "video",
+      "src": "/assets/video/home-gallery-worm-flim.mp4",
+      "poster": "/assets/images/home/home-gallery-worm-flim.jpg",
+      "title": "Fluorescence lifetime in a living worm",
+      "alt": "A swimming nematode worm with fluorescent spots along its body",
+      "caption": "Imaging a whole small organism while it moves."
+    },
+    {
+      "type": "image",
+      "src": "/assets/images/research/research-project-alzheimers-fibrils.jpg",
+      "title": "Protein fibrils in Alzheimer's disease",
+      "alt": "Super-resolution image of tau protein fibrils (orange) and amyloid-beta (blue) gathering into plaques like those found in the brains of people with Alzheimer's disease",
+      "caption": "Tau (orange) and amyloid-beta (blue) gathering into plaques."
+    },
+    {
+      "type": "video",
+      "src": "/assets/video/home-banner-er-network.mp4",
+      "poster": "/assets/images/home/home-banner-er-network.jpg",
+      "title": "Lysosomes pulling the ER network",
+      "alt": "Lysosomes (green) pulling the endoplasmic reticulum network (magenta) through a living cell",
+      "caption": "Lysosomes (green) tow the endoplasmic reticulum (magenta) through a living cell."
+    },
+    {
+      "type": "image",
+      "src": "/assets/images/research/research-project-robotic-brain-section.jpg",
+      "title": "A whole brain slice, tile by tile",
+      "alt": "A whole slice of mouse brain, stitched together from many high-resolution image tiles",
+      "caption": "A robotic microscope stitches many high-resolution tiles into one image."
+    },
+    {
+      "type": "image",
+      "src": "/assets/images/research/research-project-lightsheet-neurons.jpg",
+      "title": "Neurons by light-sheet microscopy",
+      "alt": "A dense network of neurons (blue) with their branching connections, imaged by light-sheet microscopy",
+      "caption": "A dense network of neurons and their branching connections."
+    }
   ]
 }
