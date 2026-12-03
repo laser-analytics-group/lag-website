@@ -329,3 +329,13 @@ a.card.instrument{text-decoration:none}
 @media (max-width:1000px){.showcase .slides{aspect-ratio:2/1}}
 @media (max-width:700px){.showcase .slides{aspect-ratio:4/3}.showcase figcaption{padding:32px 14px 12px}.showcase figcaption span{display:none}}
 @media (prefers-reduced-motion:reduce){.showcase .slide,.showcase .slide.on{transition:none}}
+
+/* Research on Home: the scales from molecule to organism, as one slideshow with labelled steps */
+.scaleshow .dots.scales{gap:4px;flex-wrap:wrap}
+.scaleshow .dots.scales button{padding:6px 4px;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:5px;color:var(--muted,#5b6670);font-size:.8rem;font-weight:500}
+.scaleshow .dots.scales button::before{width:100%;min-width:56px;height:4px;border-radius:2px}
+.scaleshow .dots.scales button[aria-current="true"]{color:var(--ink)}
+.scaleshow .dots.scales button[aria-current="true"]::before{width:100%}
+.scaleshow figcaption small{font-weight:400;opacity:.8;font-size:.8rem;margin-left:4px}
+.scaleshow .ctl{align-items:flex-start}
+@media (max-width:700px){.scaleshow .dots.scales button{font-size:.7rem;padding:6px 2px}.scaleshow .dots.scales button::before{min-width:44px}.scaleshow figcaption span{display:block;font-size:.8rem}}

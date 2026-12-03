@@ -184,7 +184,7 @@ document.querySelectorAll("[data-showcase]").forEach((box) => {
     hydrate(i); hydrate(i + 1);
     if (inView) media(i, true);
   };
-  const run = () => { clearInterval(timer); timer = null; if (!stopped && !held && inView) timer = setInterval(() => show(i + 1), 6000); };
+  const run = () => { clearInterval(timer); timer = null; if (!stopped && !held && inView) timer = setInterval(() => show(i + 1), box.classList.contains("scaleshow") ? 8000 : 6000); };
   const setStopped = (s) => { stopped = s; pp.setAttribute("aria-label", s ? "Play the slideshow" : "Pause the slideshow"); pp.firstElementChild.textContent = s ? "▶" : "❚❚"; run(); };
   setStopped(stopped);
   dots.forEach((d, n) => d.addEventListener("click", () => { show(n); run(); }));

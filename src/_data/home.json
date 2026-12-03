@@ -158,5 +158,60 @@
       "alt": "A dense network of neurons (blue) with their branching connections, imaged by light-sheet microscopy",
       "caption": "A dense network of neurons and their branching connections."
     }
+  ],
+  "scaleShow": [
+    {
+      "label": "Molecule",
+      "size": "~1–10 nm",
+      "type": "video",
+      "src": "/assets/video/research-scale-molecule-er-lumen-tracks.mp4",
+      "poster": "/assets/images/research/research-scale-molecule-er-lumen-tracks.jpg",
+      "alt": "Coloured tracks traced by single protein molecules as they move inside the endoplasmic reticulum, each colour one molecule",
+      "caption": "Single proteins moving inside the endoplasmic reticulum. Each coloured line is one molecule's path."
+    },
+    {
+      "label": "Molecular machine",
+      "size": "~10–100 nm",
+      "type": "video",
+      "src": "/assets/video/research-scale-machine-lysosomes.mp4",
+      "poster": "/assets/images/research/research-scale-machine-lysosomes.jpg",
+      "alt": "Time-lapse over four minutes: light couples lysosomes (green) to kinesin motor proteins, which carry them out to the edges of the cell",
+      "caption": "A flash of light switches on motor proteins that haul lysosomes (green) to the cell's edge."
+    },
+    {
+      "label": "Organelle",
+      "size": "~0.1–10 µm",
+      "type": "video",
+      "src": "/assets/video/home-banner-er-network.mp4",
+      "poster": "/assets/images/home/home-banner-er-network.jpg",
+      "alt": "Lysosomes (green) pulling the endoplasmic reticulum network (magenta) through a living cell",
+      "caption": "Lysosomes (green) pull the endoplasmic reticulum (magenta) through a living cell."
+    },
+    {
+      "label": "Cell",
+      "size": "~10–100 µm",
+      "type": "video",
+      "src": "/assets/video/home-gallery-cold-mitochondria.mp4",
+      "poster": "/assets/images/home/home-gallery-cold-mitochondria-poster.jpg",
+      "alt": "Time-lapse of orange mitochondria and RNA machinery moving around a cyan nucleus in a cold-adapted cell",
+      "caption": "A whole living cell adapted to the cold, with its mitochondria and RNA machinery on the move."
+    },
+    {
+      "label": "Organoid",
+      "size": "~0.1–1 mm",
+      "type": "image",
+      "src": "/assets/images/research/research-project-lightsheet-neurons.jpg",
+      "alt": "A dense network of neurons (blue) with their branching connections, imaged by light-sheet microscopy",
+      "caption": "A dense network of neurons and their connections, imaged gently by light-sheet microscopy."
+    },
+    {
+      "label": "Organism",
+      "size": "~1–10 mm",
+      "type": "video",
+      "src": "/assets/video/home-gallery-worm-flim.mp4",
+      "poster": "/assets/images/home/home-gallery-worm-flim.jpg",
+      "alt": "Fluorescence lifetime movie of a living nematode worm moving",
+      "caption": "A living nematode worm, imaged by fluorescence lifetime while it swims."
+    }
   ]
 }
