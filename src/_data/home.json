@@ -161,57 +161,105 @@
   ],
   "scaleShow": [
     {
+      "id": "molecule",
       "label": "Molecule",
       "size": "~1–10 nm",
+      "question": "How do the first few misfolded proteins come together in Alzheimer's disease?",
+      "text": "We follow individual protein molecules as they move through the cell, and make them blink on and off to build maps with nanometre detail and count how many molecules make up a structure.",
+      "methods": [
+        "dSTORM",
+        "DNA-PAINT",
+        "Single-molecule tracking"
+      ],
+      "caption": "Single proteins moving inside the endoplasmic reticulum. Each coloured line is the path of one molecule.",
       "type": "video",
       "src": "/assets/video/research-scale-molecule-er-lumen-tracks.mp4",
       "poster": "/assets/images/research/research-scale-molecule-er-lumen-tracks.jpg",
-      "alt": "Coloured tracks traced by single protein molecules as they move inside the endoplasmic reticulum, each colour one molecule",
-      "caption": "Single proteins moving inside the endoplasmic reticulum. Each coloured line is one molecule's path."
+      "alt": "Coloured tracks traced by single protein molecules as they move inside the endoplasmic reticulum, each colour one molecule"
     },
     {
+      "id": "machine",
       "label": "Molecular machine",
       "size": "~10–100 nm",
+      "question": "Can we steer the cell's own transport machinery with light?",
+      "text": "Proteins form machines, motors and assemblies. We see how they work inside living cells, and can even switch them on with light.",
+      "methods": [
+        "STED",
+        "FLIM-FRET",
+        "Optogenetics"
+      ],
+      "caption": "Optogenetics in action: a flash of light couples lysosomes (green) to kinesin motors, which haul them to the edge of the cell.",
       "type": "video",
       "src": "/assets/video/research-scale-machine-lysosomes.mp4",
       "poster": "/assets/images/research/research-scale-machine-lysosomes.jpg",
-      "alt": "Time-lapse over four minutes: light couples lysosomes (green) to kinesin motor proteins, which carry them out to the edges of the cell",
-      "caption": "A flash of light switches on motor proteins that haul lysosomes (green) to the cell's edge."
+      "alt": "Time-lapse over four minutes: light couples lysosomes (green) to kinesin motor proteins, which carry them out to the edges of the cell"
     },
     {
+      "id": "organelle",
       "label": "Organelle",
       "size": "~0.1–10 µm",
+      "question": "How does the ER network reorganise when a cell is under stress?",
+      "text": "Organelles such as the endoplasmic reticulum and mitochondria move and reshape every second. Fast live super-resolution lets us film them.",
+      "methods": [
+        "SIM",
+        "Live-cell super-resolution",
+        "Machine-learning analysis"
+      ],
+      "caption": "Lysosomes (green) act as active transporters, pulling and dragging the endoplasmic reticulum (magenta) to different parts of the cell.",
       "type": "video",
       "src": "/assets/video/home-banner-er-network.mp4",
       "poster": "/assets/images/home/home-banner-er-network.jpg",
-      "alt": "Lysosomes (green) pulling the endoplasmic reticulum network (magenta) through a living cell",
-      "caption": "Lysosomes (green) pull the endoplasmic reticulum (magenta) through a living cell."
+      "alt": "Lysosomes (green) pulling the endoplasmic reticulum network (magenta) through a living cell"
     },
     {
+      "id": "cell",
       "label": "Cell",
       "size": "~10–100 µm",
-      "type": "video",
-      "src": "/assets/video/home-gallery-cold-mitochondria.mp4",
-      "poster": "/assets/images/home/home-gallery-cold-mitochondria-poster.jpg",
-      "alt": "Time-lapse of orange mitochondria and RNA machinery moving around a cyan nucleus in a cold-adapted cell",
-      "caption": "A whole living cell adapted to the cold, with its mitochondria and RNA machinery on the move."
+      "question": "What goes wrong when cells divide in cancer?",
+      "text": "We follow whole cells as they divide, and as they respond to disease, infection and extreme environments.",
+      "methods": [
+        "Expansion microscopy",
+        "Confocal and TCSPC",
+        "Cold microscope",
+        "Robotic imaging"
+      ],
+      "caption": "A cell going into division. The spindle of microtubules (orange) is pulling the chromosomes (blue) apart. Imaged with expansion microscopy.",
+      "type": "image",
+      "src": "/assets/images/research/research-scale-cell-mitosis.jpg",
+      "poster": "",
+      "alt": "A cell dividing: the mitotic spindle of microtubules (orange) stretches across the cell while the chromosomes (blue) are pulled apart"
     },
     {
+      "id": "organism",
       "label": "Organoid",
       "size": "~0.1–1 mm",
+      "question": "How does disease develop across a whole mini-brain?",
+      "text": "Brain organoids are lab-grown mini-brains. Light-sheet microscopes let us image them gently for days at a time.",
+      "methods": [
+        "Light-sheet (SPIM, OPM)",
+        "Automated long-term imaging"
+      ],
+      "caption": "A dense network of neurons and their connections, imaged by light-sheet microscopy.",
       "type": "image",
       "src": "/assets/images/research/research-project-lightsheet-neurons.jpg",
-      "alt": "A dense network of neurons (blue) with their branching connections, imaged by light-sheet microscopy",
-      "caption": "A dense network of neurons and their connections, imaged gently by light-sheet microscopy."
+      "poster": "",
+      "alt": "A dense network of neurons (blue) with their branching connections, imaged by light-sheet microscopy"
     },
     {
+      "id": "organism",
       "label": "Organism",
       "size": "~1–10 mm",
+      "question": "",
+      "text": "Fluorescence lifetime and light-sheet microscopes let us image small organisms such as nematode worms while they live and move.",
+      "methods": [
+        "Fluorescence lifetime imaging",
+        "Light-sheet (SPIM, OPM)"
+      ],
+      "caption": "A living nematode worm, imaged by fluorescence lifetime while it moves.",
       "type": "video",
       "src": "/assets/video/home-gallery-worm-flim.mp4",
       "poster": "/assets/images/home/home-gallery-worm-flim.jpg",
-      "alt": "Fluorescence lifetime movie of a living nematode worm moving",
-      "caption": "A living nematode worm, imaged by fluorescence lifetime while it swims."
+      "alt": "Fluorescence lifetime movie of a living nematode worm moving"
     }
   ]
 }

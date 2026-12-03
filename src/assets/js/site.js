@@ -182,6 +182,7 @@ document.querySelectorAll("[data-showcase]").forEach((box) => {
     i = (n + slides.length) % slides.length;
     slides[i].classList.add("on"); slides[i].removeAttribute("aria-hidden"); dots[i].setAttribute("aria-current", "true");
     hydrate(i); hydrate(i + 1);
+    const row = dots[i].parentElement; if (row.scrollWidth > row.clientWidth) row.scrollLeft = dots[i].offsetLeft - row.offsetLeft - 24;
     if (inView) media(i, true);
   };
   const run = () => { clearInterval(timer); timer = null; if (!stopped && !held && inView) timer = setInterval(() => show(i + 1), box.classList.contains("scaleshow") ? 8000 : 6000); };
