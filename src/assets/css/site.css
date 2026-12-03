@@ -58,6 +58,7 @@ nav.main a[aria-current="true"]{background:#232a33;color:#fff;box-shadow:inset 0
 }
 nav.main .short{display:none}
 @media (max-width:480px){nav.main .full{display:none}nav.main .short{display:inline}}
+@media (max-width:420px){nav.main a{padding:8px 4px;font-size:.8rem}}
 section[id],[id].band{scroll-margin-top:72px}
 @media (max-width:760px){section[id],[id].band{scroll-margin-top:100px}}
 

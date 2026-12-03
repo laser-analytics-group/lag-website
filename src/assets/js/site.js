@@ -1,13 +1,29 @@
 // Home: highlight the menu item of the section in view
 const secs = [...document.querySelectorAll("main section.sec[id]")];
-if (secs.length && "IntersectionObserver" in window) {
+if (secs.length) {
   const links = [...document.querySelectorAll("nav.main a[data-sec]")];
-  const mark = (id) => links.forEach((a) => { if (a.dataset.sec === id) { a.setAttribute("aria-current", "true"); a.scrollIntoView({ block: "nearest", inline: "nearest" }); } else a.removeAttribute("aria-current"); });
-  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) mark(e.target.id); }), { rootMargin: "-45% 0px -50% 0px" });
-  secs.forEach((s) => io.observe(s));
+  const mark = (id) => links.forEach((a) => { if (a.dataset.sec === id) { a.setAttribute("aria-current", "true"); const n = a.parentElement.closest("nav") || a.parentElement; if (n.scrollWidth > n.clientWidth) { const l = a.offsetLeft - n.offsetLeft; if (l < n.scrollLeft || l + a.offsetWidth > n.scrollLeft + n.clientWidth) n.scrollLeft = l - 8; } } else a.removeAttribute("aria-current"); });
+  // the section whose top has passed 40% of the screen is the current one (none while the hero is in view)
+  let last = null, busy = false;
+  const update = () => {
+    busy = false;
+    const line = innerHeight * 0.4;
+    let id = null;
+    secs.forEach((s) => { if (s.getBoundingClientRect().top <= line) id = s.id; });
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) id = secs[secs.length - 1].id;
+    if (id !== last) { last = id; if (id) mark(id); else links.forEach((a) => a.removeAttribute("aria-current")); }
+  };
+  addEventListener("scroll", () => { if (!busy) { busy = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
   links.forEach((a) => a.addEventListener("click", (e) => {
     const t = document.getElementById(a.dataset.sec);
-    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); history.replaceState(null, "", "#" + a.dataset.sec); mark(a.dataset.sec); }
+    if (t) {
+      e.preventDefault();
+      const top = t.getBoundingClientRect().top + window.scrollY - (parseFloat(getComputedStyle(t).scrollMarginTop) || 0);
+      window.scrollTo({ top, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      try { history.replaceState(null, "", "#" + a.dataset.sec); } catch (_) {}
+      mark(a.dataset.sec);
+    }
   }));
 }
 
