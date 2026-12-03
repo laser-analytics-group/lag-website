@@ -19,92 +19,95 @@ layout: base.njk
   <p class="hero-caption">{{ home.banner.caption }}</p>
 </section>
 
-<nav class="wrap jump" aria-label="On this page">
-  <a href="#research">Research</a><a href="#technology">Technology</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#join">Join us</a><a href="#visit">Visit the lab</a>
-</nav>
 
-<section class="band" id="research"><div class="wrap">
-  <div class="sechead"><h2>Research: from molecule to organism</h2><a href="/research/">Explore our research →</a></div>
-  <p class="lead-sm narrow">Life is organised across scales. We ask how it works at each one, and what goes wrong in disease.</p>
-  <ol class="scaleteasers">
-    {% for s in research.scales %}<li><a href="/research/#panel-{{ s.id }}"><span class="sz">{{ s.label }} <small>{{ s.size }}</small></span><b>{{ s.question }}</b></a></li>{% endfor %}
-  </ol>
-  <h3 class="seen">Seen in our lab</h3>
-  <div class="cards three gallery">
-    {% for g in home.gallery %}
-    <figure class="card">
-      {% if g.type == "video" and g.src %}
-      <video src="{{ g.src }}" poster="{{ g.poster }}" muted loop playsinline controls preload="none" data-lazyplay aria-label="{{ g.alt }}"></video>
-      {% else %}
-      <img src="{{ g.poster or g.src }}" alt="{{ g.alt }}" loading="lazy">
-      {% endif %}
-      <figcaption><b>{{ g.title }}</b><span>{{ g.caption }}</span></figcaption>
-    </figure>
+<section class="sec" id="research" aria-labelledby="research-h">
+  <div class="secbanner"><img src="/assets/images/home/home-banner-er-network.jpg" alt="" loading="lazy"><div class="wrap"><h2 id="research-h">Research</h2><p>How does life work, from molecule to organism, and what goes wrong in disease?</p></div></div>
+  <div class="band"><div class="wrap">
+    <ol class="scaleteasers">
+      {% for s in research.scales %}<li><a href="/research/#panel-{{ s.id }}"><span class="sz">{{ s.label }} <small>{{ s.size }}</small></span><b>{{ s.question }}</b></a></li>{% endfor %}
+    </ol>
+    <h3 class="seen">Seen in our lab</h3>
+    <div class="cards three gallery">
+      {% for g in home.gallery %}
+      <figure class="card">
+        {% if g.type == "video" and g.src %}<video src="{{ g.src }}" poster="{{ g.poster }}" muted loop playsinline preload="none" data-lazyplay aria-label="{{ g.alt }}"></video>
+        {% else %}<img src="{{ g.poster or g.src }}" alt="{{ g.alt }}" loading="lazy">{% endif %}
+        <figcaption><b>{{ g.title }}</b></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <p class="more"><a class="btn" href="/research/">More on our research</a></p>
+  </div></div>
+</section>
+
+<section class="sec dark" id="technology" aria-labelledby="technology-h">
+  <div class="secbanner"><img src="/assets/images/facilities/facilities-banner-lab.jpg" alt="" loading="lazy"><div class="wrap"><h2 id="technology-h">Technology</h2><p>If the technology doesn't exist, we build it.</p></div></div>
+  <div class="band"><div class="wrap">
+    <ul class="techlist">
+    {% for i in facilities.instruments %}
+      <li><a href="/technology/#{{ i.id }}">
+        {% if i.video %}<video src="{{ i.video }}" poster="{{ i.image }}" muted loop playsinline preload="none" data-lazyplay aria-hidden="true"></video>{% else %}<img src="{{ i.image }}" alt="" loading="lazy">{% endif %}
+        <span><small>{{ i.area }}</small><b>{{ i.title }}</b><em>Ask {{ i.contact | replace("Professor ", "") | replace("Dr ", "") }}</em></span>
+      </a></li>
     {% endfor %}
-  </div>
-</div></section>
+    </ul>
+    <p class="more"><a class="btn" href="/technology/">More on our technology and software</a></p>
+  </div></div>
+</section>
 
-<section class="band dark" id="technology"><div class="wrap">
-  <div class="sechead"><h2>If the technology doesn't exist, we build it</h2><a href="/technology/">All our technology →</a></div>
-  <p class="lead-sm narrow">Optics, engineering and computing, developed in the lab for the questions we ask. Talk directly to the person who runs each instrument.</p>
-  <div class="cards three">
-  {% for id in home.tech %}{% for i in facilities.instruments %}{% if i.id == id %}
-    <a class="card instrument" href="/technology/#{{ i.id }}">
-      {% if i.video %}<video src="{{ i.video }}" poster="{{ i.image }}" muted loop playsinline preload="none" data-lazyplay aria-label="{{ i.alt }}"></video>{% else %}<img src="{{ i.image }}" alt="{{ i.alt }}" loading="lazy">{% endif %}
-      <div class="body"><span class="tag">{{ i.area }}</span><h3>{{ i.title }}</h3><p>{{ i.text }}</p></div>
-    </a>
-  {% endif %}{% endfor %}{% endfor %}
-  </div>
-</div></section>
+<section class="sec" id="people" aria-labelledby="people-h">
+  <div class="secbanner"><img src="/assets/images/people-banner-group.jpg" alt="" loading="lazy"><div class="wrap"><h2 id="people-h">People</h2><p>Physicists, chemists, engineers and biologists working side by side.</p></div></div>
+  <div class="band"><div class="wrap two">
+    <div>
+      <h3>Find the right person</h3>
+      <p>Pick an area to see who to talk to.</p>
+      <ul class="chips big">{% for a in people.areas %}<li><a href="/people/?area={{ a.id }}#finder">{{ a.label }}</a></li>{% endfor %}</ul>
+      <p class="more"><a class="btn" href="/people/">Meet the group</a></p>
+    </div>
+    <div class="joincard">
+      <h3>Join us</h3>
+      <p>PhD and Master's places, postdoc positions, and support for your own fellowship application, such as a Marie Skłodowska-Curie fellowship.</p>
+      <p><a href="/join-us/">How to join the group →</a></p>
+    </div>
+  </div></div>
+</section>
 
-<section class="band" id="people"><div class="wrap two">
-  <div>
-    <h2>People</h2>
-    <p>Physicists, chemists, engineers and biologists working side by side, with our partner, the Molecular Neuroscience Group. Find out who does what, and contact the right person directly.</p>
-    <p><a class="btn" href="/people/">Find the right person</a></p>
-  </div>
-  <figure class="card"><img src="/assets/images/people-banner-group.jpg" alt="The group together at a Christmas dinner" loading="lazy"><figcaption><b>The group</b><span>Physicists, chemists, engineers and biologists, together with our partner group in molecular neuroscience.</span></figcaption></figure>
-</div></section>
+<section class="sec soft" id="publications" aria-labelledby="publications-h">
+  <div class="secbanner"><img src="/assets/images/home/home-gallery-sars-cov-2.jpg" alt="" loading="lazy"><div class="wrap"><h2 id="publications-h">Publications</h2><p>{{ publications.length }} papers since 1995, searchable by keyword, method and topic.</p></div></div>
+  <div class="band"><div class="wrap">
+    <form class="pubjump" action="/publications/" method="get" role="search">
+      <label for="homeq">Search our papers</label>
+      <div><input id="homeq" name="q" type="search" placeholder="e.g. light-sheet, tau, organoid"><button class="btn" type="submit">Search</button></div>
+    </form>
+    <h3 class="seen">Latest</h3>
+    <ul class="publatest">
+      {% for p in publications | head(3) %}<li><a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}/publications/{% endif %}">{{ p.title }}</a> <span><i>{{ p.journal }}</i> ({{ p.year }})</span></li>{% endfor %}
+    </ul>
+    <p class="more"><a class="btn" href="/publications/">All publications</a></p>
+  </div></div>
+</section>
 
-<section class="band soft" id="publications"><div class="wrap">
-  <div class="sechead"><h2>Publications</h2><a href="/publications/">All {{ publications.length }} papers →</a></div>
-  <form class="pubjump" action="/publications/" method="get" role="search">
-    <label for="homeq">Search {{ publications.length }} papers since 1995 by keyword, method or author</label>
-    <div><input id="homeq" name="q" type="search" placeholder="e.g. light-sheet, tau, Ward"><button class="btn" type="submit">Search</button></div>
-  </form>
-  <ul class="publatest">
-    {% for p in publications | head(3) %}<li><a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}/publications/{% endif %}">{{ p.title }}</a> <span><i>{{ p.journal }}</i> ({{ p.year }})</span></li>{% endfor %}
-  </ul>
-</div></section>
+<section class="sec" id="news" aria-labelledby="news-h">
+  <div class="secbanner"><img src="/assets/images/home/home-banner-lab-life.jpg" alt="" loading="lazy"><div class="wrap"><h2 id="news-h">News and outreach</h2><p>What we have been up to.</p></div></div>
+  <div class="band"><div class="wrap">
+    <ul class="newslist">
+      {% for n in collections.news | head(3) %}<li><a href="{{ n.url }}"><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time><b>{{ n.data.title }}</b></a></li>{% endfor %}
+    </ul>
+    <p class="more"><a class="btn" href="/news/">All news and outreach</a></p>
+  </div></div>
+</section>
 
-<section class="band" id="news"><div class="wrap">
-  <div class="sechead"><h2>Latest news</h2><a href="/news/">All news and outreach →</a></div>
-  <div class="cards three">
-    {% for n in collections.news | head(3) %}
-    <a class="card news" href="{{ n.url }}"><div class="body"><span class="tag">{{ n.data.category }}</span><h3>{{ n.data.title }}</h3><p>{{ n.data.summary }}</p><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time></div></a>
-    {% endfor %}
-  </div>
-</div></section>
-
-<section class="band soft" id="join"><div class="wrap two">
-  <div>
-    <h2>Join us</h2>
-    <p>PhD and Master's places, postdoc positions and support for your own fellowship application.</p>
-    <p><a class="btn" href="/join-us/">How to join the group</a></p>
-  </div>
-  <div>
-    <h2>Work with us</h2>
-    <p>Collaborators, clinicians and industry partners can use our instruments and expertise.</p>
-    <p><a href="/work-with-us/">Ways to work with us →</a></p>
-  </div>
-</div></section>
-
-<section class="band" id="visit"><div class="wrap two">
-  <div>
-    <h2>Visit the lab</h2>
-    <p>We are in the Department of Chemical Engineering and Biotechnology, on the University's West Cambridge site.</p>
-    <address class="addr">{{ site.address }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></address>
-    <p><a class="btn" href="/contact/">How to find us</a></p>
-  </div>
-  <figure class="card"><img src="/assets/images/visit-banner-building.jpg" alt="The Department of Chemical Engineering and Biotechnology building on the West Cambridge site" loading="lazy"></figure>
-</div></section>
+<section class="sec soft" id="contact" aria-labelledby="contact-h">
+  <div class="secbanner"><img src="/assets/images/visit-banner-building.jpg" alt="" loading="lazy"><div class="wrap"><h2 id="contact-h">Contact</h2><p>Visit us, write to us, or work with us.</p></div></div>
+  <div class="band"><div class="wrap two">
+    <div>
+      <address class="addr">{{ site.department }}<br>{{ site.address }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></address>
+      <p class="more"><a class="btn" href="/contact/">How to find us</a></p>
+    </div>
+    <div class="joincard">
+      <h3>Work with us</h3>
+      <p>Collaborators, clinicians and industry partners can use our instruments and expertise.</p>
+      <p><a href="/work-with-us/">Ways to work with us →</a></p>
+    </div>
+  </div></div>
+</section>

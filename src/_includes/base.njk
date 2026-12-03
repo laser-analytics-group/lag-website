@@ -17,16 +17,16 @@
 <script src="/assets/js/site.js?v={{ build.v }}" defer></script>
 <link rel="icon" href="/assets/images/logo-mark.svg" type="image/svg+xml">
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="inst" aria-label="University and department"><div class="wrap">
   <span><a href="{{ site.universityUrl }}">{{ site.university }}</a> · <a href="{{ site.departmentUrl }}">{{ site.department }}</a></span>
 </div></nav>
 <header class="group"><div class="wrap">
-  <a class="logo" href="/"><img src="/assets/images/logo-header.png" width="262" height="34" style="height:34px;width:auto" alt="Laser Analytics, Kaminski Group: home"></a>
-  <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
-  <nav class="main" id="mainnav" aria-label="Main">
-    {% for item in site.nav %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
+{% set current = "" %}{% for item in site.nav %}{% for m in item.match %}{% if page.url.startsWith(m) %}{% set current = item.id %}{% endif %}{% endfor %}{% endfor %}
+  <a class="logo" href="{% if page.url == '/' %}#top{% elif current %}/#{{ current }}{% else %}/{% endif %}"><img src="/assets/images/logo-header.png" width="262" height="34" style="height:34px;width:auto" alt="Laser Analytics, Kaminski Group: home"></a>
+    <nav class="main" id="mainnav" aria-label="Main">
+    {% for item in site.nav %}<a href="{{ item.url }}" data-sec="{{ item.id }}"{% if item.id == current %} aria-current="true"{% endif %}>{% if item.short %}<span class="full">{{ item.label }}</span><span class="short" aria-hidden="true">{{ item.short }}</span>{% else %}{{ item.label }}{% endif %}</a>{% endfor %}
   </nav>
 </div></header>
 <main id="main">

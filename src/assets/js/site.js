@@ -1,11 +1,14 @@
-// Mobile menu
-const btn = document.querySelector(".menu-btn");
-const nav = document.getElementById("mainnav");
-if (btn && nav) {
-  btn.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
-    btn.setAttribute("aria-expanded", String(open));
-  });
+// Home: highlight the menu item of the section in view
+const secs = [...document.querySelectorAll("main section.sec[id]")];
+if (secs.length && "IntersectionObserver" in window) {
+  const links = [...document.querySelectorAll("nav.main a[data-sec]")];
+  const mark = (id) => links.forEach((a) => { if (a.dataset.sec === id) { a.setAttribute("aria-current", "true"); a.scrollIntoView({ block: "nearest", inline: "nearest" }); } else a.removeAttribute("aria-current"); });
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) mark(e.target.id); }), { rootMargin: "-45% 0px -50% 0px" });
+  secs.forEach((s) => io.observe(s));
+  links.forEach((a) => a.addEventListener("click", (e) => {
+    const t = document.getElementById(a.dataset.sec);
+    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); history.replaceState(null, "", "#" + a.dataset.sec); mark(a.dataset.sec); }
+  }));
 }
 
 // Hero movie: pause control (WCAG 2.2.2), and respect reduced-motion settings
@@ -51,6 +54,9 @@ if (abtns.length) {
     note.hidden = !a;
     note.textContent = a ? `${n} ${n === 1 ? "person" : "people"} in ${b.textContent}. Not everyone has listed their expertise yet, so choose Everyone to see the whole group.` : "";
   }));
+  const pick = new URLSearchParams(location.search).get("area");
+  const pb = pick && abtns.find((x) => x.dataset.area === pick);
+  if (pb) pb.click();
 }
 
 // Research: scale explorer tabs

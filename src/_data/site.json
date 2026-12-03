@@ -11,31 +11,57 @@
   "nav": [
     {
       "label": "Research",
-      "url": "/research/"
+      "id": "research",
+      "url": "/#research",
+      "match": [
+        "/research/"
+      ]
     },
     {
       "label": "Technology",
-      "url": "/technology/"
+      "id": "technology",
+      "url": "/#technology",
+      "match": [
+        "/technology/",
+        "/software/",
+        "/facilities/"
+      ],
+      "short": "Tech"
     },
     {
       "label": "People",
-      "url": "/people/"
+      "id": "people",
+      "url": "/#people",
+      "match": [
+        "/people/",
+        "/join-us/"
+      ]
     },
     {
       "label": "Publications",
-      "url": "/publications/"
+      "id": "publications",
+      "url": "/#publications",
+      "match": [
+        "/publications/"
+      ],
+      "short": "Papers"
     },
     {
-      "label": "News and outreach",
-      "url": "/news/"
+      "label": "News",
+      "id": "news",
+      "url": "/#news",
+      "match": [
+        "/news/"
+      ]
     },
     {
-      "label": "Join us",
-      "url": "/join-us/"
-    },
-    {
-      "label": "Visit the lab",
-      "url": "/contact/"
+      "label": "Contact",
+      "id": "contact",
+      "url": "/#contact",
+      "match": [
+        "/contact/",
+        "/work-with-us/"
+      ]
     }
   ],
   "noindex": true
