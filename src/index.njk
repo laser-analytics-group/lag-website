@@ -31,8 +31,10 @@ layout: base.njk
       <div class="slides" aria-live="off">
       {% for g in home.showcase %}
         <figure class="slide{% if loop.first %} on{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ loop.index }} of {{ home.showcase | length }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
-          {% if g.type == "video" %}<video src="{{ g.src }}" poster="{{ g.poster }}" muted loop playsinline preload="none" aria-label="{{ g.alt }}"></video>
-          {% else %}<img src="{{ g.src }}" alt="{{ g.alt }}"{% if not loop.first %} loading="lazy"{% endif %}>{% endif %}
+          {# only the first picture loads with the page; later ones carry a relative data- path that the script resolves #}
+          {% if g.type == "video" %}<video src="{{ g.src }}" {% if loop.first %}poster="{{ g.poster }}"{% else %}data-poster="{{ g.poster | replace('/assets/', 'assets/') }}"{% endif %} muted loop playsinline preload="none" aria-label="{{ g.alt }}"></video>
+          {% elif loop.first %}<img src="{{ g.src }}" alt="{{ g.alt }}">
+          {% else %}<img data-src="{{ g.src | replace('/assets/', 'assets/') }}" alt="{{ g.alt }}">{% endif %}
           <figcaption><b>{{ g.title }}</b><span>{{ g.caption }}</span></figcaption>
         </figure>
       {% endfor %}
@@ -54,7 +56,7 @@ layout: base.njk
     <ul class="techlist">
     {% for i in facilities.instruments %}
       <li><a href="/technology/#{{ i.id }}">
-        {% if i.video %}<video src="{{ i.video }}" poster="{{ i.image }}" muted loop playsinline preload="none" data-lazyplay aria-hidden="true"></video>{% else %}<img src="{{ i.image }}" alt="" loading="lazy">{% endif %}
+        {% set thumb = i.image | replace("/assets/images/", "/assets/images/thumbs/") %}{% if i.video %}<video src="{{ i.video }}" poster="{{ thumb }}" muted loop playsinline preload="none" data-lazyplay aria-hidden="true"></video>{% else %}<img src="{{ thumb }}" alt="" loading="lazy">{% endif %}
         <span><small>{{ i.area }}</small><b>{{ i.title }}</b><em>Ask {{ i.contact | replace("Professor ", "") | replace("Dr ", "") }}</em></span>
       </a></li>
     {% endfor %}

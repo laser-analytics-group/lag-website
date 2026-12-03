@@ -169,12 +169,19 @@ document.querySelectorAll("[data-showcase]").forEach((box) => {
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let i = 0, timer = null, held = false, stopped = still, inView = false;
   const media = (n, play) => { const v = slides[n].querySelector("video"); if (!v) return; if (play && !still) { v.play().catch(() => {}); } else v.pause(); };
+  // only the first picture loads with the page; each later one loads just before its turn
+  const css = document.querySelector('link[rel=stylesheet][href*="assets/css/"]');
+  const base = css ? css.href.split("assets/css/")[0] : location.origin + "/";
+  const hydrate = (n) => { slides[n % slides.length].querySelectorAll("[data-src],[data-poster]").forEach((m) => {
+    if (m.dataset.src) { m.src = new URL(m.dataset.src, base).href; m.removeAttribute("data-src"); }
+    if (m.dataset.poster) { m.poster = new URL(m.dataset.poster, base).href; m.removeAttribute("data-poster"); }
+  }); };
   const show = (n) => {
     media(i, false);
     slides[i].classList.remove("on"); slides[i].setAttribute("aria-hidden", "true"); dots[i].removeAttribute("aria-current");
     i = (n + slides.length) % slides.length;
     slides[i].classList.add("on"); slides[i].removeAttribute("aria-hidden"); dots[i].setAttribute("aria-current", "true");
-    const next = slides[(i + 1) % slides.length].querySelector("img[loading=lazy]"); if (next) next.loading = "eager";
+    hydrate(i); hydrate(i + 1);
     if (inView) media(i, true);
   };
   const run = () => { clearInterval(timer); timer = null; if (!stopped && !held && inView) timer = setInterval(() => show(i + 1), 6000); };
@@ -189,6 +196,6 @@ document.querySelectorAll("[data-showcase]").forEach((box) => {
   let x0 = null;
   box.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
   box.addEventListener("touchend", (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) { show(i + (dx < 0 ? 1 : -1)); run(); } });
-  if ("IntersectionObserver" in window) new IntersectionObserver((es) => { inView = es[0].isIntersecting; media(i, inView); run(); }).observe(box);
+  if ("IntersectionObserver" in window) new IntersectionObserver((es) => { inView = es[0].isIntersecting; if (inView) hydrate(i + 1); media(i, inView); run(); }).observe(box);
   else { inView = true; media(i, true); run(); }
 });
