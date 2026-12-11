@@ -142,3 +142,9 @@ document.querySelectorAll("[data-showcase]").forEach((box) => {
   if ("IntersectionObserver" in window) new IntersectionObserver((es) => { inView = es[0].isIntersecting; if (inView) hydrate(i + 1); media(i, inView); run(); }).observe(box);
   else { inView = true; media(i, true); run(); }
 });
+
+// People: links such as /people/#anmin-li land on that card, even if pictures above it load late
+if (location.hash.length > 1) {
+  const t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (t && t.classList.contains("person")) addEventListener("load", () => t.scrollIntoView({ block: "center" }));
+}

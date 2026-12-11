@@ -92,7 +92,8 @@
       "team": [
         "Dr Yutong Yuan",
         "Dr Amir Rahmani"
-      ]
+      ],
+      "pubsearch": "single molecule"
     },
     {
       "id": "super-resolution",
@@ -167,7 +168,7 @@
     {
       "id": "coherent",
       "title": "Coherent imaging, Fourier ptychography and phase imaging",
-      "text": "By recording the phase of light as well as its brightness, coherent imaging and Fourier ptychography give sharp, label-free images of living cells over wide fields of view, which we combine with fluorescence methods such as FRET.",
+      "text": "By recording the phase of light as well as its brightness, coherent imaging and Fourier ptychography give sharp, label-free images of cells over a wide field of view, which we combine with fluorescence methods such as FRET.",
       "image": "/assets/images/technology/technology-coherent-cyclin-cdk.jpg",
       "video": "/assets/video/technology-coherent-cyclin-cdk.mp4",
       "alt": "A dividing cell among its neighbours, imaged label-free; the nucleus is coloured by the FRET signal of cyclin and CDK interacting as the cell rounds up for mitosis",

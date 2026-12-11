@@ -31,7 +31,7 @@ description: "If the technology doesn't exist, we build it. The methods we devel
         <ul class="team">
         {% for n in i.team %}{% for m in everyone %}{% if m.name == n %}<li><a href="/people/#{{ m.name | slugify }}" title="{{ m.name }}">{% if m.photo %}<img src="{{ m.photo }}?v={{ build.v }}" alt="" width="48" height="48" loading="lazy">{% else %}<span class="avatar" aria-hidden="true">{{ m.name | initials }}</span>{% endif %}<span class="tn">{{ m.name | replace("Dr ", "") | replace(" E. ", " ") }}</span></a></li>{% endif %}{% endfor %}{% endfor %}
         </ul>
-        <p class="discuss"><a href="mailto:{{ site.email }}?subject={{ ('Question about ' + i.title) | urlencode }}">Ask about this method <span aria-hidden="true">→</span></a>{% if i.topic %}<br><a class="sub" href="/publications/?topic={{ i.topic }}">Related publications</a>{% endif %}</p>
+        {% if i.pubsearch %}<p class="discuss"><a class="sub" href="/publications/?q={{ i.pubsearch | urlencode }}">Related publications</a></p>{% elif i.topic %}<p class="discuss"><a class="sub" href="/publications/?topic={{ i.topic }}">Related publications</a></p>{% endif %}
       </div>
     </article>
   {% endfor %}
