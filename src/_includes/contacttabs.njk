@@ -1,0 +1,10 @@
+{# Same bar at the top of the three contact pages; the page you are on is highlighted #}
+<nav class="contacttabs" aria-label="Get in touch"><div class="wrap">
+  <b>Get in touch</b>
+  <ul>
+    <li><a href="/join-us/"{% if page.url == "/join-us/" %} aria-current="page"{% endif %}>Join us</a></li>
+    <li><a href="/work-with-us/"{% if page.url == "/work-with-us/" %} aria-current="page"{% endif %}>Work with us</a></li>
+    <li><a href="/contact/"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>Visit us</a></li>
+  </ul>
+  <span class="small">or email <a class="plain" href="mailto:{{ site.email }}">{{ site.email }}</a></span>
+</div></nav>

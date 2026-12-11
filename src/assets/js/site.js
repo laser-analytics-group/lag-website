@@ -39,7 +39,7 @@ if (abtns.length) {
     document.querySelectorAll(".pgroup").forEach((g) => { g.hidden = ![...g.querySelectorAll(".person")].some((li) => !li.hidden); });
     const note = document.getElementById("areanote");
     note.hidden = !a;
-    note.textContent = a ? `${n} ${n === 1 ? "person" : "people"} in ${b.textContent}. Not everyone has listed their expertise yet, so choose Everyone to see the whole group.` : "";
+    note.textContent = a ? `${n} ${n === 1 ? "person" : "people"} in ${b.textContent}.` : "";
   }));
   const pick = new URLSearchParams(location.search).get("area");
   const pb = pick && abtns.find((x) => x.dataset.area === pick);

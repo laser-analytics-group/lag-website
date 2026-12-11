@@ -3,13 +3,15 @@
       <div class="slides" aria-live="off">
       {% for i in facilities.instruments %}
         <figure id="tech-{{ i.id }}" class="slide{% if loop.first %} on{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ i.title }}, {{ loop.index }} of {{ facilities.instruments | length }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
-          <div class="media kb">
+          {% if i.showVideo %}<div class="media">
+          <video src="{{ i.video }}" {% if loop.first %}poster="{{ i.image }}"{% else %}data-poster="{{ i.image | replace('/assets/', 'assets/') }}"{% endif %} muted loop playsinline preload="none" aria-label="{{ i.alt }}"></video>
+          {% if i.caption %}<span class="cap">{{ i.caption }}</span>{% endif %}
+          </div>{% else %}<div class="media kb">
           {% if loop.first %}<img src="{{ i.photo }}" alt="A photograph of the instrument for {{ i.title | lower }} in our lab">
           {% else %}<img data-src="{{ i.photo | replace('/assets/', 'assets/') }}" alt="A photograph of the instrument for {{ i.title | lower }} in our lab">{% endif %}
-          </div>
+          </div>{% endif %}
           <figcaption>
-            <p class="sz">Method {{ loop.index }} of {{ facilities.instruments | length }}</p>
-            <h3>{{ i.title }}</h3>
+            <h3 class="sz">{{ i.eyebrow }}</h3>
             <p>{{ i.text }}</p>
             <p><a href="/technology/#{{ i.id }}">More on this method →</a></p>
           </figcaption>

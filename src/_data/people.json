@@ -30,7 +30,6 @@
           "email": "apmm3@cam.ac.uk",
           "expertise": "Cold microscopy and how cells adapt to the cold.",
           "areas": [
-            "microscopy",
             "biology"
           ],
           "photo": "/assets/images/people/people-annepia.jpg"
@@ -42,7 +41,8 @@
           "email": "ar2368@cam.ac.uk",
           "expertise": "Single-molecule microscopy and DNA-PAINT.",
           "areas": [
-            "microscopy"
+            "instruments",
+            "computing"
           ],
           "photo": "/assets/images/people/people-amir.jpg"
         },
@@ -64,7 +64,7 @@
           "email": "ew535@cam.ac.uk",
           "expertise": "Computational microscopy, SIM and automated imaging.",
           "areas": [
-            "microscopy",
+            "instruments",
             "computing"
           ],
           "photo": "/assets/images/people/people-edward.jpg"
@@ -75,8 +75,8 @@
           "email": "yy498@cam.ac.uk",
           "expertise": "Single-particle tracking and protein dynamics inside cells.",
           "areas": [
-            "microscopy",
-            "biology"
+            "biology",
+            "computing"
           ],
           "photo": "/assets/images/people/people-yutong-yuan.jpg"
         }
@@ -90,7 +90,10 @@
           "role": "PhD student",
           "college": "Fitzwilliam College",
           "email": "sec212@cam.ac.uk",
-          "photo": "/assets/images/people/people-stephora.jpg"
+          "photo": "/assets/images/people/people-stephora.jpg",
+          "areas": [
+            "computing"
+          ]
         },
         {
           "name": "Stephen Devlin",
@@ -99,7 +102,8 @@
           "email": "sd2030@cam.ac.uk",
           "expertise": "Design engineering.",
           "areas": [
-            "engineering"
+            "instruments",
+            "computing"
           ],
           "photo": "/assets/images/people/people-stephen.jpg"
         },
@@ -107,7 +111,10 @@
           "name": "Delong Fan",
           "role": "PhD student",
           "email": "df448@cam.ac.uk",
-          "photo": "/assets/images/people/people-delong.jpg"
+          "photo": "/assets/images/people/people-delong.jpg",
+          "areas": [
+            "computing"
+          ]
         },
         {
           "name": "Liangliang Huang",
@@ -115,7 +122,6 @@
           "college": "State Key Laboratory of Modern Optical Instrumentation, Zhejiang University (Qing Yang lab)",
           "expertise": "Computational microscopy and Fourier ptychography.",
           "areas": [
-            "microscopy",
             "computing"
           ],
           "photo": "/assets/images/people/people-liangliang.jpg"
@@ -124,21 +130,32 @@
           "name": "Yuetong Jia",
           "role": "PhD student",
           "email": "yj368@cam.ac.uk",
-          "photo": "/assets/images/people/people-yuetong.jpg"
+          "photo": "/assets/images/people/people-yuetong.jpg",
+          "areas": [
+            "biology",
+            "computing"
+          ]
         },
         {
           "name": "Anmin Li",
           "role": "PhD student",
           "college": "Hughes Hall",
           "email": "al2277@cam.ac.uk",
-          "photo": "/assets/images/people/people-anmin.jpg"
+          "photo": "/assets/images/people/people-anmin.jpg",
+          "areas": [
+            "biology",
+            "instruments"
+          ]
         },
         {
           "name": "Rebecca McClelland",
           "role": "PhD student",
           "college": "Darwin College",
           "email": "rm994@cam.ac.uk",
-          "photo": "/assets/images/people/people-becky.jpg"
+          "photo": "/assets/images/people/people-becky.jpg",
+          "areas": [
+            "instruments"
+          ]
         },
         {
           "name": "Thomas Stowell",
@@ -147,7 +164,7 @@
           "email": "tns24@cam.ac.uk",
           "expertise": "FLIM and hyperspectral imaging for biosensing; computation and multispectral imaging.",
           "areas": [
-            "microscopy",
+            "instruments",
             "computing"
           ],
           "photo": "/assets/images/people/people-tom.jpg"
@@ -418,16 +435,12 @@
   },
   "areas": [
     {
-      "id": "microscopy",
-      "label": "Microscopy"
-    },
-    {
       "id": "biology",
-      "label": "Biology"
+      "label": "Biology and sample preparation"
     },
     {
-      "id": "engineering",
-      "label": "Engineering"
+      "id": "instruments",
+      "label": "Instrument development"
     },
     {
       "id": "computing",

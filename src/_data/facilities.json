@@ -95,7 +95,8 @@
       ],
       "pubsearch": "single molecule",
       "short": "Single molecule",
-      "photo": "/assets/images/technology/instrument-single-molecule.jpg"
+      "photo": "/assets/images/technology/instrument-laser-table.jpg",
+      "eyebrow": "Single-molecule microscopy"
     },
     {
       "id": "super-resolution",
@@ -107,11 +108,12 @@
       "video": "/assets/video/home-banner-er-network.mp4",
       "team": [
         "Dr Edward Ward",
-        "Dr Anne-Pia Marty",
+        "Yuetong Jia",
         "Rebecca McClelland"
       ],
       "short": "Super-resolution",
-      "photo": "/assets/images/technology/instrument-super-resolution.jpg"
+      "photo": "/assets/images/technology/instrument-optics-board.jpg",
+      "eyebrow": "Super-resolution imaging"
     },
     {
       "id": "cold",
@@ -123,11 +125,11 @@
       "video": "/assets/video/home-gallery-cold-mitochondria.mp4",
       "team": [
         "Dr Anne-Pia Marty",
-        "Dr Amir Rahmani",
-        "Dr Francesca van Tartwijk"
+        "Dr Amir Rahmani"
       ],
       "short": "Cold",
-      "photo": "/assets/images/technology/instrument-cold.jpg"
+      "photo": "/assets/images/technology/instrument-incusim.jpg",
+      "eyebrow": "Cold-adapted imaging"
     },
     {
       "id": "light-sheet",
@@ -138,11 +140,11 @@
       "topic": "lightsheet",
       "team": [
         "Anmin Li",
-        "Dr Amir Rahmani",
-        "Dr Anne-Pia Marty"
+        "Dr Amir Rahmani"
       ],
       "short": "Light-sheet",
-      "photo": "/assets/images/technology/instrument-light-sheet.jpg"
+      "photo": "/assets/images/technology/instrument-opm.jpg",
+      "eyebrow": "Light-sheet imaging"
     },
     {
       "id": "microscopes-that-learn",
@@ -152,14 +154,13 @@
       "alt": "A whole slice of mouse brain stitched together from many high-resolution images",
       "topic": "ai",
       "team": [
-        "Dr Edward Ward",
+        "Yuetong Jia",
         "Stephora E. Cesar-Alberi",
-        "Stephen Devlin",
-        "Anmin Li",
-        "Yuetong Jia"
+        "Dr Edward Ward"
       ],
       "short": "Automated",
-      "photo": "/assets/images/technology/instrument-microscopes-that-learn.jpg"
+      "photo": "/assets/images/technology/instrument-robot.jpg",
+      "eyebrow": "Automated imaging"
     },
     {
       "id": "lifetime",
@@ -170,12 +171,11 @@
       "topic": "flim",
       "video": "/assets/video/home-gallery-worm-flim.mp4",
       "team": [
-        "Thomas Stowell",
-        "Dr Edward Ward",
-        "Dr Francesca van Tartwijk"
+        "Thomas Stowell"
       ],
       "short": "FLIM",
-      "photo": "/assets/images/technology/instrument-lifetime.jpg"
+      "photo": "/assets/images/technology/instrument-objectives.jpg",
+      "eyebrow": "Fluorescence lifetime imaging"
     },
     {
       "id": "coherent",
@@ -190,7 +190,8 @@
         "Liangliang Huang"
       ],
       "short": "Coherent",
-      "photo": "/assets/images/technology/instrument-coherent.jpg"
+      "eyebrow": "Coherent imaging",
+      "showVideo": true
     }
   ]
 }

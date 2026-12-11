@@ -455,3 +455,13 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent-bright)}
 .waysin em{margin-top:auto;padding-top:6px;font-style:normal;font-weight:600;color:var(--accent)}
 .waysin a:hover{border-color:var(--accent)}
 @media (max-width:760px){.waysin{grid-template-columns:1fr}}
+.techshow figcaption h3.sz{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:1.25rem;margin:0 0 8px}
+/* Contact pages: the same Get in touch tabs on Join us, Work with us and Visit us */
+.contacttabs{background:var(--bg-soft);border-bottom:1px solid var(--line)}
+.contacttabs .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding-top:16px;padding-bottom:16px}
+.contacttabs b{font-family:"Source Serif 4",Georgia,serif;font-size:1.15rem;margin-right:6px}
+.contacttabs ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.contacttabs a{display:block;padding:8px 18px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:600}
+.contacttabs a:hover{border-color:var(--accent);color:var(--accent)}
+.contacttabs a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.contacttabs a.plain{display:inline;padding:0;border:0;background:none;color:var(--accent);font-weight:400;text-decoration:underline}
