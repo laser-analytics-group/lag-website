@@ -139,11 +139,13 @@
   },
   {
    "name": "SROS-SIM",
-   "what": "Reconstruction for super-resolution optical-sectioning structured illumination microscopy.",
+   "what": "Reconstruction for optical-sectioning structured illumination microscopy, which removes out-of-focus light.",
    "slug": "sros-sim",
    "source": "https://github.com/laser-analytics-group/lag-software/tree/main/sros-sim",
    "download": "https://github.com/laser-analytics-group/lag-software/raw/main/downloads/sros-sim.zip",
-   "licence": "LGPL-3.0"
+   "licence": "LGPL-3.0",
+   "doi": "10.1364/boe.510912",
+   "journal": "Biomedical Optics Express, 2024"
   },
   {
    "name": "Multichannel FLIM-FRET",
