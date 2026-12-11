@@ -128,7 +128,7 @@ The one urgent item is asking CEB IT about the old site, whose Drupal 7 support 
 **December to January: finish the content**
 - [ ] Portraits for every member, and a photo of Gabi.
 - [ ] Answers to the questions in the appraisal table.
-- [ ] Software files copied from the old site into the repository; code links for recent tools.
+- [x] Software files copied from the old site into the repository; code links for recent tools. (11 Dec 2026: classic tools in laser-analytics-group/lag-software, which must be made public; every tool has Download and Source buttons in Version 4.)
 - [ ] Accessibility statement, Privacy notice and a "page not found" page (Claude drafts, Clemens approves).
 - [ ] Direct DOI links for publications, then a weekly automatic check for new papers (ORCID and Crossref), approved by a person before publishing.
 
@@ -166,6 +166,7 @@ in `src/_redirects`.
 
 ## Change log
 
+- 11 Dec 2026 (night): Software made downloadable. Classic tools moved from the old site into the new repository laser-analytics-group/lag-software (licences and credits kept); every tool on the Software page has Download and Source buttons (Version 4).
 - 11 Dec 2026 (evening): Version 4 refined after Clemens's page-by-page review; slim Home draft at /v4/home-slim/.
 - 11 Dec 2026: Version 4 published at /v4/ with the colleagues' feedback on version 3 (see section 0). Accessibility statement and privacy notice written.
 
