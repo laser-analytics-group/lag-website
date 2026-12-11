@@ -375,13 +375,6 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent-bright)}
 .scaleshow .dots.scales button[aria-current="true"] small{color:var(--on-accent)}
 .scaleshow .ctl{justify-content:flex-start;align-items:center}
 @media (max-width:700px){.scaleshow .dots.scales button{font-size:.8rem;padding:6px 10px}}
-/* Research: one link to Technology after the projects */
-.techcta{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:28px;padding:20px 24px;border:1px solid var(--line);border-left:4px solid var(--accent-bright);border-radius:12px;background:var(--card);color:var(--ink-2);text-decoration:none}
-.techcta b{display:block;color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:1.2rem;margin-bottom:2px}
-.techcta .arrow{font-size:1.6rem;color:var(--accent);transition:transform .15s}
-.techcta:hover{border-color:var(--accent)}
-.techcta:hover .arrow{transform:translateX(4px)}
-@media (prefers-reduced-motion:reduce){.techcta .arrow{transition:none}}
 /* V4 People: larger, centred portraits */
 .people{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
 .person{flex-direction:column;align-items:center;text-align:center;padding:22px 16px 18px;gap:12px}
