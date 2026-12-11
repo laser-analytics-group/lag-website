@@ -16,8 +16,9 @@ description: "Life is organised across scales, from single molecules to whole or
     {% for p in research.projects %}
     <article class="card proj" data-tags="{{ p.tags | join(' ') }}">
       {% set m = p.media %}{% include "media.njk" %}
-      <div class="body"><span class="tag">{{ p.tag }}</span><h3>{{ p.title }}</h3><p>{{ p.text }}</p>{% if p.methods %}<p class="label">Methods</p><ul class="chips small">{% for x in p.methods %}<li><a href="/technology/#{{ research.methodLinks[x] or 'methods' }}">{{ x }}</a></li>{% endfor %}</ul>{% endif %}{% if p.url %}<p class="storylink"><a href="{{ p.url }}">Read the story →</a></p>{% endif %}</div>
+      <div class="body"><span class="tag">{{ p.tag }}</span><h3>{{ p.title }}</h3><p>{{ p.text }}</p>{% if p.methods %}<p class="label">Methods</p><ul class="chips small">{% for x in p.methods %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}{% if p.url %}<p class="storylink"><a href="{{ p.url }}">Read the story →</a></p>{% endif %}</div>
     </article>
     {% endfor %}
   </div>
+  <a class="techcta" href="/technology/"><span><b>The technology behind these methods</b>See the microscopes we build and use, and who to talk to about each one.</span><span class="arrow" aria-hidden="true">→</span></a>
 </div></section>

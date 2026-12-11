@@ -130,7 +130,9 @@
         "alt": "Mitochondria moving in cold-adapted cells"
       },
       "methods": [
-        "Cold microscope"
+        "Cold microscopy",
+        "SIM",
+        "Light-sheet"
       ]
     },
     {
@@ -147,7 +149,9 @@
       "methods": [
         "dSTORM",
         "DNA-PAINT",
-        "Single-molecule tracking"
+        "Single-molecule tracking",
+        "FLIM",
+        "STED"
       ]
     },
     {
@@ -174,7 +178,7 @@
       ],
       "tag": "Disease",
       "title": "How do infections take over a cell?",
-      "text": "From malaria parasites remodelling red blood cells to viruses assembling inside host cells, we watch infection as it happens.",
+      "text": "From malaria parasites remodelling red blood cells to viruses assembling inside host cells, we watch infection as it happens. This image captures how the SARS-CoV-2 virus assembles inside an infected cell.",
       "media": {
         "image": "/assets/images/home/home-gallery-sars-cov-2.jpg",
         "alt": "SARS-CoV-2 assembling inside a cell"
