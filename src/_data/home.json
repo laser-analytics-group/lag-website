@@ -164,8 +164,8 @@
       "id": "molecule",
       "label": "Molecule",
       "size": "1–10 nm",
-      "question": "How do proteins misfold and come together to form toxic protein fibrils in Alzheimer's disease?",
-      "text": "We follow individual protein molecules as they move through the cell with nanometre resolution, using single-molecule tracking, and see where in the cell they go and what they do.",
+      "question": "How do proteins misfold and come together in Alzheimer's disease?",
+      "text": "We follow individual proteins as they move through the cell with nanometre resolution.",
       "methods": [
         "dSTORM",
         "DNA-PAINT",
@@ -182,7 +182,7 @@
       "label": "Molecular machine",
       "size": "10–100 nm",
       "question": "Can we steer the cell's own transport machinery with light?",
-      "text": "Proteins form machines, motors and assemblies. Using optogenetics, we can switch them on with light and see how they work inside living cells.",
+      "text": "With optogenetics we can switch on molecular machines and see how they work inside living cells.",
       "methods": [
         "STED",
         "FLIM-FRET",
@@ -199,7 +199,7 @@
       "label": "Organelle",
       "size": "0.1–10 µm",
       "question": "How does the ER network reorganise itself when a cell is under stress?",
-      "text": "Using fast structured illumination microscopy, a super-resolution technique, we film how organelle networks such as the endoplasmic reticulum and lysosomes reorganise themselves every second in response to stress and metabolic signals.",
+      "text": "Using fast super-resolution microscopy, we can follow organelles dynamically in healthy and diseased cells.",
       "methods": [
         "SIM",
         "Live-cell super-resolution",
