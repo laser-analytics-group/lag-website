@@ -71,7 +71,6 @@
         {
           "name": "Dr Yutong Yuan",
           "role": "Postdoctoral researcher",
-          "college": "CDT in Connected Electronic and Photonic Systems",
           "email": "yy498@cam.ac.uk",
           "expertise": "Single-particle tracking and protein dynamics inside cells.",
           "areas": [
@@ -438,30 +437,34 @@
       "title": "Within our department",
       "items": [
         {
-          "name": "Professor David Fairen-Jimenez",
-          "where": "Chemical Engineering and Biotechnology, Cambridge",
-          "topic": "Metal-organic frameworks (MOFs) for drug delivery"
-        },
-        {
-          "name": "Professor Ljiljana Fruk",
-          "where": "Chemical Engineering and Biotechnology, Cambridge",
-          "topic": "Organoid imaging and diagnostics; nanoparticle delivery"
-        },
-        {
-          "name": "Dr George Gordon",
-          "where": "Chemical Engineering and Biotechnology, Cambridge",
-          "topic": "Coherent imaging"
+          "name": "Professor Graham Christie",
+          "topic": "Bacterial spore biology",
+          "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-graham-christie/"
         },
         {
           "name": "Professor Lorenzo Di Michele",
-          "where": "Chemical Engineering and Biotechnology, Cambridge",
-          "topic": "Synthetic assembly and biomolecular condensates",
-          "url": "https://www.ceb.cam.ac.uk/staff/professor-lorenzo-di-michele"
+          "topic": "Self-assembly and biomolecular condensates",
+          "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-lorenzo-di-michele/"
+        },
+        {
+          "name": "Professor David Fairen-Jimenez",
+          "topic": "Metal-organic frameworks (MOFs) for drug delivery",
+          "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-david-fairen-jimenez/"
+        },
+        {
+          "name": "Professor Ljiljana Fruk",
+          "topic": "Organoid imaging and diagnostics; nanoparticle delivery",
+          "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-ljiljana-fruk/"
+        },
+        {
+          "name": "Assistant Professor George Gordon",
+          "topic": "Coherent imaging",
+          "url": "https://www.ceb.cam.ac.uk/dr-george-gordon/"
         },
         {
           "name": "Professor Róisín Owens",
-          "where": "Chemical Engineering and Biotechnology, Cambridge",
-          "topic": "Membrane interactions"
+          "topic": "Membrane interactions",
+          "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-roisin-owens/"
         }
       ]
     },
@@ -469,15 +472,16 @@
       "title": "Cambridge",
       "items": [
         {
-          "name": "Professor Lloyd Peck FRS and Professor Melody Clark",
-          "where": "British Antarctic Survey",
-          "topic": "Imaging cells of Antarctic fish in the cold"
-        },
-        {
           "name": "Dr Edward Avezov",
           "where": "UK Dementia Research Institute at Cambridge",
           "topic": "Organelle dynamics",
           "url": "https://www.ukdri.ac.uk/team/edward-avezov"
+        },
+        {
+          "name": "Professor Melody Clark",
+          "where": "British Antarctic Survey",
+          "topic": "Biological cold adaptation",
+          "url": "https://www.bas.ac.uk/profile/mscl/"
         },
         {
           "name": "Professor Colin Crump",
@@ -488,8 +492,14 @@
         {
           "name": "Professor Jonathan Heeney",
           "where": "Department of Veterinary Medicine",
-          "topic": "SARS-CoV-2",
+          "topic": "SARS-CoV-2 biology",
           "url": "https://www.vet.cam.ac.uk/directory/jlh66@cam.ac.uk"
+        },
+        {
+          "name": "Professor Lloyd Peck FRS",
+          "where": "British Antarctic Survey",
+          "topic": "Biological cold adaptation",
+          "url": "https://www.bas.ac.uk/profile/lspe/"
         }
       ]
     },

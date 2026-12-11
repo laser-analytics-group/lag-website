@@ -73,7 +73,7 @@ description: "The people of the Laser Analytics Group and our partner, the Molec
   <div class="collabgrid">
   {% for g in people.collaborators %}
     <div><h3>{{ g.title }}</h3><ul>
-    {% for c in g.items %}<li><b>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</b><span class="where">{{ c.where }}</span><span class="topic">{{ c.topic }}</span></li>{% endfor %}
+    {% for c in g.items %}<li><b>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</b>{% if c.where %}<span class="where">{{ c.where }}</span>{% endif %}<span class="topic">{{ c.topic }}</span></li>{% endfor %}
     </ul></div>
   {% endfor %}
   </div>
