@@ -110,7 +110,7 @@
         {
           "name": "Liangliang Huang",
           "role": "Visiting PhD student",
-          "college": "Zhejiang University (Qing Yang lab)",
+          "college": "State Key Laboratory of Modern Optical Instrumentation, Zhejiang University (Qing Yang lab)",
           "expertise": "Computational microscopy and Fourier ptychography.",
           "areas": [
             "microscopy",
@@ -446,6 +446,11 @@
           "topic": "Organoid imaging and diagnostics; nanoparticle delivery"
         },
         {
+          "name": "Dr George Gordon",
+          "where": "Chemical Engineering and Biotechnology, Cambridge",
+          "topic": "Coherent imaging"
+        },
+        {
           "name": "Professor Lorenzo Di Michele",
           "where": "Chemical Engineering and Biotechnology, Cambridge",
           "topic": "Synthetic assembly and biomolecular condensates",
@@ -487,14 +492,8 @@
       ]
     },
     {
-      "title": "UK and international",
+      "title": "International",
       "items": [
-        {
-          "name": "Professor George Gordon",
-          "where": "University of Nottingham",
-          "topic": "Coherent imaging",
-          "url": "https://www.nottingham.ac.uk/research/groups/ai/people/george.gordon"
-        },
         {
           "name": "Professor Qing Yang",
           "where": "State Key Laboratory of Modern Optical Instrumentation, Zhejiang University, China",
