@@ -34,7 +34,7 @@ layout: base.njk
     <ul class="techlist">
     {% for i in facilities.instruments %}
       <li><a href="/technology/#{{ i.id }}">
-        {% set thumb = i.image | replace("/assets/images/", "/assets/images/thumbs/") %}{% if i.video %}<video src="{{ i.video }}" poster="{{ thumb }}" muted loop playsinline preload="none" data-lazyplay aria-hidden="true"></video>{% else %}<img src="{{ thumb }}" alt="" loading="lazy">{% endif %}
+        {% set thumb = i.image | replace("/assets/images/", "/assets/images/thumbs/") %}<img src="{{ thumb }}" alt="" loading="lazy">
         <span><b>{{ i.title }}</b></span>
       </a></li>
     {% endfor %}
@@ -45,18 +45,11 @@ layout: base.njk
 
 <section class="sec" id="people" aria-labelledby="people-h">
   <div class="secbanner"><img src="/assets/images/people-banner-group.jpg" alt="" loading="lazy"><div class="wrap"><h2 id="people-h">People</h2><p>Physicists, chemists, engineers and biologists working side by side.</p></div></div>
-  <div class="band"><div class="wrap two">
-    <div>
-      <h3>Find the right person</h3>
-      <p>Pick an area to see who to talk to.</p>
-      <ul class="chips big">{% for a in people.areas %}<li><a href="/people/?area={{ a.id }}#finder">{{ a.label }}</a></li>{% endfor %}</ul>
-      <p class="more"><a class="btn" href="/people/">Meet the group</a></p>
-    </div>
-    <div class="joincard">
-      <h3>Join us</h3>
-      <p>PhD and Master's places, postdoc positions, and support for your own fellowship application, such as a Marie Skłodowska-Curie fellowship.</p>
-      <p><a href="/join-us/">How to join the group →</a></p>
-    </div>
+  <div class="band"><div class="wrap">
+    <h3>Find the right person</h3>
+    <p>Pick an area to see who to talk to.</p>
+    <ul class="chips big">{% for a in people.areas %}<li><a href="/people/?area={{ a.id }}#finder">{{ a.label }}</a></li>{% endfor %}</ul>
+    <p class="more"><a class="btn" href="/people/">Meet the group</a> <a class="btn ghost" href="/join-us/">Join us</a></p>
   </div></div>
 </section>
 

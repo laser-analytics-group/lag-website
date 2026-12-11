@@ -1,0 +1,66 @@
+---
+layout: base.njk
+title: Home (slim draft)
+permalink: /home-slim/
+eleventyExcludeFromCollections: true
+---
+{# Draft for comparison: a shorter Home. Hero and scales slideshow stay; every other area is one compact row. #}
+<section class="hero">
+  {% if home.banner.video %}
+  <video class="hero-media" autoplay muted loop playsinline poster="{{ home.banner.poster }}" aria-label="{{ home.banner.alt }}"><source src="{{ home.banner.video }}" type="video/mp4"></video>
+  <button class="pause" aria-pressed="false">Pause movie</button>
+  {% else %}<img class="hero-media" src="{{ home.banner.poster }}" alt="{{ home.banner.alt }}">{% endif %}
+  <div class="shade"></div>
+  <div class="wrap hero-text">
+    <p class="kicker">{{ site.name }} · Cambridge</p>
+    <h1>{{ home.headline | replace("? ", "?<br class=\"brk\"> ") | safe }}</h1>
+    <p class="lead">{{ home.lead }}</p>
+  </div>
+</section>
+
+<section class="slim" aria-labelledby="s-research"><div class="wrap">
+  <div class="sechead"><h2 id="s-research">Research</h2><a href="/research/">Our research →</a></div>
+  {% include "scaleshow.njk" %}
+</div></section>
+
+<section class="slim" aria-labelledby="s-tech"><div class="wrap">
+  <div class="sechead"><h2 id="s-tech">Technology</h2><a href="/technology/">Methods we develop →</a></div>
+  <p class="sub">If the technology doesn't exist, we build it.</p>
+  <ul class="slimtiles">
+  {% for i in facilities.instruments %}{% if loop.index <= 4 %}
+    <li><a href="/technology/#{{ i.id }}"><img src="{{ i.image | replace("/assets/images/", "/assets/images/thumbs/") }}" alt="" loading="lazy"><span>{{ i.title }}</span></a></li>
+  {% endif %}{% endfor %}
+  </ul>
+</div></section>
+
+{% set faces = [] %}{% for g in people.groups %}{% for m in g.members %}{% if m.photo %}{% set faces = (faces.push(m), faces) %}{% endif %}{% endfor %}{% endfor %}
+<section class="slim" aria-labelledby="s-people"><div class="wrap">
+  <div class="sechead"><h2 id="s-people">People</h2><a href="/people/">Meet the group →</a></div>
+  <p class="sub">Physicists, chemists, engineers and biologists working side by side.</p>
+  <ul class="facestrip">
+    <li><a href="/people/" title="{{ people.pi.name }}"><img src="{{ people.pi.photo }}?v={{ build.v }}" alt="" loading="lazy"></a></li>
+    {% for m in faces %}<li><a href="/people/#{{ m.name | slugify }}" title="{{ m.name }}"><img src="{{ m.photo }}?v={{ build.v }}" alt="" loading="lazy"></a></li>{% endfor %}
+  </ul>
+  <p class="more"><a class="btn" href="/join-us/">Join us</a> <a class="btn ghost" href="/work-with-us/">Work with us</a></p>
+</div></section>
+
+<section class="slim" aria-labelledby="s-pubs"><div class="wrap">
+  <div class="sechead"><h2 id="s-pubs">Publications</h2><a href="/publications/">All {{ publications.length }} papers →</a></div>
+  <form class="pubjump" action="/publications/" method="get" role="search">
+    <label for="slimq" class="visually-hidden">Search our papers</label>
+    <div><input id="slimq" name="q" type="search" placeholder="Search our papers, e.g. FLIM, amyloid, neuron"><button class="btn" type="submit">Search</button></div>
+  </form>
+  <ul class="chips big pubchips">{% for t in pubtopics %}{% if t.id in ["neurodegeneration","neurons","infection","superres","flim","ai"] %}<li><a href="/publications/?topic={{ t.id }}">{{ t.label }}</a></li>{% endif %}{% endfor %}</ul>
+</div></section>
+
+<section class="slim" aria-labelledby="s-news"><div class="wrap">
+  <div class="sechead"><h2 id="s-news">News</h2><a href="/news/">All news and outreach →</a></div>
+  <ul class="newslist">
+    {% for n in collections.news | head(3) %}<li><a href="{{ n.url }}"><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time><b>{{ n.data.title }}</b></a></li>{% endfor %}
+  </ul>
+</div></section>
+
+<section class="slim contactstrip" aria-labelledby="s-contact"><div class="wrap">
+  <div><h2 id="s-contact">Contact</h2><p>{{ site.department }}, {{ site.address }} · <a href="mailto:{{ site.email }}">{{ site.email }}</a></p></div>
+  <p><a class="btn" href="/contact/">Visit the lab</a></p>
+</div></section>

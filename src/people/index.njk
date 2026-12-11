@@ -29,10 +29,6 @@ description: "The people of the Laser Analytics Group and our partner, the Molec
   </div>{% endif %}
 </div></section>
 
-<section class="band"><div class="wrap two">
-  <div><h2>Who we are</h2>{% for p in home.whoWeAre %}<p>{{ p }}</p>{% endfor %}</div>
-  <blockquote class="quote">{{ home.quote }}</blockquote>
-</div></section>
 
 <section class="band soft finder" id="finder"><div class="wrap">
   <h2>Find the right person</h2>
@@ -86,7 +82,7 @@ description: "The people of the Laser Analytics Group and our partner, the Molec
 <section class="band"><div class="wrap">
   <h2>Alumni</h2>
   <p>{{ people.alumni.intro }}</p>
-  <details class="alumni" open><summary>PhD graduates</summary>
+  <details class="alumni"><summary>PhD graduates</summary>
     <ul class="phd">{% for a in people.alumni.phd %}<li><b>{{ a[0] }}</b> {% if a[1] %}<span class="yr">{{ a[1] }}</span>{% endif %}{% if a[2] %}<span class="thesis">{{ a[2] | safe }}</span>{% endif %}</li>{% endfor %}</ul>
   </details>
   <details class="alumni"><summary>Former postdoctoral researchers</summary><p class="names">{{ people.alumni.postdocs | join(" · ") }}</p></details>
