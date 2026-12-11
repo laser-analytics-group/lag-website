@@ -31,7 +31,8 @@
           "areas": [
             "microscopy",
             "biology"
-          ]
+          ],
+          "photo": "/assets/images/people/people-annepia.jpg"
         },
         {
           "name": "Dr Amir Rahmani",
@@ -41,7 +42,8 @@
           "expertise": "Single-molecule microscopy and DNA-PAINT.",
           "areas": [
             "microscopy"
-          ]
+          ],
+          "photo": "/assets/images/people/people-amir.jpg"
         },
         {
           "name": "Dr Francesca van Tartwijk",
@@ -62,7 +64,8 @@
           "areas": [
             "microscopy",
             "computing"
-          ]
+          ],
+          "photo": "/assets/images/people/people-edward.jpg"
         },
         {
           "name": "Dr Yutong Yuan",
@@ -84,7 +87,8 @@
           "name": "S.E. Cesar-Alberi",
           "role": "PhD student",
           "college": "Fitzwilliam College",
-          "email": "sec212@cam.ac.uk"
+          "email": "sec212@cam.ac.uk",
+          "photo": "/assets/images/people/people-stephora.jpg"
         },
         {
           "name": "Stephen Devlin",
@@ -94,23 +98,27 @@
           "expertise": "Design engineering.",
           "areas": [
             "engineering"
-          ]
+          ],
+          "photo": "/assets/images/people/people-stephen.jpg"
         },
         {
           "name": "Delong Fan",
           "role": "PhD student",
-          "email": "df448@cam.ac.uk"
+          "email": "df448@cam.ac.uk",
+          "photo": "/assets/images/people/people-delong.jpg"
         },
         {
           "name": "Yuetong Jia",
           "role": "PhD student",
-          "email": "yj368@cam.ac.uk"
+          "email": "yj368@cam.ac.uk",
+          "photo": "/assets/images/people/people-yuetong.jpg"
         },
         {
           "name": "Anmin Li",
           "role": "PhD student",
           "college": "Hughes Hall",
-          "email": "al2277@cam.ac.uk"
+          "email": "al2277@cam.ac.uk",
+          "photo": "/assets/images/people/people-anmin.jpg"
         },
         {
           "name": "Rebecca McClelland",
