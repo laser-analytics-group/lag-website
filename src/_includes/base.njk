@@ -35,7 +35,7 @@
 <footer class="site"><div class="wrap grid">
   <div><b>{{ site.name }}</b><br>{{ site.department }}<br>{{ site.address }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
   <div><b>For you</b><br><a href="/join-us/">Study with us</a><br><a href="/work-with-us/">Partner with us</a><br><a href="/contact/">Visit the lab</a></div>
-  <div><b>Cambridge</b><br>{% if site.brand.cebLogo %}<a class="brandlink" href="{{ site.departmentUrl }}"><img src="{{ site.brand.cebLogo }}" alt="Department of Chemical Engineering and Biotechnology" height="56"></a>{% else %}<a href="{{ site.departmentUrl }}">Department of Chemical Engineering and Biotechnology</a>{% endif %}<br>{% if site.brand.uniLogo %}<a class="brandlink" href="{{ site.universityUrl }}"><img src="{{ site.brand.uniLogo }}" alt="University of Cambridge" width="192" height="40"></a>{% else %}<a href="{{ site.universityUrl }}">University of Cambridge</a>{% endif %}</div>
+  <div><b>Cambridge</b><div class="brandrow">{% if site.brand.cebLogo %}<a class="brandlink ceb" href="{{ site.departmentUrl }}"><img src="{{ site.brand.cebLogo }}" alt="Department of Chemical Engineering and Biotechnology" width="44" height="43"></a>{% else %}<a href="{{ site.departmentUrl }}">Department of Chemical Engineering and Biotechnology</a>{% endif %}{% if site.brand.uniLogo %}<a class="brandlink" href="{{ site.universityUrl }}"><img src="{{ site.brand.uniLogo }}" alt="University of Cambridge" width="192" height="40"></a>{% else %}<a href="{{ site.universityUrl }}">University of Cambridge</a>{% endif %}</div></div>
   <div><b>About this site</b><br><a href="/accessibility/">Accessibility statement</a><br><a href="/privacy/">Privacy notice</a></div>
 </div></footer>
 </body>
