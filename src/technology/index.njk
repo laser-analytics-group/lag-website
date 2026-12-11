@@ -47,10 +47,12 @@ description: "If the technology doesn't exist, we build it. The methods we devel
     {% endfor %}</tbody>
   </table></div>
   <p class="lead-sm">{{ facilities.note }}</p>
-  <p><a class="btn" href="/work-with-us/">Partner with us or use our instruments</a></p>
 </div></section>
 
-<section class="band soft" id="software"><div class="wrap">
+{% set ctaTitle = "Use our instruments" %}{% set ctaText = "Collaborators, clinicians and industry partners can use our instruments and expertise, from a first experiment to a joint research project." %}{% set ctaClass = "soft" %}
+{% set ctaButton = "" %}{% include "workcta.njk" %}
+
+<section class="band" id="software"><div class="wrap">
   <div class="sechead"><h2>Software and open tools</h2><a href="/software/">All software and downloads →</a></div>
   <p class="lead-sm narrow">We share the tools we build, free for research.</p>
   <ul class="swlist">
