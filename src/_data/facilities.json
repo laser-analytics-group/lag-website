@@ -74,7 +74,7 @@
       "live": "Yes"
     }
   ],
-  "note": "Plus molecular biology, cell culture and model-organism facilities, shared with the Molecular Neuroscience Group.",
+  "note": "State-of-the-art biology, cell culture and model-organism facilities sit directly next to our imaging labs, a setup that is rare anywhere.",
   "banner": {
     "video": "/assets/video/facilities-banner-lab.mp4",
     "poster": "/assets/images/facilities/facilities-banner-lab.jpg",
@@ -83,73 +83,99 @@
   "instruments": [
     {
       "id": "single-molecule",
-      "area": "Photonics and microscopy",
       "title": "Single-molecule microscopy",
       "text": "dSTORM and DNA-PAINT make individual molecules blink on and off, so we can map structures with nanometre detail and count the molecules in them. Single-molecule tracking follows them as they move.",
       "image": "/assets/images/research/research-scale-molecule-er-lumen-tracks.jpg",
       "alt": "Tracks of single protein molecules moving inside the endoplasmic reticulum",
-      "contact": "Dr Amir Rahmani",
-      "email": "ar2368@cam.ac.uk",
       "topic": "superres",
-      "video": "/assets/video/research-scale-molecule-er-lumen-tracks.mp4"
+      "video": "/assets/video/research-scale-molecule-er-lumen-tracks.mp4",
+      "team": [
+        "Dr Yutong Yuan",
+        "Dr Amir Rahmani"
+      ]
     },
     {
       "id": "super-resolution",
-      "area": "Photonics and microscopy",
       "title": "Structured illumination and super-resolution",
       "text": "Fast structured illumination (SIM) films organelles in living cells as they reshape every second. STED and expansion microscopy take us to finer detail still.",
       "image": "/assets/images/home/home-banner-er-network.jpg",
       "alt": "The endoplasmic reticulum network in a living cell, imaged with super-resolution microscopy",
-      "contact": "Dr Edward Ward",
-      "email": "ew535@cam.ac.uk",
       "topic": "sim",
-      "video": "/assets/video/home-banner-er-network.mp4"
+      "video": "/assets/video/home-banner-er-network.mp4",
+      "team": [
+        "Dr Edward Ward",
+        "Dr Anne-Pia Marty",
+        "Rebecca McClelland"
+      ]
     },
     {
       "id": "cold",
-      "area": "Engineering",
       "title": "Cold microscopy",
       "text": "With the British Antarctic Survey we built a microscope that images living cells from Antarctic fish below 0 °C, to learn how life works in freezing water.",
       "image": "/assets/images/home/home-gallery-cold-mitochondria-poster.jpg",
       "alt": "Mitochondria in cold-adapted cells",
-      "contact": "Dr Anne-Pia Marty",
-      "email": "apmm3@cam.ac.uk",
       "topic": "cold",
-      "video": "/assets/video/home-gallery-cold-mitochondria.mp4"
+      "video": "/assets/video/home-gallery-cold-mitochondria.mp4",
+      "team": [
+        "Dr Anne-Pia Marty",
+        "Dr Amir Rahmani",
+        "Dr Francesca van Tartwijk"
+      ]
     },
     {
       "id": "light-sheet",
-      "area": "Photonics and microscopy",
       "title": "Light-sheet microscopy",
       "text": "Light-sheet microscopes (SPIM and OPM) image organoids and small organisms gently and quickly, over hours to days.",
       "image": "/assets/images/research/research-project-lightsheet-neurons.jpg",
       "alt": "A dense network of neurons imaged with light-sheet microscopy",
-      "contact": "Dr Edward Ward",
-      "email": "ew535@cam.ac.uk",
-      "topic": "lightsheet"
+      "topic": "lightsheet",
+      "team": [
+        "Anmin Li",
+        "Dr Amir Rahmani",
+        "Dr Anne-Pia Marty"
+      ]
     },
     {
       "id": "microscopes-that-learn",
-      "area": "Computing and AI",
-      "title": "Microscopes that learn",
+      "title": "Automated imaging and microscopes that learn",
       "text": "Robotic, automated microscopes image thousands of cells and catch rare events, and our machine-learning tools such as ERnet and FidlTrack turn the images into measurements.",
       "image": "/assets/images/research/research-project-robotic-brain-section.jpg",
       "alt": "A whole slice of mouse brain stitched together from many high-resolution images",
-      "contact": "Dr Edward Ward",
-      "email": "ew535@cam.ac.uk",
-      "topic": "ai"
+      "topic": "ai",
+      "team": [
+        "Dr Edward Ward",
+        "Stephora E. Cesar-Alberi",
+        "Stephen Devlin",
+        "Anmin Li",
+        "Yuetong Jia"
+      ]
     },
     {
       "id": "lifetime",
-      "area": "Photonics and microscopy",
-      "title": "Fluorescence lifetime imaging",
+      "title": "Fluorescence lifetime and functional imaging",
       "text": "Fluorescence lifetime imaging (FLIM) and FRET reveal how molecules interact and what their surroundings are like, from single cells to a moving worm. FLIMPA makes the phasor analysis easy.",
       "image": "/assets/images/home/home-gallery-worm-flim.jpg",
       "alt": "Fluorescence lifetime image of a living nematode worm",
-      "contact": "Professor Clemens Kaminski",
-      "email": "cfk23@cam.ac.uk",
       "topic": "flim",
-      "video": "/assets/video/home-gallery-worm-flim.mp4"
+      "video": "/assets/video/home-gallery-worm-flim.mp4",
+      "team": [
+        "Thomas Stowell",
+        "Dr Edward Ward",
+        "Dr Francesca van Tartwijk"
+      ]
+    },
+    {
+      "id": "coherent",
+      "title": "Coherent imaging, Fourier ptychography and phase imaging",
+      "text": "By recording the phase of light as well as its brightness, coherent imaging and Fourier ptychography give sharp, label-free images of living cells over wide fields of view, which we combine with fluorescence methods such as FRET.",
+      "image": "/assets/images/technology/technology-coherent-cyclin-cdk.jpg",
+      "video": "/assets/video/technology-coherent-cyclin-cdk.mp4",
+      "alt": "A dividing cell among its neighbours, imaged label-free; the nucleus is coloured by the FRET signal of cyclin and CDK interacting as the cell rounds up for mitosis",
+      "caption": "Cyclin–CDK interactions during mitosis, imaged by FRET and coherent imaging.",
+      "team": [
+        "Delong Fan",
+        "Liangliang Huang"
+      ]
     }
   ]
 }

@@ -21,7 +21,7 @@
       <div class="ctl">
         <button type="button" class="playpause" aria-label="Pause the slideshow"><span aria-hidden="true">❚❚</span></button>
         <div class="dots scales">
-        {% for g in home.scaleShow %}<button type="button" aria-label="Show {{ g.label }}"{% if loop.first %} aria-current="true"{% endif %}><small>{{ g.size }}</small><span>{{ g.label }}</span></button>{% endfor %}
+        {% for g in home.scaleShow %}<button type="button"{% if loop.first %} aria-current="true"{% endif %}><small>{{ g.size }}</small><span>{{ g.label }}</span></button>{% endfor %}
         </div>
       </div>
     </div>

@@ -48,7 +48,7 @@ description: "The people of the Laser Analytics Group and our partner, the Molec
   <h2>{{ g.title }}</h2>
   <ul class="people">
   {% for p in g.members %}
-    <li class="person" data-areas="{{ (p.areas or []) | join(' ') }}">
+    <li class="person" id="{{ p.name | slugify }}" data-areas="{{ (p.areas or []) | join(' ') }}">
       {% if p.photo %}<img src="{{ p.photo }}?v={{ build.v }}" alt="Portrait of {{ p.name }}" width="400" height="400" loading="lazy">{% else %}<span class="avatar" aria-hidden="true">{{ p.name | initials }}</span>{% endif %}
       <div><b>{{ p.name }}</b><span>{{ p.role }}</span>{% if p.college %}<span>{{ p.college }}</span>{% endif %}{% if p.expertise %}<span class="expertise">{{ p.expertise }}</span>{% endif %}{% if p.email %}<a href="mailto:{{ p.email }}">{{ p.email }}</a>{% endif %}</div>
     </li>

@@ -389,3 +389,21 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent-bright)}
 .collabgrid b a{color:var(--ink);text-decoration-color:var(--accent-bright)}
 .collabgrid .where{color:var(--ink-2);font-size:.9rem}
 .collabgrid .topic{font-size:.92rem}
+/* V4 Technology: methods with their teams */
+.methodcards .imedia{margin:0;position:relative}
+.methodcards .imedia img,.methodcards .imedia video{aspect-ratio:16/10;object-fit:cover;width:100%;display:block;background:#000}
+.methodcards .imedia figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 8px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font-size:.82rem}
+@media (min-width:900px){
+  .methodcards>.card:last-child{grid-column:1/-1;flex-direction:row}
+  .methodcards>.card:last-child .imedia{flex:0 0 48%;align-self:center}
+  .methodcards>.card:last-child .imedia img,.methodcards>.card:last-child .imedia video{aspect-ratio:16/10}
+  .methodcards>.card:last-child .body{align-self:center;padding:24px 28px}
+}
+.team{list-style:none;padding:0;margin:0 0 6px;display:flex;flex-wrap:wrap;gap:10px 12px}
+.team a{display:flex;flex-direction:column;align-items:center;gap:4px;width:64px;text-decoration:none;color:var(--ink-2);font-size:.72rem;line-height:1.2;text-align:center}
+.team img,.team .avatar{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid var(--line);display:grid;place-items:center;background:var(--brand);color:var(--brand-ink);font-weight:600;font-size:.85rem}
+.team a:hover img,.team a:hover .avatar{border-color:var(--accent)}
+.team a:hover{color:var(--accent)}
+.person{scroll-margin-top:110px}
+.person:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.techlist li:last-child:nth-child(3n+1){grid-column:1/-1}

@@ -35,7 +35,7 @@ layout: base.njk
     {% for i in facilities.instruments %}
       <li><a href="/technology/#{{ i.id }}">
         {% set thumb = i.image | replace("/assets/images/", "/assets/images/thumbs/") %}{% if i.video %}<video src="{{ i.video }}" poster="{{ thumb }}" muted loop playsinline preload="none" data-lazyplay aria-hidden="true"></video>{% else %}<img src="{{ thumb }}" alt="" loading="lazy">{% endif %}
-        <span><small>{{ i.area }}</small><b>{{ i.title }}</b><em>Ask {{ i.contact | replace("Professor ", "") | replace("Dr ", "") }}</em></span>
+        <span><b>{{ i.title }}</b></span>
       </a></li>
     {% endfor %}
     </ul>
