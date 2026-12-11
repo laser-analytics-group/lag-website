@@ -12,7 +12,7 @@
     {
       "label": "Research",
       "id": "research",
-      "url": "/#research",
+      "url": "/research/",
       "match": [
         "/research/"
       ]
@@ -20,7 +20,7 @@
     {
       "label": "Technology",
       "id": "technology",
-      "url": "/#technology",
+      "url": "/technology/",
       "match": [
         "/technology/",
         "/software/",
@@ -31,7 +31,7 @@
     {
       "label": "People",
       "id": "people",
-      "url": "/#people",
+      "url": "/people/",
       "match": [
         "/people/",
         "/join-us/"
@@ -40,7 +40,7 @@
     {
       "label": "Publications",
       "id": "publications",
-      "url": "/#publications",
+      "url": "/publications/",
       "match": [
         "/publications/"
       ],
@@ -49,7 +49,7 @@
     {
       "label": "News",
       "id": "news",
-      "url": "/#news",
+      "url": "/news/",
       "match": [
         "/news/"
       ]
@@ -57,7 +57,7 @@
     {
       "label": "Contact",
       "id": "contact",
-      "url": "/#contact",
+      "url": "/contact/",
       "match": [
         "/contact/",
         "/work-with-us/"

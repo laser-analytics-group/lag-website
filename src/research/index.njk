@@ -7,34 +7,16 @@ description: "Life is organised across scales, from single molecules to whole or
 
 <section class="band"><div class="wrap">
   <h2>From molecule to organism</h2>
-  <div class="scale" role="tablist" aria-label="Choose a scale">
-    {% for s in research.scales %}<button role="tab" id="tab-{{ s.id }}" aria-controls="panel-{{ s.id }}" aria-selected="{{ 'true' if loop.first else 'false' }}"{% if not loop.first %} tabindex="-1"{% endif %}>{{ s.label }}<small>{{ s.size }}</small></button>{% endfor %}
-  </div>
-  {% for s in research.scales %}
-  <div class="explore" role="tabpanel" id="panel-{{ s.id }}" aria-labelledby="tab-{{ s.id }}"{% if not loop.first %} hidden{% endif %}>
-    <figure class="explore-media">{% set m = s.media %}{% include "media.njk" %}{% if s.caption %}<figcaption>{{ s.caption }}</figcaption>{% endif %}</figure>
-    <div>
-      <p class="label">{{ s.title }}</p>
-      <h3 class="bigq">{{ s.question }}</h3>
-      <p>{{ s.text }}</p>
-      <p class="label">Methods</p>
-      <ul class="chips">{% for x in s.methods %}<li><a href="/technology/#{{ research.methodLinks[x] or 'methods' }}">{{ x }}</a></li>{% endfor %}</ul>
-    </div>
-  </div>
-  {% endfor %}
+  {% include "scaleshow.njk" %}
 </div></section>
 
 <section class="band soft"><div class="wrap">
   <h2>Example projects</h2>
-  <p class="lead-sm narrow">Pick a topic to see the projects that interest you most.</p>
-  <div class="filters" role="group" aria-label="Filter projects">
-    <button aria-pressed="true" data-f="all">All</button>{% for f in research.filters %}<button aria-pressed="false" data-f="{{ f.id }}">{{ f.label }}</button>{% endfor %}
-  </div>
   <div class="cards three projects">
     {% for p in research.projects %}
     <article class="card proj" data-tags="{{ p.tags | join(' ') }}">
       {% set m = p.media %}{% include "media.njk" %}
-      <div class="body"><span class="tag">{{ p.tag }}</span><h3>{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3><p>{{ p.text }}</p>{% if p.methods %}<p class="label">Methods</p><ul class="chips small">{% for x in p.methods %}<li><a href="/technology/#{{ research.methodLinks[x] or 'methods' }}">{{ x }}</a></li>{% endfor %}</ul>{% endif %}{% if p.url %}<span class="more" aria-hidden="true">Read the story →</span>{% endif %}</div>
+      <div class="body"><span class="tag">{{ p.tag }}</span><h3>{{ p.title }}</h3><p>{{ p.text }}</p>{% if p.methods %}<p class="label">Methods</p><ul class="chips small">{% for x in p.methods %}<li><a href="/technology/#{{ research.methodLinks[x] or 'methods' }}">{{ x }}</a></li>{% endfor %}</ul>{% endif %}{% if p.url %}<p class="storylink"><a href="{{ p.url }}">Read the story →</a></p>{% endif %}</div>
     </article>
     {% endfor %}
   </div>

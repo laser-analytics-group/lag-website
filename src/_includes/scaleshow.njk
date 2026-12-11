@@ -1,0 +1,28 @@
+{# The scales from molecule to organism, one slideshow used on Home and on Research #}
+    <div class="showcase scaleshow" data-showcase role="region" aria-roledescription="carousel" aria-label="From molecule to organism">
+      <div class="slides" aria-live="off">
+      {% for g in home.scaleShow %}
+        <figure id="scale-{{ g.id }}" class="slide{% if loop.first %} on{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ g.label }}, {{ loop.index }} of {{ home.scaleShow | length }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
+          <div class="media">
+          {# only the first picture loads with the page; later ones carry a relative data- path that the script resolves #}
+          {% if g.type == "video" %}<video src="{{ g.src }}" {% if loop.first %}poster="{{ g.poster }}"{% else %}data-poster="{{ g.poster | replace('/assets/', 'assets/') }}"{% endif %} muted loop playsinline preload="none" aria-label="{{ g.alt }}"></video>
+          {% elif loop.first %}<img src="{{ g.src }}" alt="{{ g.alt }}">
+          {% else %}<img data-src="{{ g.src | replace('/assets/', 'assets/') }}" alt="{{ g.alt }}">{% endif %}
+          {% if g.caption %}<span class="cap">{{ g.caption }}</span>{% endif %}
+          </div>
+          <figcaption>
+            <p class="sz">{{ g.label }} <small>{{ g.size }}</small></p>
+            {% if g.question %}<h3>{{ g.question }}</h3>{% endif %}
+            <p>{{ g.text }}</p>
+            <ul class="chips small">{% for x in g.methods %}<li><a href="/technology/#{{ research.methodLinks[x] or 'methods' }}">{{ x }}</a></li>{% endfor %}</ul>
+          </figcaption>
+        </figure>
+      {% endfor %}
+      </div>
+      <div class="ctl">
+        <button type="button" class="playpause" aria-label="Pause the slideshow"><span aria-hidden="true">❚❚</span></button>
+        <div class="dots scales">
+        {% for g in home.scaleShow %}<button type="button" aria-label="Show {{ g.label }}"{% if loop.first %} aria-current="true"{% endif %}><span>{{ g.label }}</span></button>{% endfor %}
+        </div>
+      </div>
+    </div>

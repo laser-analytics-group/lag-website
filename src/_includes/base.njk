@@ -24,9 +24,9 @@
 </div></nav>
 <header class="group"><div class="wrap">
 {% set current = "" %}{% for item in site.nav %}{% for m in item.match %}{% if page.url.startsWith(m) %}{% set current = item.id %}{% endif %}{% endfor %}{% endfor %}
-  <a class="logo" href="{% if page.url == '/' %}#top{% elif current %}/#{{ current }}{% else %}/{% endif %}"><img src="/assets/images/logo-header.png" width="262" height="34" style="height:34px;width:auto" alt="Laser Analytics, Kaminski Group: home"></a>
+  <a class="logo" href="/"><img src="/assets/images/logo-header.png" width="262" height="34" style="height:34px;width:auto" alt="Laser Analytics, Kaminski Group: home"></a>
     <nav class="main" id="mainnav" aria-label="Main">
-    {% for item in site.nav %}<a href="{{ item.url }}" data-sec="{{ item.id }}"{% if item.id == current %} aria-current="true"{% endif %}>{% if item.short %}<span class="full">{{ item.label }}</span><span class="short" aria-hidden="true">{{ item.short }}</span>{% else %}{{ item.label }}{% endif %}</a>{% endfor %}
+    {% for item in site.nav %}<a href="{{ item.url }}"{% if item.id == current %} aria-current="page"{% endif %}>{% if item.short %}<span class="full">{{ item.label }}</span><span class="short" aria-hidden="true">{{ item.short }}</span>{% else %}{{ item.label }}{% endif %}</a>{% endfor %}
   </nav>
 </div></header>
 <main id="main">
@@ -36,7 +36,7 @@
   <div><b>{{ site.name }}</b><br>{{ site.department }}<br>{{ site.address }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
   <div><b>For you</b><br><a href="/join-us/">Study with us</a><br><a href="/work-with-us/">Work with us</a><br><a href="/contact/">Visit the lab</a></div>
   <div><b>Cambridge</b><br><a href="{{ site.departmentUrl }}">Department of Chemical Engineering and Biotechnology</a><br><a href="{{ site.universityUrl }}">University of Cambridge</a></div>
-  <div><a href="/accessibility/">Accessibility</a> · <a href="/privacy/">Privacy</a></div>
+  <div><b>About this site</b><br><a href="/accessibility/">Accessibility statement</a><br><a href="/privacy/">Privacy notice</a></div>
 </div></footer>
 </body>
 </html>

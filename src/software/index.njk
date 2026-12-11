@@ -27,8 +27,9 @@ description: "Free software and tools from the Laser Analytics Group for microsc
 
 <section class="band soft"><div class="wrap">
   <h2>Classic downloads</h2>
-  <p>Earlier tools, mostly written in MATLAB, that are still widely used.</p>
+  <p>Earlier tools, mostly written in MATLAB, that are still widely used. All of them can be downloaded from <a href="{{ software.legacy[0].url }}">our resources page on the old group website</a>.</p>
   <ul class="swlist">
-  {% for s in software.legacy %}<li><b>{{ s.name }}</b> {{ s.what }} <a href="{{ s.url }}">Download</a></li>{% endfor %}
+  {% for s in software.legacy %}<li><b>{{ s.name }}</b> {{ s.what }}</li>{% endfor %}
   </ul>
+  <p><a class="btn" href="{{ software.legacy[0].url }}">Go to the downloads</a></p>
 </div></section>
