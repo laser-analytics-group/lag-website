@@ -36,6 +36,8 @@ Clemens picks which one goes to the root address; switching takes a few minutes.
 - [x] Line break after "How does life work?" on wide screens.
 - [x] The scales slideshow is now the same on Home and Research; movies play on both, and show play controls if a browser blocks autoplay.
 - [x] People: one "Join us" box, at the end of the page.
+- [x] Later on 11 Dec, from Clemens's review: scale buttons with sizes; shorter scale texts; Research method labels no longer links; member photos, collaborators and partner photo on People; Technology rebuilt as "Methods we develop" with team faces, plus "Technologies in our lab"; Work with us linked from Technology, People, Contact and the footer; slim image banners on every page.
+- [ ] Compare the slim Home draft (/v4/home-slim/) with the current v4 Home and pick one (Clemens).
 - [ ] Review the accessibility statement and privacy notice (Clemens), then re-test before launch.
 
 ## 1. Where we are
@@ -164,6 +166,7 @@ in `src/_redirects`.
 
 ## Change log
 
+- 11 Dec 2026 (evening): Version 4 refined after Clemens's page-by-page review; slim Home draft at /v4/home-slim/.
 - 11 Dec 2026: Version 4 published at /v4/ with the colleagues' feedback on version 3 (see section 0). Accessibility statement and privacy notice written.
 
 - 1 Dec 2026 (later): 273 of 276 papers now have DOIs and link straight to the paper; 223 abstracts are searched (not shown), loaded only when someone types. GitHub job "Fetch DOIs and abstracts" (Actions tab, Run workflow) tops them up. Topic suggestions from abstracts in docs/topic-suggestions.md.
