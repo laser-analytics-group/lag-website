@@ -163,9 +163,9 @@
     {
       "id": "molecule",
       "label": "Molecule",
-      "size": "~1–10 nm",
-      "question": "How do the first few misfolded proteins come together in Alzheimer's disease?",
-      "text": "We follow individual protein molecules as they move through the cell, and make them blink on and off to build maps with nanometre detail and count how many molecules make up a structure.",
+      "size": "1–10 nm",
+      "question": "How do proteins misfold and come together to form toxic protein fibrils in Alzheimer's disease?",
+      "text": "We follow individual protein molecules as they move through the cell with nanometre resolution, using single-molecule tracking, and see where in the cell they go and what they do.",
       "methods": [
         "dSTORM",
         "DNA-PAINT",
@@ -180,9 +180,9 @@
     {
       "id": "machine",
       "label": "Molecular machine",
-      "size": "~10–100 nm",
+      "size": "10–100 nm",
       "question": "Can we steer the cell's own transport machinery with light?",
-      "text": "Proteins form machines, motors and assemblies. We see how they work inside living cells, and can even switch them on with light.",
+      "text": "Proteins form machines, motors and assemblies. Using optogenetics, we can switch them on with light and see how they work inside living cells.",
       "methods": [
         "STED",
         "FLIM-FRET",
@@ -197,9 +197,9 @@
     {
       "id": "organelle",
       "label": "Organelle",
-      "size": "~0.1–10 µm",
-      "question": "How does the ER network reorganise when a cell is under stress?",
-      "text": "Organelles such as the endoplasmic reticulum and mitochondria move and reshape every second. Fast live super-resolution lets us film them.",
+      "size": "0.1–10 µm",
+      "question": "How does the ER network reorganise itself when a cell is under stress?",
+      "text": "Using fast structured illumination microscopy, a super-resolution technique, we film how organelle networks such as the endoplasmic reticulum and lysosomes reorganise themselves every second in response to stress and metabolic signals.",
       "methods": [
         "SIM",
         "Live-cell super-resolution",
@@ -214,7 +214,7 @@
     {
       "id": "cell",
       "label": "Cell",
-      "size": "~10–100 µm",
+      "size": "10–100 µm",
       "question": "What goes wrong when cells divide in cancer?",
       "text": "We follow whole cells as they divide, and as they respond to disease, infection and extreme environments.",
       "methods": [
@@ -230,9 +230,9 @@
       "alt": "A cell dividing: the mitotic spindle of microtubules (orange) stretches across the cell while the chromosomes (blue) are pulled apart"
     },
     {
-      "id": "organism",
+      "id": "organoid",
       "label": "Organoid",
-      "size": "~0.1–1 mm",
+      "size": "0.1–1 mm",
       "question": "How does disease develop across a whole mini-brain?",
       "text": "Brain organoids are lab-grown mini-brains. Light-sheet microscopes let us image them gently for days at a time.",
       "methods": [
@@ -248,7 +248,7 @@
     {
       "id": "organism",
       "label": "Organism",
-      "size": "~1–10 mm",
+      "size": "1–10 mm",
       "question": "",
       "text": "Fluorescence lifetime and light-sheet microscopes let us image small organisms such as nematode worms while they live and move.",
       "methods": [
