@@ -20,7 +20,7 @@
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="inst" aria-label="University and department"><div class="wrap">
-  <span>{% if site.brand.crest %}<a class="crest" href="{{ site.universityUrl }}"><img src="{{ site.brand.crest }}" alt="University of Cambridge" height="20"></a> {% endif %}<a href="{{ site.universityUrl }}">{{ site.university }}</a> · <a href="{{ site.departmentUrl }}">{{ site.department }}</a></span>
+  <span>{% if site.brand.crest %}<a class="crest" href="{{ site.universityUrl }}"><img src="{{ site.brand.crest }}" alt="University of Cambridge" width="115" height="24"></a>{% else %}<a href="{{ site.universityUrl }}">{{ site.university }}</a>{% endif %} · <a href="{{ site.departmentUrl }}">{{ site.department }}</a></span>
 </div></nav>
 <header class="group"><div class="wrap">
 {% set current = "" %}{% for item in site.nav %}{% for m in item.match %}{% if page.url.startsWith(m) %}{% set current = item.id %}{% endif %}{% endfor %}{% endfor %}
@@ -35,7 +35,7 @@
 <footer class="site"><div class="wrap grid">
   <div><b>{{ site.name }}</b><br>{{ site.department }}<br>{{ site.address }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
   <div><b>For you</b><br><a href="/join-us/">Study with us</a><br><a href="/work-with-us/">Partner with us</a><br><a href="/contact/">Visit the lab</a></div>
-  <div><b>Cambridge</b><br>{% if site.brand.cebLogo %}<a class="brandlink" href="{{ site.departmentUrl }}"><img src="{{ site.brand.cebLogo }}" alt="Department of Chemical Engineering and Biotechnology" height="56"></a>{% else %}<a href="{{ site.departmentUrl }}">Department of Chemical Engineering and Biotechnology</a>{% endif %}<br>{% if site.brand.uniLogo %}<a class="brandlink" href="{{ site.universityUrl }}"><img src="{{ site.brand.uniLogo }}" alt="University of Cambridge" height="40"></a>{% else %}<a href="{{ site.universityUrl }}">University of Cambridge</a>{% endif %}</div>
+  <div><b>Cambridge</b><br>{% if site.brand.cebLogo %}<a class="brandlink" href="{{ site.departmentUrl }}"><img src="{{ site.brand.cebLogo }}" alt="Department of Chemical Engineering and Biotechnology" height="56"></a>{% else %}<a href="{{ site.departmentUrl }}">Department of Chemical Engineering and Biotechnology</a>{% endif %}<br>{% if site.brand.uniLogo %}<a class="brandlink" href="{{ site.universityUrl }}"><img src="{{ site.brand.uniLogo }}" alt="University of Cambridge" width="192" height="40"></a>{% else %}<a href="{{ site.universityUrl }}">University of Cambridge</a>{% endif %}</div>
   <div><b>About this site</b><br><a href="/accessibility/">Accessibility statement</a><br><a href="/privacy/">Privacy notice</a></div>
 </div></footer>
 </body>

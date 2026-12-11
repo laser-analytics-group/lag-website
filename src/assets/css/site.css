@@ -465,5 +465,8 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent-bright)}
 .contacttabs a:hover{border-color:var(--accent);color:var(--accent)}
 .contacttabs a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .contacttabs a.plain{display:inline;padding:0;border:0;background:none;color:var(--accent);font-weight:400;text-decoration:underline}
-.inst .crest img{display:inline-block;height:20px;width:auto;vertical-align:-5px;margin-right:4px}
-footer.site .brandlink img{display:block;height:auto;max-height:56px;width:auto;margin:6px 0}
+/* Official University logo (black wordmark) sits on a white plate on our dark bars */
+.inst .crest{display:inline-flex;align-items:center;background:#fff;border-radius:4px;padding:3px 7px;vertical-align:middle;margin-right:4px;opacity:1}
+.inst .crest img{display:block;height:24px;width:auto}
+footer.site .brandlink{display:inline-flex;background:#fff;border-radius:6px;padding:6px 10px;margin:6px 0}
+footer.site .brandlink img{display:block;height:40px;width:auto}
