@@ -33,8 +33,7 @@
       "id": "people",
       "url": "/people/",
       "match": [
-        "/people/",
-        "/join-us/"
+        "/people/"
       ]
     },
     {
@@ -60,7 +59,8 @@
       "url": "/contact/",
       "match": [
         "/contact/",
-        "/work-with-us/"
+        "/work-with-us/",
+        "/join-us/"
       ]
     }
   ],
