@@ -80,16 +80,9 @@ layout: base.njk
 </section>
 
 <section class="sec soft" id="contact" aria-labelledby="contact-h">
-  <div class="secbanner"><img src="/assets/images/visit-banner-building.jpg" alt="" loading="lazy"><div class="wrap"><h2 id="contact-h">Contact</h2><p>Visit us, write to us, or work with us.</p></div></div>
-  <div class="band"><div class="wrap two">
-    <div>
-      <address class="addr">{{ site.department }}<br>{{ site.address }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></address>
-      <p class="more"><a class="btn" href="/contact/">How to find us</a></p>
-    </div>
-    <div class="joincard">
-      <h3>Work with us</h3>
-      <p>Collaborators, clinicians and industry partners can use our instruments and expertise.</p>
-      <p><a href="/work-with-us/">Ways to work with us →</a></p>
-    </div>
+  <div class="secbanner"><img src="/assets/images/visit-banner-building.jpg" alt="" loading="lazy"><div class="wrap"><h2 id="contact-h">Contact</h2><p>Join us, work with us or visit us.</p></div></div>
+  <div class="band"><div class="wrap">
+    <address class="addr">{{ site.department }}, {{ site.address }} · <a href="mailto:{{ site.email }}">{{ site.email }}</a></address>
+    <div style="margin-top:18px">{% include "contactcards.njk" %}</div>
   </div></div>
 </section>

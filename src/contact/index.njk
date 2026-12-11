@@ -1,16 +1,22 @@
 ---
 layout: base.njk
-title: Visit the lab
-description: "How to find the Laser Analytics Group at the Department of Chemical Engineering and Biotechnology, West Cambridge."
+title: Contact
+description: "Join us, work with us or visit the Laser Analytics Group at the Department of Chemical Engineering and Biotechnology, West Cambridge."
 ---
 <section class="hero hero-sm">
   <video class="hero-media" autoplay muted loop playsinline poster="/assets/images/visit-banner-building.jpg" aria-label="Slow views of the Department of Chemical Engineering and Biotechnology building on the West Cambridge site"><source src="/assets/video/visit-banner-building.mp4" type="video/mp4"></video>
   <button class="pause" aria-pressed="false">Pause movie</button>
   <div class="shade"></div>
-  <div class="wrap hero-text"><h1>Visit the lab</h1><p class="lead">We are in the Department of Chemical Engineering and Biotechnology, on the University's West Cambridge site.</p></div>
+  <div class="wrap hero-text"><h1>Contact</h1><p class="lead">Join us, work with us or visit us. We are in the Department of Chemical Engineering and Biotechnology, on the University's West Cambridge site.</p></div>
 </section>
 
-<section class="band"><div class="wrap two">
+<section class="band"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p class="lead-sm narrow">Email <a href="mailto:{{ site.email }}">{{ site.email }}</a>, or choose what you would like to do.</p>
+  {% include "contactcards.njk" %}
+</div></section>
+
+<section class="band soft" id="find-us"><div class="wrap two">
   <div>
     <h2>Where to find us</h2>
     <address class="addr"><b>Laser Analytics Group</b><br>Department of Chemical Engineering and Biotechnology<br>University of Cambridge<br>West Cambridge Site<br>Philippa Fawcett Drive<br>Cambridge CB3 0AS, UK</address>
@@ -28,5 +34,3 @@ description: "How to find the Laser Analytics Group at the Department of Chemica
   </figure>
 </div></section>
 
-{% set ctaTitle = "Work with us" %}{% set ctaText = "" %}{% set ctaClass = "soft" %}
-{% set ctaButton = "" %}{% include "workcta.njk" %}

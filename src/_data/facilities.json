@@ -94,7 +94,8 @@
         "Dr Amir Rahmani"
       ],
       "pubsearch": "single molecule",
-      "short": "Single molecule"
+      "short": "Single molecule",
+      "photo": "/assets/images/technology/instrument-single-molecule.jpg"
     },
     {
       "id": "super-resolution",
@@ -109,7 +110,8 @@
         "Dr Anne-Pia Marty",
         "Rebecca McClelland"
       ],
-      "short": "Super-resolution"
+      "short": "Super-resolution",
+      "photo": "/assets/images/technology/instrument-super-resolution.jpg"
     },
     {
       "id": "cold",
@@ -124,7 +126,8 @@
         "Dr Amir Rahmani",
         "Dr Francesca van Tartwijk"
       ],
-      "short": "Cold"
+      "short": "Cold",
+      "photo": "/assets/images/technology/instrument-cold.jpg"
     },
     {
       "id": "light-sheet",
@@ -138,7 +141,8 @@
         "Dr Amir Rahmani",
         "Dr Anne-Pia Marty"
       ],
-      "short": "Light-sheet"
+      "short": "Light-sheet",
+      "photo": "/assets/images/technology/instrument-light-sheet.jpg"
     },
     {
       "id": "microscopes-that-learn",
@@ -154,7 +158,8 @@
         "Anmin Li",
         "Yuetong Jia"
       ],
-      "short": "Automated"
+      "short": "Automated",
+      "photo": "/assets/images/technology/instrument-microscopes-that-learn.jpg"
     },
     {
       "id": "lifetime",
@@ -169,7 +174,8 @@
         "Dr Edward Ward",
         "Dr Francesca van Tartwijk"
       ],
-      "short": "FLIM"
+      "short": "FLIM",
+      "photo": "/assets/images/technology/instrument-lifetime.jpg"
     },
     {
       "id": "coherent",
@@ -183,7 +189,8 @@
         "Delong Fan",
         "Liangliang Huang"
       ],
-      "short": "Coherent"
+      "short": "Coherent",
+      "photo": "/assets/images/technology/instrument-coherent.jpg"
     }
   ]
 }

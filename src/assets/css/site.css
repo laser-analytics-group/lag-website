@@ -445,3 +445,13 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent-bright)}
 @media (min-width:701px){#technology .techlist{display:none}}
 .sz .nocase{text-transform:none;letter-spacing:.02em}
 .scaleshow figcaption .sz span{display:inline!important;font-size:inherit;opacity:1}
+/* Home Technology slideshow: very slow zoom into each instrument photo */
+.techshow .media.kb img{animation:kb 24s ease-in-out infinite alternate;transform-origin:50% 45%}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.18)}}
+@media (prefers-reduced-motion:reduce){.techshow .media.kb img{animation:none}}
+.waysin{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.waysin a{display:flex;flex-direction:column;gap:6px;height:100%;padding:20px 22px;border:1px solid var(--line);border-top:4px solid var(--accent-bright);border-radius:12px;background:var(--card);color:var(--ink-2);text-decoration:none}
+.waysin b{color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:1.3rem;font-weight:600}
+.waysin em{margin-top:auto;padding-top:6px;font-style:normal;font-weight:600;color:var(--accent)}
+.waysin a:hover{border-color:var(--accent)}
+@media (max-width:760px){.waysin{grid-template-columns:1fr}}
