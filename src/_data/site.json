@@ -64,5 +64,11 @@
       ]
     }
   ],
-  "noindex": true
+  "noindex": true,
+  "brand": {
+    "crest": "",
+    "uniLogo": "",
+    "cebLogo": "",
+    "_note": "Official artwork only (University brand hub / CEB). Put files in src/assets/images/brand/ and give their paths here; empty means text links are shown."
+  }
 }

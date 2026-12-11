@@ -465,3 +465,5 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent-bright)}
 .contacttabs a:hover{border-color:var(--accent);color:var(--accent)}
 .contacttabs a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .contacttabs a.plain{display:inline;padding:0;border:0;background:none;color:var(--accent);font-weight:400;text-decoration:underline}
+.inst .crest img{display:inline-block;height:20px;width:auto;vertical-align:-5px;margin-right:4px}
+footer.site .brandlink img{display:block;height:auto;max-height:56px;width:auto;margin:6px 0}
