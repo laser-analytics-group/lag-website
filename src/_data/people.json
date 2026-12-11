@@ -436,6 +436,11 @@
       "title": "Within our department",
       "items": [
         {
+          "name": "Professor David Fairen-Jimenez",
+          "where": "Chemical Engineering and Biotechnology, Cambridge",
+          "topic": "Metal-organic frameworks (MOFs) for drug delivery"
+        },
+        {
           "name": "Professor Ljiljana Fruk",
           "where": "Chemical Engineering and Biotechnology, Cambridge",
           "topic": "Organoid imaging and diagnostics; nanoparticle delivery"
@@ -447,9 +452,9 @@
           "url": "https://www.ceb.cam.ac.uk/staff/professor-lorenzo-di-michele"
         },
         {
-          "name": "Professor David Fairen-Jimenez",
+          "name": "Professor Róisín Owens",
           "where": "Chemical Engineering and Biotechnology, Cambridge",
-          "topic": "Metal-organic frameworks (MOFs) for drug delivery"
+          "topic": "Membrane interactions"
         }
       ]
     },
