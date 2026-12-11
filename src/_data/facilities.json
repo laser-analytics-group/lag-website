@@ -93,7 +93,8 @@
         "Dr Yutong Yuan",
         "Dr Amir Rahmani"
       ],
-      "pubsearch": "single molecule"
+      "pubsearch": "single molecule",
+      "short": "Single molecule"
     },
     {
       "id": "super-resolution",
@@ -107,7 +108,8 @@
         "Dr Edward Ward",
         "Dr Anne-Pia Marty",
         "Rebecca McClelland"
-      ]
+      ],
+      "short": "Super-resolution"
     },
     {
       "id": "cold",
@@ -121,7 +123,8 @@
         "Dr Anne-Pia Marty",
         "Dr Amir Rahmani",
         "Dr Francesca van Tartwijk"
-      ]
+      ],
+      "short": "Cold"
     },
     {
       "id": "light-sheet",
@@ -134,7 +137,8 @@
         "Anmin Li",
         "Dr Amir Rahmani",
         "Dr Anne-Pia Marty"
-      ]
+      ],
+      "short": "Light-sheet"
     },
     {
       "id": "microscopes-that-learn",
@@ -149,7 +153,8 @@
         "Stephen Devlin",
         "Anmin Li",
         "Yuetong Jia"
-      ]
+      ],
+      "short": "Automated"
     },
     {
       "id": "lifetime",
@@ -163,7 +168,8 @@
         "Thomas Stowell",
         "Dr Edward Ward",
         "Dr Francesca van Tartwijk"
-      ]
+      ],
+      "short": "FLIM"
     },
     {
       "id": "coherent",
@@ -176,7 +182,8 @@
       "team": [
         "Delong Fan",
         "Liangliang Huang"
-      ]
+      ],
+      "short": "Coherent"
     }
   ]
 }

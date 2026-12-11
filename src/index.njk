@@ -31,6 +31,7 @@ layout: base.njk
 <section class="sec dark" id="technology" aria-labelledby="technology-h">
   <div class="secbanner"><img src="/assets/images/facilities/facilities-banner-lab.jpg" alt="" loading="lazy"><div class="wrap"><h2 id="technology-h">Technology</h2><p>If the technology doesn't exist, we build it.</p></div></div>
   <div class="band"><div class="wrap">
+    {% include "techshow.njk" %}
     <ul class="techlist">
     {% for i in facilities.instruments %}
       <li><a href="/technology/#{{ i.id }}">
@@ -60,8 +61,6 @@ layout: base.njk
       <label for="homeq">Search our papers</label>
       <div><input id="homeq" name="q" type="search" placeholder="e.g. FLIM, amyloid, neuron"><button class="btn" type="submit">Search</button></div>
     </form>
-    <h3 class="seen">Browse by topic</h3>
-    <ul class="chips big pubchips">{% for t in pubtopics %}{% if t.id != "review" %}<li><a href="/publications/?topic={{ t.id }}">{{ t.label }}</a></li>{% endif %}{% endfor %}</ul>
     <h3 class="seen">Latest</h3>
     <ul class="publatest">
       {% for p in publications | head(3) %}<li><a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}/publications/{% endif %}">{{ p.title }}</a> <span><i>{{ p.journal }}</i> ({{ p.year }})</span></li>{% endfor %}

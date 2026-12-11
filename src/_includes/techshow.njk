@@ -1,0 +1,27 @@
+{# Home, wide screens: the methods as one slideshow, like the scales. Phones keep the compact list below. #}
+    <div class="showcase scaleshow techshow" data-showcase role="region" aria-roledescription="carousel" aria-label="Methods we develop">
+      <div class="slides" aria-live="off">
+      {% for i in facilities.instruments %}
+        <figure id="tech-{{ i.id }}" class="slide{% if loop.first %} on{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ i.title }}, {{ loop.index }} of {{ facilities.instruments | length }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
+          <div class="media">
+          {% if i.video %}<video src="{{ i.video }}" {% if loop.first %}poster="{{ i.image }}"{% else %}data-poster="{{ i.image | replace('/assets/', 'assets/') }}"{% endif %} muted loop playsinline preload="none" aria-label="{{ i.alt }}"></video>
+          {% elif loop.first %}<img src="{{ i.image }}" alt="{{ i.alt }}">
+          {% else %}<img data-src="{{ i.image | replace('/assets/', 'assets/') }}" alt="{{ i.alt }}">{% endif %}
+          {% if i.caption %}<span class="cap">{{ i.caption }}</span>{% endif %}
+          </div>
+          <figcaption>
+            <p class="sz">Method {{ loop.index }} of {{ facilities.instruments | length }}</p>
+            <h3>{{ i.title }}</h3>
+            <p>{{ i.text }}</p>
+            <p><a href="/technology/#{{ i.id }}">More on this method →</a></p>
+          </figcaption>
+        </figure>
+      {% endfor %}
+      </div>
+      <div class="ctl">
+        <button type="button" class="playpause" aria-label="Pause the slideshow"><span aria-hidden="true">❚❚</span></button>
+        <div class="dots scales">
+        {% for i in facilities.instruments %}<button type="button"{% if loop.first %} aria-current="true"{% endif %}><span>{{ i.short }}</span></button>{% endfor %}
+        </div>
+      </div>
+    </div>

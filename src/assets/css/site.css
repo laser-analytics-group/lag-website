@@ -365,16 +365,6 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent-bright)}
 .statement h2{font-size:1.35rem;margin-top:1.6em}
 .statement ul{padding-left:20px}
 .scaleshow .media video[controls]{object-fit:contain}
-/* V4: the scale steps look like the earlier Research buttons, with the size above each name */
-.scaleshow .dots.scales{gap:8px;justify-content:flex-start}
-.scaleshow .dots.scales button{line-height:1.25;padding:8px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-weight:600;font-size:.92rem;align-items:flex-start;gap:1px;text-align:left}
-.scaleshow .dots.scales button::before{display:none}
-.scaleshow .dots.scales button small{font-weight:400;font-size:.75rem;color:var(--ink-2)}
-.scaleshow .dots.scales button:hover{border-color:var(--accent)}
-.scaleshow .dots.scales button[aria-current="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.scaleshow .dots.scales button[aria-current="true"] small{color:var(--on-accent)}
-.scaleshow .ctl{justify-content:flex-start;align-items:center}
-@media (max-width:700px){.scaleshow .dots.scales button{font-size:.8rem;padding:6px 10px}}
 /* V4 People: larger, centred portraits */
 .people{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
 .person{flex-direction:column;align-items:center;text-align:center;padding:22px 16px 18px;gap:12px}
@@ -444,3 +434,14 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent-bright)}
 @media (max-width:600px){.facestrip img{width:48px;height:48px}}
 .contactstrip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
 .contactstrip p{margin:0}
+/* V4: the scale is the eyebrow above each story title */
+.scaleshow figcaption .sz{font-size:1.05rem;letter-spacing:.06em;color:var(--accent-bright);margin:0 0 4px}
+@media (max-width:700px){.scaleshow figcaption .sz{font-size:.92rem}}
+/* Home Technology: slideshow on wide screens, compact list on phones */
+.sec.dark .techshow figcaption{color:#e8eef2}
+.sec.dark .techshow figcaption h3{color:#fff}
+.sec.dark .techshow .dots.scales button[aria-current="true"]{color:#fff}
+@media (max-width:700px){.techshow{display:none}}
+@media (min-width:701px){#technology .techlist{display:none}}
+.sz .nocase{text-transform:none;letter-spacing:.02em}
+.scaleshow figcaption .sz span{display:inline!important;font-size:inherit;opacity:1}
