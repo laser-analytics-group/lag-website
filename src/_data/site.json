@@ -68,7 +68,7 @@
   "brand": {
     "crest": "/assets/images/brand/ucam-logo-white-text.png",
     "uniLogo": "/assets/images/brand/ucam-logo-white-text.png",
-    "cebLogo": "",
+    "cebLogo": "/assets/images/brand/ceb-roundel.png",
     "_note": "Official artwork only (University brand hub / CEB). Put files in src/assets/images/brand/ and give their paths here; empty means text links are shown."
   }
 }

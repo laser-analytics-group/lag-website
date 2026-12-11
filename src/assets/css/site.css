@@ -478,3 +478,6 @@ footer.site .brandlink img{display:block;height:40px;width:auto}
 .swcard .swbtns .btn{padding:8px 16px}
 .swcard .swbtns .btn.ghost{margin-left:0}
 .swlist a{color:inherit}
+footer.site .brandrow{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:8px}
+footer.site .brandlink.ceb{background:#fff;border-radius:50%;padding:2px}
+footer.site .brandlink.ceb img{height:44px;width:44px}
