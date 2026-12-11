@@ -66,8 +66,8 @@
   ],
   "noindex": true,
   "brand": {
-    "crest": "/assets/images/brand/ucam-logo-colour-preferred.png",
-    "uniLogo": "/assets/images/brand/ucam-logo-colour-preferred.png",
+    "crest": "/assets/images/brand/ucam-logo-white-text.png",
+    "uniLogo": "/assets/images/brand/ucam-logo-white-text.png",
     "cebLogo": "",
     "_note": "Official artwork only (University brand hub / CEB). Put files in src/assets/images/brand/ and give their paths here; empty means text links are shown."
   }
