@@ -1,6 +1,6 @@
 # LAG website: project plan and status
 
-**Last updated: 1 December 2026** · Owner: Clemens Kaminski · Maintained with Claude
+**Last updated: 11 December 2026** · Owner: Clemens Kaminski · Maintained with Claude
 
 This file is the master copy of the plan. Because it lives in the repository, every
 change to it is recorded: click **History** above to see earlier versions and who changed what.
@@ -10,6 +10,33 @@ Draft site: https://laser-analytics-group.github.io/lag-website/ (hidden from se
 Editors' guide: [EDITING.md](../EDITING.md)
 
 ---
+
+## 0. Versions to choose from (11 December 2026)
+
+Four versions of the site can be compared side by side. All are hidden from search engines.
+Clemens picks which one goes to the root address; switching takes a few minutes.
+
+| Version | Address | What it is |
+| --- | --- | --- |
+| 1 | https://www.kaminskilab.org/ | First draft (branch `main`) |
+| 2 | https://www.kaminskilab.org/v2/ | Merge of the first draft with the team's ideas (branch `version-2`) |
+| 3 | https://www.kaminskilab.org/v3/ | Single scrolling Home in six sections (branch `version-3`) |
+| 4 | https://www.kaminskilab.org/v4/ | Version 3 with the colleagues' feedback applied (branch `version-4`) |
+
+**Version 4 changes (colleagues' comments on version 3, 11 Dec 2026):**
+- [x] Menu opens the full pages; the scrolling Home stays as the overview. Logo always goes to the top of Home.
+- [x] "← All news" link at the top of every news story.
+- [x] Classic software: one link to the downloads instead of a link on every item.
+- [x] Research projects: "Read the story" is a small text link, shown only where a story exists; "Pick a topic" filter removed.
+- [x] Dark look on every page and section, whatever the visitor's light/dark setting.
+- [x] Footer in the site's dark and teal palette instead of navy.
+- [x] Home Publications: topic chips that open the filtered list; search hints now FLIM, amyloid, neuron.
+- [x] Publications: search help cut to one line.
+- [x] Accessibility statement (University of Cambridge template wording) and privacy notice written; footer links kept.
+- [x] Line break after "How does life work?" on wide screens.
+- [x] The scales slideshow is now the same on Home and Research; movies play on both, and show play controls if a browser blocks autoplay.
+- [x] People: one "Join us" box, at the end of the page.
+- [ ] Review the accessibility statement and privacy notice (Clemens), then re-test before launch.
 
 ## 1. Where we are
 
@@ -136,6 +163,8 @@ https://claude.ai/artifact/JyE7trYyKXsNHRgRgare21 . The old-to-new URL map is al
 in `src/_redirects`.
 
 ## Change log
+
+- 11 Dec 2026: Version 4 published at /v4/ with the colleagues' feedback on version 3 (see section 0). Accessibility statement and privacy notice written.
 
 - 1 Dec 2026 (later): 273 of 276 papers now have DOIs and link straight to the paper; 223 abstracts are searched (not shown), loaded only when someone types. GitHub job "Fetch DOIs and abstracts" (Actions tab, Run workflow) tops them up. Topic suggestions from abstracts in docs/topic-suggestions.md.
 

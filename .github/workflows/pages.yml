@@ -30,11 +30,11 @@ jobs:
       # When a custom domain is set up, remove --pathprefix.
       # - run: npx @11ty/eleventy --pathprefix=/${{ github.event.repository.name }}/
       - run: npx @11ty/eleventy 
-      # Preview versions for colleagues, served at /v2/ and /v3/ (all pages carry noindex).
+      # Preview versions for colleagues, served at /v2/, /v3/ and /v4/ (all pages carry noindex).
       # Each is built from its own branch. Version 1 (this branch, main) stays at the root.
       - name: Build preview versions
         run: |
-          for v in 2 3; do
+          for v in 2 3 4; do
             git fetch --depth=1 origin "version-$v"
             git worktree add "../v$v" FETCH_HEAD
             (cd "../v$v" && npm ci && npx @11ty/eleventy --pathprefix="/v$v/" --output="$GITHUB_WORKSPACE/_site/v$v")
