@@ -448,12 +448,12 @@
         },
         {
           "name": "Professor David Fairen-Jimenez",
-          "topic": "Metal-organic frameworks (MOFs) for drug delivery",
+          "topic": "Metal-organic frameworks for drug delivery",
           "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-david-fairen-jimenez/"
         },
         {
           "name": "Professor Ljiljana Fruk",
-          "topic": "Organoid imaging and diagnostics; nanoparticle delivery",
+          "topic": "Organoid imaging, diagnostics and nanoparticle delivery",
           "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-ljiljana-fruk/"
         },
         {
@@ -469,35 +469,35 @@
       ]
     },
     {
-      "title": "Cambridge",
+      "title": "Elsewhere in Cambridge",
       "items": [
         {
           "name": "Dr Edward Avezov",
-          "where": "UK Dementia Research Institute at Cambridge",
+          "where": "UK Dementia Research Institute, Cambridge",
           "topic": "Organelle dynamics",
           "url": "https://www.ukdri.ac.uk/team/edward-avezov"
         },
         {
           "name": "Professor Melody Clark",
-          "where": "British Antarctic Survey",
+          "where": "British Antarctic Survey, Cambridge",
           "topic": "Biological cold adaptation",
           "url": "https://www.bas.ac.uk/profile/mscl/"
         },
         {
           "name": "Professor Colin Crump",
-          "where": "Department of Pathology",
+          "where": "Department of Pathology, University of Cambridge",
           "topic": "Virus assembly, including herpes simplex virus",
           "url": "https://www.path.cam.ac.uk/people/colin-crump"
         },
         {
           "name": "Professor Jonathan Heeney",
-          "where": "Department of Veterinary Medicine",
+          "where": "Department of Veterinary Medicine, University of Cambridge",
           "topic": "SARS-CoV-2 biology",
           "url": "https://www.vet.cam.ac.uk/directory/jlh66@cam.ac.uk"
         },
         {
           "name": "Professor Lloyd Peck FRS",
-          "where": "British Antarctic Survey",
+          "where": "British Antarctic Survey, Cambridge",
           "topic": "Biological cold adaptation",
           "url": "https://www.bas.ac.uk/profile/lspe/"
         }
@@ -507,8 +507,26 @@
       "title": "International",
       "items": [
         {
+          "name": "Professor Maria Babak",
+          "where": "Department of Chemistry, City University of Hong Kong",
+          "topic": "Materials for cancer therapy and diagnostics",
+          "url": "https://www.cityu.edu.hk/en/chem/people/academic-staff/mariavbabak"
+        },
+        {
+          "name": "Professor Miklós Erdélyi",
+          "where": "Department of Optics and Quantum Electronics, University of Szeged, Hungary",
+          "topic": "Nanoparticle uptake in cells",
+          "url": "https://titan.physx.u-szeged.hu/~adoptim/?page_id=16"
+        },
+        {
+          "name": "Professor Hongyan Sun",
+          "where": "Department of Chemistry, City University of Hong Kong",
+          "topic": "Novel fluorescent probes and biosensors",
+          "url": "https://www.cityu.edu.hk/en/chem/people/academic-staff/hysun"
+        },
+        {
           "name": "Professor Qing Yang",
-          "where": "State Key Laboratory of Modern Optical Instrumentation, Zhejiang University, China",
+          "where": "Department of Optical Engineering, Zhejiang University, China",
           "topic": "Endoscopic imaging, coherent microscopy and Fourier ptychography",
           "url": "https://person.zju.edu.cn/qingyang"
         }
