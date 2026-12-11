@@ -455,7 +455,9 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent-bright)}
 .waysin em{margin-top:auto;padding-top:6px;font-style:normal;font-weight:600;color:var(--accent)}
 .waysin a:hover{border-color:var(--accent)}
 @media (max-width:760px){.waysin{grid-template-columns:1fr}}
-.techshow figcaption h3.sz{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:1.25rem;margin:0 0 8px}
+/* method titles look exactly like the scale eyebrow (CELL · 10-100 µm) */
+.sec.dark .techshow figcaption h3.sz,.techshow figcaption h3.sz{font-family:inherit;font-weight:600;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-bright);line-height:inherit;margin:0 0 4px}
+@media (max-width:700px){.techshow figcaption h3.sz{font-size:.92rem}}
 /* Contact pages: the same Get in touch tabs on Join us, Work with us and Visit us */
 .contacttabs{background:var(--bg-soft);border-bottom:1px solid var(--line)}
 .contacttabs .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding-top:16px;padding-bottom:16px}
