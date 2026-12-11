@@ -84,7 +84,7 @@
       "title": "PhD students",
       "members": [
         {
-          "name": "S.E. Cesar-Alberi",
+          "name": "Stephora E. Cesar-Alberi",
           "role": "PhD student",
           "college": "Fitzwilliam College",
           "email": "sec212@cam.ac.uk",
@@ -108,6 +108,17 @@
           "photo": "/assets/images/people/people-delong.jpg"
         },
         {
+          "name": "Liangliang Huang",
+          "role": "Visiting PhD student",
+          "college": "Zhejiang University (Qing Yang lab)",
+          "expertise": "Computational microscopy and Fourier ptychography.",
+          "areas": [
+            "microscopy",
+            "computing"
+          ],
+          "photo": "/assets/images/people/people-liangliang.jpg"
+        },
+        {
           "name": "Yuetong Jia",
           "role": "PhD student",
           "email": "yj368@cam.ac.uk",
@@ -125,6 +136,18 @@
           "role": "PhD student",
           "college": "Darwin College",
           "email": "rm994@cam.ac.uk"
+        },
+        {
+          "name": "Thomas Stowell",
+          "role": "PhD student",
+          "college": "St Edmund's College",
+          "email": "tns24@cam.ac.uk",
+          "expertise": "FLIM and hyperspectral imaging for biosensing; computation and multispectral imaging.",
+          "areas": [
+            "microscopy",
+            "computing"
+          ],
+          "photo": "/assets/images/people/people-tom.jpg"
         }
       ]
     }
@@ -406,6 +429,74 @@
     {
       "id": "computing",
       "label": "Software and computing"
+    }
+  ],
+  "collaborators": [
+    {
+      "title": "Within our department",
+      "items": [
+        {
+          "name": "Professor Ljiljana Fruk",
+          "where": "Chemical Engineering and Biotechnology, Cambridge",
+          "topic": "Organoid imaging and diagnostics; nanoparticle delivery"
+        },
+        {
+          "name": "Professor Lorenzo Di Michele",
+          "where": "Chemical Engineering and Biotechnology, Cambridge",
+          "topic": "Synthetic assembly and biomolecular condensates",
+          "url": "https://www.ceb.cam.ac.uk/staff/professor-lorenzo-di-michele"
+        },
+        {
+          "name": "Professor David Fairen-Jimenez",
+          "where": "Chemical Engineering and Biotechnology, Cambridge",
+          "topic": "Metal-organic frameworks (MOFs) for drug delivery"
+        }
+      ]
+    },
+    {
+      "title": "Cambridge",
+      "items": [
+        {
+          "name": "Professor Lloyd Peck FRS and Professor Melody Clark",
+          "where": "British Antarctic Survey",
+          "topic": "Imaging cells of Antarctic fish in the cold"
+        },
+        {
+          "name": "Dr Edward Avezov",
+          "where": "UK Dementia Research Institute at Cambridge",
+          "topic": "Organelle dynamics",
+          "url": "https://www.ukdri.ac.uk/team/edward-avezov"
+        },
+        {
+          "name": "Professor Colin Crump",
+          "where": "Department of Pathology",
+          "topic": "Virus assembly, including herpes simplex virus",
+          "url": "https://www.path.cam.ac.uk/people/colin-crump"
+        },
+        {
+          "name": "Professor Jonathan Heeney",
+          "where": "Department of Veterinary Medicine",
+          "topic": "SARS-CoV-2",
+          "url": "https://www.vet.cam.ac.uk/directory/jlh66@cam.ac.uk"
+        }
+      ]
+    },
+    {
+      "title": "UK and international",
+      "items": [
+        {
+          "name": "Professor George Gordon",
+          "where": "University of Nottingham",
+          "topic": "Coherent imaging",
+          "url": "https://www.nottingham.ac.uk/research/groups/ai/people/george.gordon"
+        },
+        {
+          "name": "Professor Qing Yang",
+          "where": "State Key Laboratory of Modern Optical Instrumentation, Zhejiang University, China",
+          "topic": "Endoscopic imaging, coherent microscopy and Fourier ptychography",
+          "url": "https://person.zju.edu.cn/qingyang"
+        }
+      ]
     }
   ]
 }

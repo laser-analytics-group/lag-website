@@ -382,3 +382,17 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent-bright)}
 .techcta:hover{border-color:var(--accent)}
 .techcta:hover .arrow{transform:translateX(4px)}
 @media (prefers-reduced-motion:reduce){.techcta .arrow{transition:none}}
+/* V4 People: larger, centred portraits */
+.people{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.person{flex-direction:column;align-items:center;text-align:center;padding:22px 16px 18px;gap:12px}
+.person img,.person .avatar{flex:none;width:150px;height:150px;max-width:none;border-radius:50%;object-fit:cover;object-position:50% 40%;border:3px solid var(--accent-bright)}
+.person .avatar{font-size:2rem;border-color:var(--line)}
+.person div{align-items:center}
+/* Collaborators */
+.collabgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:8px}
+.collabgrid h3{font-size:1.05rem;color:var(--accent);font-family:Inter,system-ui,sans-serif;letter-spacing:.03em;text-transform:uppercase;margin-bottom:10px}
+.collabgrid ul{list-style:none;padding:0;margin:0}
+.collabgrid li{padding:10px 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:1px}
+.collabgrid b a{color:var(--ink);text-decoration-color:var(--accent-bright)}
+.collabgrid .where{color:var(--ink-2);font-size:.9rem}
+.collabgrid .topic{font-size:.92rem}
