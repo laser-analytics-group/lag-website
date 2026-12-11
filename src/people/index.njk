@@ -59,6 +59,7 @@ description: "The people of the Laser Analytics Group and our partner, the Molec
 
 
 <section class="band soft"><div class="wrap narrow partner">
+  {% if people.partner.photo %}<img src="{{ people.partner.photo }}?v={{ build.v }}" alt="Portrait of Gabriele Kaminski Schierle" width="480" height="480">{% endif %}
   <div>
     <span class="tag">Partner group</span>
     <h2>{{ people.partner.name }}</h2>

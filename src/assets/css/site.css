@@ -407,3 +407,6 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--accent-bright)}
 .person{scroll-margin-top:110px}
 .person:target{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
 .techlist li:last-child:nth-child(3n+1){grid-column:1/-1}
+.partner{display:flex;gap:32px;align-items:center}
+.partner img{flex:0 0 180px;width:180px;height:180px;border-radius:50%;object-fit:cover;border:3px solid var(--accent-bright)}
+@media (max-width:640px){.partner{flex-direction:column;align-items:flex-start}.partner img{width:150px;height:150px;flex-basis:auto}}
