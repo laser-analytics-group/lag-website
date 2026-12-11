@@ -255,11 +255,11 @@
         "Fluorescence lifetime imaging",
         "Light-sheet (SPIM, OPM)"
       ],
-      "caption": "A living nematode worm, imaged by fluorescence lifetime while it moves.",
+      "caption": "Protein amyloids inside a living nematode worm, imaged by fluorescence lifetime.",
       "type": "video",
       "src": "/assets/video/home-gallery-worm-flim.mp4",
       "poster": "/assets/images/home/home-gallery-worm-flim.jpg",
-      "alt": "Fluorescence lifetime movie of a living nematode worm moving"
+      "alt": "Fluorescence lifetime movie of protein amyloids inside a living nematode worm"
     }
   ]
 }
