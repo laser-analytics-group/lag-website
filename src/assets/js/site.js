@@ -156,3 +156,25 @@ if (location.hash.length > 1) {
   const set = () => document.documentElement.style.setProperty("--hdr", hdr.offsetHeight + "px");
   set(); addEventListener("resize", set);
 })();
+
+// Section tabs: when the tab bar is stuck under the menu and you switch tab,
+// open the other page with the tab bar at the top, instead of back at the banner.
+(() => {
+  const bar = document.querySelector(".contacttabs");
+  if (!bar) return;
+  const hdr = () => (document.querySelector("header.group") || {}).offsetHeight || 0;
+  // where the bar sits before it sticks: just below the banner above it
+  const staticTop = () => { const prev = bar.previousElementSibling; return prev ? prev.getBoundingClientRect().bottom + scrollY : 0; };
+  try {
+    if (sessionStorage.getItem("keepTabs")) {
+      sessionStorage.removeItem("keepTabs");
+      if (!location.hash) { const y = staticTop() - hdr(); addEventListener("load", () => scrollTo(0, y)); scrollTo(0, y); }
+    }
+  } catch (e) {}
+  bar.addEventListener("click", (ev) => {
+    const a = ev.target.closest("ul a");
+    if (!a) return;
+    // stuck = the page is scrolled past the bar's own place
+    if (scrollY >= staticTop() - hdr() - 2) { try { sessionStorage.setItem("keepTabs", "1"); } catch (e) {} }
+  });
+})();

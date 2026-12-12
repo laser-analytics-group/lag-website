@@ -48,11 +48,3 @@ description: "If the technology doesn't exist, we build it. The methods we devel
 {% set ctaTitle = "Use our instruments" %}{% set ctaText = "Collaborators, clinicians and industry partners can use our instruments and expertise, from a first experiment to a joint research project." %}{% set ctaClass = "soft" %}
 {% set ctaButton = "" %}{% include "workcta.njk" %}
 
-<section class="band" id="software"><div class="wrap">
-  <h2>Software and open tools</h2>
-  <p class="lead-sm narrow">We share the tools we build, free for research.</p>
-  <ul class="swlist">
-  {% for s in software.current %}<li><b><a href="/software/#{{ s.slug }}">{{ s.name }}</a></b> <span>{{ s.what }}</span></li>{% endfor %}
-  </ul>
-  <p><a class="btn" href="/software/">Download our software</a></p>
-</div></section>
