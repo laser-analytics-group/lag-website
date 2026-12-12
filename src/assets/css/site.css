@@ -424,3 +424,4 @@ html{scroll-padding-top:calc(var(--hdr,62px) + 72px)}
 .card.news .newsthumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 30%;background:#000}
 .oldnews{margin-top:24px}.morenews{margin-top:24px;text-align:center}
 .slidefig{display:contents;margin:0}
+[tabindex="-1"]:focus{outline:none}

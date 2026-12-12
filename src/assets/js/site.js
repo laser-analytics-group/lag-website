@@ -167,7 +167,7 @@ if (location.hash.length > 1) {
   if (!bar || !main || !window.fetch || !window.history.pushState || !window.DOMParser) return;
   const hdr = () => (document.querySelector("header.group") || {}).offsetHeight || 0;
   const barTop = () => { const prev = bar.previousElementSibling; return prev ? prev.getBoundingClientRect().bottom + scrollY : 0; };
-  const swap = (url, push) => fetch(url).then((r) => { if (!r.ok) throw r; return r.text(); }).then((html) => {
+  const swap = (url, push, kbd) => fetch(url).then((r) => { if (!r.ok) throw r; return r.text(); }).then((html) => {
     const doc = new DOMParser().parseFromString(html, "text/html");
     const nbar = doc.querySelector("#main .contacttabs");
     if (!nbar || nbar.getAttribute("aria-label") !== bar.getAttribute("aria-label")) throw 0;
@@ -182,8 +182,9 @@ if (location.hash.length > 1) {
     if (push) history.pushState({ tabs: true }, "", url);
     if (stuck) scrollTo(0, barTop() - hdr());
     initLazy(main);
+    // keyboard users continue in the new content; mouse and touch users keep no focus ring
     const h = main.querySelector("h1, h2");
-    if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+    if (h && kbd) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
   }).catch(() => { location.href = url; });
   history.replaceState({ tabs: true }, "");
   bar.addEventListener("click", (ev) => {
@@ -191,7 +192,8 @@ if (location.hash.length > 1) {
     if (!a || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey || ev.button) return;
     ev.preventDefault();
     if (a.getAttribute("aria-current") === "page") return;
-    swap(a.href, true);
+    swap(a.href, true, ev.detail === 0);
+    a.blur();
   }, true);
   addEventListener("popstate", (ev) => { if (ev.state && ev.state.tabs) swap(location.href, false); });
 })();
