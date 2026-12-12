@@ -31,7 +31,7 @@ The project brings together biology, physics, engineering and chemistry. It was 
 - [Sky News feature](https://youtu.be/6cZo0WnwTyE)
 - [BAS press release: Cambridge researchers look inside living Antarctic cells for first time](https://www.bas.ac.uk/news/cambridge-researchers-look-inside-living-antarctic-cells-for-first-time/)
 - [Video: Unlocking Life's Frozen Secrets](https://youtu.be/cK2DdWLsbes?t=27)
-- [CEB news: Life in extreme cold](https://www.ceb.cam.ac.uk/news/life-in-extreme-cold-study)
+- [CEB news: Cambridge scientists embark on pioneering Antarctic research to unlock life's secrets in extreme cold](https://www.ceb.cam.ac.uk/node/7071091)
 - [UKRI: first projects from the new interdisciplinary scheme](https://www.ukri.org/news/first-projects-from-ukris-new-interdisciplinary-scheme-announced/)
 
 Interested in working with us on low-temperature imaging? [Get in touch](/work-with-us/).
