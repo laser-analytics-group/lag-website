@@ -2,7 +2,7 @@
     <div class="showcase scaleshow" data-showcase role="region" aria-roledescription="carousel" aria-label="From molecule to organism">
       <div class="slides" aria-live="off">
       {% for g in home.scaleShow %}
-        <figure id="scale-{{ g.id }}" class="slide{% if loop.first %} on{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ g.label }}, {{ loop.index }} of {{ home.scaleShow | length }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
+        <div id="scale-{{ g.id }}" class="slide{% if loop.first %} on{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ g.label }}, {{ loop.index }} of {{ home.scaleShow | length }}"{% if not loop.first %} aria-hidden="true"{% endif %}><figure class="slidefig">
           <div class="media">
           {# only the first picture loads with the page; later ones carry a relative data- path that the script resolves #}
           {% if g.type == "video" %}<video src="{{ g.src }}" {% if loop.first %}poster="{{ g.poster }}"{% else %}data-poster="{{ g.poster | replace('/assets/', 'assets/') }}"{% endif %} muted loop playsinline preload="none" aria-label="{{ g.alt }}"></video>
@@ -15,7 +15,7 @@
             {% if g.question %}<h3>{{ g.question }}</h3>{% endif %}
             <p>{{ g.text }}</p>
           </figcaption>
-        </figure>
+        </figure></div>
       {% endfor %}
       </div>
       <div class="ctl">

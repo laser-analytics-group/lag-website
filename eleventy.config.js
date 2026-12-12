@@ -1,4 +1,5 @@
 import { HtmlBasePlugin } from "@11ty/eleventy";
+import { existsSync } from "node:fs";
 
 export default function (eleventyConfig) {
   // Rewrites root-relative links (/assets/..., /news/...) when the site is served from a sub-path,
@@ -14,6 +15,11 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("news", (api) =>
     api.getFilteredByGlob("src/news/*.md").sort((a, b) => b.date - a.date)
   );
+  // Use a smaller copy from /assets/images/thumbs/ when one exists (for cards and lists)
+  eleventyConfig.addFilter("thumb", (src) => {
+    const t = String(src || "").replace("/assets/images/", "/assets/images/thumbs/");
+    return t !== src && existsSync("src" + t) ? t : src;
+  });
   eleventyConfig.addFilter("head", (arr, n) => (arr || []).slice(0, n));
   eleventyConfig.addFilter("initials", (name) => { const w = String(name).replace(/^(Dr\.?|Professor|Prof\.?)\s+/i, "").split(/\s+/).filter(Boolean); return ((w[0]||"")[0] + (w.length > 1 ? w[w.length-1][0] : "")).toUpperCase(); });
   eleventyConfig.addFilter("niceDate", (d) =>

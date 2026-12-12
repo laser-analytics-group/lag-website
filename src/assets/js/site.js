@@ -16,17 +16,6 @@ if (hero && pause) {
   });
 }
 
-// Software banner: pause the panning code image
-const pan = document.querySelector(".codepan"), panBtn = document.querySelector(".pan-pause");
-if (pan && panBtn) {
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) panBtn.hidden = true;
-  panBtn.addEventListener("click", () => {
-    const p = pan.classList.toggle("paused");
-    panBtn.textContent = p ? "Play animation" : "Pause animation";
-    panBtn.setAttribute("aria-pressed", String(p));
-  });
-}
-
 // People: filter by expertise
 const abtns = [...document.querySelectorAll(".finder [data-area]")];
 if (abtns.length) {
@@ -87,8 +76,9 @@ if (plist) {
 }
 
 // Play inline movies only while they are on screen (saves data); none if reduced motion is requested
-const lazy = [...document.querySelectorAll("video[data-lazyplay]")];
-if (lazy.length) {
+const initLazy = (root) => {
+  const lazy = [...root.querySelectorAll("video[data-lazyplay]")];
+  if (!lazy.length) return;
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (still || !("IntersectionObserver" in window)) {
     lazy.forEach((v) => { v.controls = true; v.preload = "metadata"; });
@@ -99,7 +89,8 @@ if (lazy.length) {
     }), { rootMargin: "200px" });
     lazy.forEach((v) => io.observe(v));
   }
-}
+};
+initLazy(document);
 
 // Seen in our lab: fade between examples, dots to jump, swipe on phones, pause on hover, focus or the button
 document.querySelectorAll("[data-showcase]").forEach((box) => {
@@ -157,58 +148,6 @@ if (location.hash.length > 1) {
   set(); addEventListener("resize", set);
 })();
 
-// Section tabs: when the tab bar is stuck under the menu and you switch tab,
-// open the other page with the tab bar at the top, instead of back at the banner.
-(() => {
-  const bar = document.querySelector(".contacttabs");
-  if (!bar) return;
-  const hdr = () => (document.querySelector("header.group") || {}).offsetHeight || 0;
-  // where the bar sits before it sticks: just below the banner above it
-  const staticTop = () => { const prev = bar.previousElementSibling; return prev ? prev.getBoundingClientRect().bottom + scrollY : 0; };
-  try {
-    if (sessionStorage.getItem("keepTabs")) {
-      sessionStorage.removeItem("keepTabs");
-      if (!location.hash) { const y = staticTop() - hdr(); addEventListener("load", () => scrollTo(0, y)); scrollTo(0, y); }
-    }
-  } catch (e) {}
-  bar.addEventListener("click", (ev) => {
-    const a = ev.target.closest("ul a");
-    if (!a) return;
-    // stuck = the page is scrolled past the bar's own place
-    if (scrollY >= staticTop() - hdr() - 2) { try { sessionStorage.setItem("keepTabs", "1"); } catch (e) {} }
-  });
-})();
-
-// Shared banner movie: when you switch tab (Technology/Software, the Contact tabs),
-// carry on from where it was instead of starting again.
-(() => {
-  const bar = document.querySelector(".contacttabs");
-  const vid = document.querySelector(".hero video");
-  if (!bar || !vid) return;
-  const name = () => { const s = vid.currentSrc || (vid.querySelector("source") || {}).src || ""; return s.split("/").pop(); };
-  bar.addEventListener("click", (ev) => {
-    if (!ev.target.closest("ul a")) return;
-    try { sessionStorage.setItem("bannerTime", JSON.stringify({ f: name(), t: vid.currentTime, p: vid.paused, at: Date.now() })); } catch (e) {}
-  });
-  let saved = null;
-  try { saved = JSON.parse(sessionStorage.getItem("bannerTime") || "null"); sessionStorage.removeItem("bannerTime"); } catch (e) {}
-  if (!saved || Date.now() - saved.at > 60000) return;
-  const resume = () => {
-    if (name() !== saved.f || !vid.duration) return;
-    let t = saved.t + (saved.p ? 0 : (Date.now() - saved.at) / 1000);
-    vid.currentTime = t % vid.duration;
-  };
-  if (saved.p) {
-    // it was paused: keep it paused on the new page
-    const hold = () => { vid.pause(); const btn = document.querySelector(".hero .pause"); if (btn) { btn.textContent = "Play movie"; btn.setAttribute("aria-pressed", "true"); } };
-    vid.removeAttribute("autoplay"); hold();
-    vid.addEventListener("play", hold, { once: true });
-    const btn = document.querySelector(".hero .pause");
-    if (btn) btn.addEventListener("click", () => vid.removeEventListener("play", hold), { capture: true, once: true });
-  }
-  if (vid.readyState >= 1) resume(); else vid.addEventListener("loadedmetadata", resume, { once: true });
-})();
-
 // News: older stories are folded away behind a button (and opened if a link points at one)
 (() => {
   const box = document.getElementById("older-news");
@@ -218,4 +157,41 @@ if (location.hash.length > 1) {
   btn.addEventListener("click", () => { open(); const first = box.querySelector("a"); if (first) first.focus(); });
   const h = location.hash.slice(1);
   if (h && (h === "older-news" || box.querySelector('[id="' + CSS.escape(h) + '"]'))) { open(); const el = document.getElementById(h); if (el) el.scrollIntoView(); }
+})();
+
+// Section tabs switch in place: only the content below the tab bar changes, so the banner
+// movie above it keeps running and the page does not jump. Plain links still work without this.
+(() => {
+  const bar = document.querySelector(".contacttabs");
+  const main = document.getElementById("main");
+  if (!bar || !main || !window.fetch || !window.history.pushState || !window.DOMParser) return;
+  const hdr = () => (document.querySelector("header.group") || {}).offsetHeight || 0;
+  const barTop = () => { const prev = bar.previousElementSibling; return prev ? prev.getBoundingClientRect().bottom + scrollY : 0; };
+  const swap = (url, push) => fetch(url).then((r) => { if (!r.ok) throw r; return r.text(); }).then((html) => {
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    const nbar = doc.querySelector("#main .contacttabs");
+    if (!nbar || nbar.getAttribute("aria-label") !== bar.getAttribute("aria-label")) throw 0;
+    const stuck = scrollY >= barTop() - hdr() - 2;
+    while (bar.nextSibling) bar.nextSibling.remove();
+    let n = nbar.nextSibling;
+    while (n) { const next = n.nextSibling; main.appendChild(document.importNode(n, true)); n = next; }
+    bar.querySelector("ul").innerHTML = nbar.querySelector("ul").innerHTML;
+    document.title = doc.title;
+    const desc = doc.querySelector('meta[name="description"]'), mine = document.querySelector('meta[name="description"]');
+    if (desc && mine) mine.content = desc.content;
+    if (push) history.pushState({ tabs: true }, "", url);
+    if (stuck) scrollTo(0, barTop() - hdr());
+    initLazy(main);
+    const h = main.querySelector("h1, h2");
+    if (h) { h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+  }).catch(() => { location.href = url; });
+  history.replaceState({ tabs: true }, "");
+  bar.addEventListener("click", (ev) => {
+    const a = ev.target.closest("ul a");
+    if (!a || ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey || ev.button) return;
+    ev.preventDefault();
+    if (a.getAttribute("aria-current") === "page") return;
+    swap(a.href, true);
+  }, true);
+  addEventListener("popstate", (ev) => { if (ev.state && ev.state.tabs) swap(location.href, false); });
 })();

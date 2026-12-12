@@ -2,7 +2,7 @@
     <div class="showcase scaleshow techshow" data-showcase role="region" aria-roledescription="carousel" aria-label="Methods we develop">
       <div class="slides" aria-live="off">
       {% for i in facilities.instruments %}
-        <figure id="tech-{{ i.id }}" class="slide{% if loop.first %} on{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ i.title }}, {{ loop.index }} of {{ facilities.instruments | length }}"{% if not loop.first %} aria-hidden="true"{% endif %}>
+        <div id="tech-{{ i.id }}" class="slide{% if loop.first %} on{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ i.title }}, {{ loop.index }} of {{ facilities.instruments | length }}"{% if not loop.first %} aria-hidden="true"{% endif %}><figure class="slidefig">
           {% if i.showVideo %}<div class="media">
           <video src="{{ i.video }}" {% if loop.first %}poster="{{ i.image }}"{% else %}data-poster="{{ i.image | replace('/assets/', 'assets/') }}"{% endif %} muted loop playsinline preload="none" aria-label="{{ i.alt }}"></video>
           {% if i.caption %}<span class="cap">{{ i.caption }}</span>{% endif %}
@@ -14,7 +14,7 @@
             <h3 class="sz">{{ i.eyebrow }}</h3>
             <p>{{ i.text }}</p>
           </figcaption>
-        </figure>
+        </figure></div>
       {% endfor %}
       </div>
       <div class="ctl">

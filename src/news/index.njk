@@ -12,11 +12,11 @@ intro: "What we have been up to, and ways for everyone to explore life inside ce
 <section class="band"><div class="wrap">
   <h2>Latest news</h2>
   <div class="cards three">
-    {% for n in collections.news %}{% if loop.index <= 6 %}<a class="card news" id="{{ n.fileSlug }}" href="{{ n.url }}">{% if n.data.image %}<img class="newsthumb" src="{{ n.data.image }}" alt="" loading="lazy">{% endif %}<div class="body"><span class="tag">{{ n.data.category }}</span><h3>{{ n.data.title }}</h3><p>{{ n.data.summary }}</p><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time></div></a>{% endif %}{% endfor %}
+    {% for n in collections.news %}{% if loop.index <= 6 %}<a class="card news" id="{{ n.fileSlug }}" href="{{ n.url }}">{% if n.data.image %}<img class="newsthumb" src="{{ n.data.image | thumb }}" alt="" loading="lazy">{% endif %}<div class="body"><span class="tag">{{ n.data.category }}</span><h3>{{ n.data.title }}</h3><p>{{ n.data.summary }}</p><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time></div></a>{% endif %}{% endfor %}
   </div>
   {% if collections.news.length > 6 %}
   <div class="cards three oldnews" id="older-news" hidden>
-    {% for n in collections.news %}{% if loop.index > 6 %}<a class="card news" id="{{ n.fileSlug }}" href="{{ n.url }}">{% if n.data.image %}<img class="newsthumb" src="{{ n.data.image }}" alt="" loading="lazy">{% endif %}<div class="body"><span class="tag">{{ n.data.category }}</span><h3>{{ n.data.title }}</h3><p>{{ n.data.summary }}</p><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time></div></a>{% endif %}{% endfor %}
+    {% for n in collections.news %}{% if loop.index > 6 %}<a class="card news" id="{{ n.fileSlug }}" href="{{ n.url }}">{% if n.data.image %}<img class="newsthumb" src="{{ n.data.image | thumb }}" alt="" loading="lazy">{% endif %}<div class="body"><span class="tag">{{ n.data.category }}</span><h3>{{ n.data.title }}</h3><p>{{ n.data.summary }}</p><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time></div></a>{% endif %}{% endfor %}
   </div>
   <p class="morenews"><button type="button" class="btn ghost" aria-controls="older-news" aria-expanded="false">Show older news ({{ collections.news.length - 6 }})</button></p>
   {% endif %}
