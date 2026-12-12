@@ -208,3 +208,14 @@ if (location.hash.length > 1) {
   }
   if (vid.readyState >= 1) resume(); else vid.addEventListener("loadedmetadata", resume, { once: true });
 })();
+
+// News: older stories are folded away behind a button (and opened if a link points at one)
+(() => {
+  const box = document.getElementById("older-news");
+  const btn = document.querySelector(".morenews button");
+  if (!box || !btn) return;
+  const open = () => { box.hidden = false; btn.setAttribute("aria-expanded", "true"); btn.parentElement.hidden = true; };
+  btn.addEventListener("click", () => { open(); const first = box.querySelector("a"); if (first) first.focus(); });
+  const h = location.hash.slice(1);
+  if (h && (h === "older-news" || box.querySelector('[id="' + CSS.escape(h) + '"]'))) { open(); const el = document.getElementById(h); if (el) el.scrollIntoView(); }
+})();
