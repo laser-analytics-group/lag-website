@@ -178,3 +178,33 @@ if (location.hash.length > 1) {
     if (scrollY >= staticTop() - hdr() - 2) { try { sessionStorage.setItem("keepTabs", "1"); } catch (e) {} }
   });
 })();
+
+// Shared banner movie: when you switch tab (Technology/Software, the Contact tabs),
+// carry on from where it was instead of starting again.
+(() => {
+  const bar = document.querySelector(".contacttabs");
+  const vid = document.querySelector(".hero video");
+  if (!bar || !vid) return;
+  const name = () => { const s = vid.currentSrc || (vid.querySelector("source") || {}).src || ""; return s.split("/").pop(); };
+  bar.addEventListener("click", (ev) => {
+    if (!ev.target.closest("ul a")) return;
+    try { sessionStorage.setItem("bannerTime", JSON.stringify({ f: name(), t: vid.currentTime, p: vid.paused, at: Date.now() })); } catch (e) {}
+  });
+  let saved = null;
+  try { saved = JSON.parse(sessionStorage.getItem("bannerTime") || "null"); sessionStorage.removeItem("bannerTime"); } catch (e) {}
+  if (!saved || Date.now() - saved.at > 60000) return;
+  const resume = () => {
+    if (name() !== saved.f || !vid.duration) return;
+    let t = saved.t + (saved.p ? 0 : (Date.now() - saved.at) / 1000);
+    vid.currentTime = t % vid.duration;
+  };
+  if (saved.p) {
+    // it was paused: keep it paused on the new page
+    const hold = () => { vid.pause(); const btn = document.querySelector(".hero .pause"); if (btn) { btn.textContent = "Play movie"; btn.setAttribute("aria-pressed", "true"); } };
+    vid.removeAttribute("autoplay"); hold();
+    vid.addEventListener("play", hold, { once: true });
+    const btn = document.querySelector(".hero .pause");
+    if (btn) btn.addEventListener("click", () => vid.removeEventListener("play", hold), { capture: true, once: true });
+  }
+  if (vid.readyState >= 1) resume(); else vid.addEventListener("loadedmetadata", resume, { once: true });
+})();
