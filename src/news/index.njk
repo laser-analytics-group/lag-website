@@ -3,7 +3,12 @@ layout: base.njk
 title: News and outreach
 intro: "What we have been up to, and ways for everyone to explore life inside cells."
 ---
-<div class="pagehead banner"><img class="pbimg" src="/assets/images/banners/banner-news.jpg" alt=""><div class="wrap"><h1>{{ title }}</h1><p class="lead-sm">{{ intro }}</p></div></div>
+<section class="hero hero-sm newshero">
+  <video class="hero-media" autoplay muted loop playsinline poster="/assets/images/banners/news-banner.jpg" aria-label="A researcher aligning a green laser, then children doing chemistry at an outreach day"><source src="/assets/video/news-banner.mp4" type="video/mp4"></video>
+  <button class="pause" aria-pressed="false">Pause movie</button>
+  <div class="shade"></div>
+  <div class="wrap hero-text"><h1>{{ title }}</h1><p class="lead">{{ intro }}</p></div>
+</section>
 <section class="band"><div class="wrap">
   <h2>Latest news</h2>
   <div class="cards three">

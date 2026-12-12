@@ -148,3 +148,11 @@ if (location.hash.length > 1) {
   const t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
   if (t && t.classList.contains("person")) addEventListener("load", () => t.scrollIntoView({ block: "center" }));
 }
+
+// Section tab bars stick just under the main menu: track the menu's height
+(() => {
+  const hdr = document.querySelector("header.group");
+  if (!hdr) return;
+  const set = () => document.documentElement.style.setProperty("--hdr", hdr.offsetHeight + "px");
+  set(); addEventListener("resize", set);
+})();
