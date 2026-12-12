@@ -28,7 +28,7 @@
           "name": "Dr Anne-Pia Marty",
           "role": "EPSRC Doctoral Prize Fellow",
           "email": "apmm3@cam.ac.uk",
-          "expertise": "Cold microscopy and how cells adapt to the cold.",
+          "expertise": "Studying cold-adapted biological systems.",
           "areas": [
             "biology"
           ],
@@ -39,7 +39,7 @@
           "role": "Postdoctoral researcher",
           "college": "College Research Associate, Wolfson College",
           "email": "ar2368@cam.ac.uk",
-          "expertise": "Single-molecule microscopy and DNA-PAINT.",
+          "expertise": "Quantitative single-molecule microscopy and DNA-PAINT.",
           "areas": [
             "instruments",
             "computing"
@@ -51,7 +51,7 @@
           "role": "Postdoctoral researcher",
           "college": "Rokos PDRA, Queens' College",
           "email": "fwv21@cam.ac.uk",
-          "expertise": "Cell biology: RNA-binding proteins and how axons are organised.",
+          "expertise": "Cold adaptation and cytoskeleton biophysics.",
           "areas": [
             "biology"
           ],
@@ -62,7 +62,7 @@
           "role": "Assistant Research Professor",
           "college": "Senior Member, Robinson College",
           "email": "ew535@cam.ac.uk",
-          "expertise": "Computational microscopy, SIM and automated imaging.",
+          "expertise": "Computational and automated microscopy.",
           "areas": [
             "instruments",
             "computing"
@@ -73,7 +73,7 @@
           "name": "Dr Yutong Yuan",
           "role": "Postdoctoral researcher",
           "email": "yy498@cam.ac.uk",
-          "expertise": "Single-particle tracking and protein dynamics inside cells.",
+          "expertise": "Quantification of protein dynamics in living cells.",
           "areas": [
             "biology",
             "computing"
@@ -93,14 +93,15 @@
           "photo": "/assets/images/people/people-stephora.jpg",
           "areas": [
             "computing"
-          ]
+          ],
+          "expertise": "Automated microscopy to study infectious disease."
         },
         {
           "name": "Stephen Devlin",
           "role": "PhD student",
           "college": "Sidney Sussex College",
           "email": "sd2030@cam.ac.uk",
-          "expertise": "Design engineering.",
+          "expertise": "Robotic microscopy to study biological phase separation.",
           "areas": [
             "instruments",
             "computing"
@@ -114,7 +115,8 @@
           "photo": "/assets/images/people/people-delong.jpg",
           "areas": [
             "computing"
-          ]
+          ],
+          "expertise": "Improving speed and resolution in quantitative phase microscopy."
         },
         {
           "name": "Liangliang Huang",
@@ -134,7 +136,8 @@
           "areas": [
             "biology",
             "computing"
-          ]
+          ],
+          "expertise": "Automated phenotyping of organelle dysfunction in disease."
         },
         {
           "name": "Anmin Li",
@@ -145,7 +148,8 @@
           "areas": [
             "biology",
             "instruments"
-          ]
+          ],
+          "expertise": "High-resolution light-sheet microscopy for studying mechanisms of disease."
         },
         {
           "name": "Rebecca McClelland",
@@ -155,14 +159,15 @@
           "photo": "/assets/images/people/people-becky.jpg",
           "areas": [
             "instruments"
-          ]
+          ],
+          "expertise": "Structured illumination microscopy in extreme environments."
         },
         {
           "name": "Thomas Stowell",
           "role": "PhD student",
           "college": "St Edmund's College",
           "email": "tns24@cam.ac.uk",
-          "expertise": "FLIM and hyperspectral imaging for biosensing; computation and multispectral imaging.",
+          "expertise": "FLIM and hyperspectral imaging for functional live-cell imaging.",
           "areas": [
             "instruments",
             "computing"
@@ -532,6 +537,12 @@
           "where": "Department of Optics and Quantum Electronics, University of Szeged, Hungary",
           "topic": "Nanoparticle uptake in cells",
           "url": "https://titan.physx.u-szeged.hu/~adoptim/?page_id=16"
+        },
+        {
+          "name": "Dr Oriol Gallego",
+          "where": "Department of Medicine and Life Sciences, Universitat Pompeu Fabra, Barcelona, Spain",
+          "topic": "Yeast adaptations to extreme environments",
+          "url": "https://www.upf.edu/web/biomed/pdi/-/asset_publisher/vDntl1i7QlGn/content/gallego-moli-oriol/maximized"
         },
         {
           "name": "Professor Hongyan Sun",
