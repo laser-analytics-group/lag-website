@@ -3,6 +3,7 @@ title: Watching living Antarctic cells at sub-zero temperatures
 date: 2026-09-28
 category: Research
 summary: With the British Antarctic Survey, we have built a microscope that films proteins inside living Antarctic fish cells below 0 °C, for the first time.
+image: /assets/images/home/home-gallery-cold-mitochondria-poster.jpg
 ---
 <figure class="story-media">
 <video src="/assets/video/home-gallery-cold-mitochondria.mp4" poster="/assets/images/home/home-gallery-cold-mitochondria-poster.jpg" muted preload="none" data-lazyplay loop playsinline controls aria-label="Mitochondria and RNA machinery moving inside cold-adapted cells"></video>

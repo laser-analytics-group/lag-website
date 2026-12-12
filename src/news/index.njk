@@ -13,7 +13,7 @@ intro: "What we have been up to, and ways for everyone to explore life inside ce
   <h2>Latest news</h2>
   <div class="cards three">
     {% for n in collections.news %}
-    <a class="card news" href="{{ n.url }}"><div class="body"><span class="tag">{{ n.data.category }}</span><h3>{{ n.data.title }}</h3><p>{{ n.data.summary }}</p><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time></div></a>
+    <a class="card news" href="{{ n.url }}">{% if n.data.image %}<img class="newsthumb" src="{{ n.data.image }}" alt="" loading="lazy">{% endif %}<div class="body"><span class="tag">{{ n.data.category }}</span><h3>{{ n.data.title }}</h3><p>{{ n.data.summary }}</p><time datetime="{{ n.date.toISOString() }}">{{ n.date | niceDate }}</time></div></a>
     {% endfor %}
   </div>
 </div></section>

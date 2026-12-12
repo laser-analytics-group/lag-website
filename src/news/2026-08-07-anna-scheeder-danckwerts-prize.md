@@ -3,6 +3,7 @@ title: Anna Scheeder wins the Danckwerts Pergamon Prize for best PhD thesis
 date: 2026-08-07
 category: Group news
 summary: Our own Dr Anna Scheeder has won the department's 2026 prize for the best PhD thesis, for her super-resolution work on antibiotic nanocarriers.
+image: /assets/images/news/news-anna-scheeder-prize.jpg
 ---
 <figure class="story-media portrait"><img src="/assets/images/news/news-anna-scheeder-prize.jpg" alt="Anna Scheeder smiling and holding a bouquet of flowers in the department"><figcaption>Anna celebrating after her PhD viva.</figcaption></figure>
 
