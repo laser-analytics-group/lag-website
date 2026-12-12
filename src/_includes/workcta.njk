@@ -1,0 +1,6 @@
+{# Callout that leads to the Work with us page. Set ctaTitle, ctaText and ctaClass before including. #}
+<section class="band{% if ctaClass %} {{ ctaClass }}{% endif %}"><div class="wrap">
+  <h2>{{ ctaTitle or "Work with us" }}</h2>
+  <p class="lead-sm narrow">{{ ctaText or "Collaborators, clinicians and industry partners can work with us on research projects and use our instruments and expertise." }}</p>
+  <p><a class="btn" href="/work-with-us/">{{ ctaButton or "Partner with us or use our instruments" }}</a></p>
+</div></section>

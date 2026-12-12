@@ -3,7 +3,7 @@ layout: base.njk
 title: Publications
 description: "Search the Laser Analytics Group's publications by keyword, topic and year."
 ---
-<div class="pagehead"><div class="wrap"><h1>Publications</h1><p class="lead-sm">All {{ publications.length }} of our papers since 1995, searchable by keyword, topic and method. Click a title to find the paper.</p></div></div>
+<div class="pagehead banner"><img class="pbimg" src="/assets/images/banners/banner-publications.jpg" alt=""><div class="wrap"><h1>Publications</h1><p class="lead-sm">All {{ publications.length }} of our papers and preprints since 1995, searchable by keyword, topic and method. Click a title to find the paper.</p></div></div>
 
 <section class="band"><div class="wrap">
 {% if publications.length %}
@@ -12,23 +12,22 @@ description: "Search the Laser Analytics Group's publications by keyword, topic 
     <input id="pubq" type="search" placeholder="Title, author, journal or keyword" autocomplete="off">
     <label for="pubyear">Year</label>
     <select id="pubyear"><option value="">All years</option>{% set yrs = [] %}{% for p in publications %}{% if not (p.year in yrs) %}{% set yrs = (yrs.push(p.year), yrs) %}<option>{{ p.year }}</option>{% endif %}{% endfor %}</select>
+    <label for="pubtopic">Topic</label>
+    <select id="pubtopic"><option value="">All topics</option>{% for t in pubtopics %}<option value="{{ t.id }}">{{ t.label }}</option>{% endfor %}</select>
   </div>
-  <div class="pubtopics" role="group" aria-label="Filter by topic">
-    <button type="button" aria-pressed="true" data-t="">All topics</button>{% for t in pubtopics %}<button type="button" aria-pressed="false" data-t="{{ t.id }}">{{ t.label }}</button>{% endfor %}
-  </div>
+
   <p class="pubcount" aria-live="polite"><span id="pubn">{{ publications.length }}</span> of {{ publications.length }} publications</p>
   <ol class="publist" data-abstracts="{{ '/publications/abstracts.json' | url }}?v={{ build.v }}">
   {% for p in publications %}
     <li data-n="{{ p.n }}" data-year="{{ p.year }}" data-tags="{{ p.tags | join(' ') }}">
       <span class="ptitle"><a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}https://scholar.google.com/scholar?q={{ ('"' + p.title + '"') | urlencode }}{% endif %}">{{ p.title }}</a></span>
-      <span class="pauth">{{ p.authors | replace("Kaminski CF", "<b>Kaminski CF</b>") | safe }}</span>
+      <span class="pauth">{{ p.authors }}</span>
       <span class="pjour"><i>{{ p.journal }}</i>{% if p.volume %} {{ p.volume }}{% endif %}{% if p.pages %}, {{ p.pages }}{% endif %} ({{ p.year }})</span>
-      {% if p.tags.length %}<span class="ptags">{% for t in p.tags %}{% for x in pubtopics %}{% if x.id == t %}<span>{{ x.label }}</span>{% endif %}{% endfor %}{% endfor %}</span>{% endif %}
+      {% if p.tags.length %}<span class="ptags">{% for t in p.tags %}{% for x in pubtopics %}{% if x.id == t %}<button type="button" data-t="{{ x.id }}" title="Show all papers on {{ x.label }}">{{ x.label }}</button>{% endif %}{% endfor %}{% endfor %}</span>{% endif %}
     </li>
   {% endfor %}
   </ol>
   <p id="pubnone" class="note" hidden>No publications match. Try another word or topic.</p>
-{% else %}
-  <p class="note">How the search works: every word you type must appear somewhere in a paper's title, authors, journal, year, topic labels or abstract (we have abstracts for most papers; they are searched but not shown). Topics were assigned by hand from the titles; if a paper is in the wrong topic, please tell us or edit <code>src/_data/publications.json</code>.</p>
+  <p class="small">Topics were assigned by hand. If a paper is in the wrong topic, please <a href="mailto:{{ site.email }}">tell us</a>.</p>
 {% endif %}
 </div></section>

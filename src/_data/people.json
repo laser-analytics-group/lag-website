@@ -1,5 +1,5 @@
 {
-  "intro": "Physicists, chemists, engineers and biologists working side by side, together with our partner group in molecular neuroscience.",
+  "intro": "Physicists, biologists, chemists and engineers working side by side, together with our partner group in molecular neuroscience.",
   "pi": {
     "name": "Professor Clemens Kaminski FREng",
     "role": "Group leader",
@@ -17,7 +17,8 @@
     "name": "Molecular Neuroscience Group",
     "leader": "Professor Gabriele Kaminski Schierle, Professor of Molecular Neuroscience",
     "email": "gsk20@cam.ac.uk",
-    "text": "We work hand in hand with the Molecular Neuroscience Group, led by Gabi Kaminski Schierle. Gabi's group studies how proteins misfold and clump together in Alzheimer's, Parkinson's and other neurodegenerative diseases, using brain organoids, neurons and cell models. Together we share instruments, projects and lab meetings, so our methods meet their biology every day."
+    "text": "We work hand in hand with the Molecular Neuroscience Group, led by Gabi Kaminski Schierle. Gabi's group studies how proteins misfold and clump together in Alzheimer's, Parkinson's and other neurodegenerative diseases, using brain organoids, neurons and cell models. Together we share instruments, projects and lab meetings, so our methods meet their biology every day.",
+    "photo": "/assets/images/people/people-gabriele-kaminski-schierle.jpg"
   },
   "groups": [
     {
@@ -26,31 +27,58 @@
         {
           "name": "Dr Anne-Pia Marty",
           "role": "EPSRC Doctoral Prize Fellow",
-          "email": "apmm3@cam.ac.uk"
+          "email": "apmm3@cam.ac.uk",
+          "expertise": "Cold microscopy and how cells adapt to the cold.",
+          "areas": [
+            "biology"
+          ],
+          "photo": "/assets/images/people/people-annepia.jpg"
         },
         {
           "name": "Dr Amir Rahmani",
           "role": "Postdoctoral researcher",
           "college": "College Research Associate, Wolfson College",
-          "email": "ar2368@cam.ac.uk"
+          "email": "ar2368@cam.ac.uk",
+          "expertise": "Single-molecule microscopy and DNA-PAINT.",
+          "areas": [
+            "instruments",
+            "computing"
+          ],
+          "photo": "/assets/images/people/people-amir.jpg"
         },
         {
           "name": "Dr Francesca van Tartwijk",
           "role": "Postdoctoral researcher",
           "college": "Rokos PDRA, Queens' College",
-          "email": "fwv21@cam.ac.uk"
+          "email": "fwv21@cam.ac.uk",
+          "expertise": "Cell biology: RNA-binding proteins and how axons are organised.",
+          "areas": [
+            "biology"
+          ],
+          "photo": "/assets/images/people/people-francesca.jpg"
         },
         {
           "name": "Dr Edward Ward",
           "role": "Assistant Research Professor",
           "college": "Senior Member, Robinson College",
-          "email": "ew535@cam.ac.uk"
+          "email": "ew535@cam.ac.uk",
+          "expertise": "Computational microscopy, SIM and automated imaging.",
+          "areas": [
+            "instruments",
+            "computing"
+          ],
+          "photo": "/assets/images/people/people-edward.jpg"
         },
         {
           "name": "Dr Yutong Yuan",
           "role": "Postdoctoral researcher",
-          "college": "CDT in Connected Electronic and Photonic Systems",
-          "email": "yy498@cam.ac.uk"
+          "email": "yy498@cam.ac.uk",
+          "expertise": "Single-particle tracking and protein dynamics inside cells.",
+          "areas": [
+            "biology",
+            "computing"
+          ],
+          "photo": "/assets/images/people/people-yutong-yuan.jpg"
         }
       ]
     },
@@ -58,38 +86,88 @@
       "title": "PhD students",
       "members": [
         {
-          "name": "S.E. Cesar-Alberi",
+          "name": "Stephora E. Cesar-Alberi",
           "role": "PhD student",
           "college": "Fitzwilliam College",
-          "email": "sec212@cam.ac.uk"
+          "email": "sec212@cam.ac.uk",
+          "photo": "/assets/images/people/people-stephora.jpg",
+          "areas": [
+            "computing"
+          ]
         },
         {
           "name": "Stephen Devlin",
           "role": "PhD student",
           "college": "Sidney Sussex College",
-          "email": "sd2030@cam.ac.uk"
+          "email": "sd2030@cam.ac.uk",
+          "expertise": "Design engineering.",
+          "areas": [
+            "instruments",
+            "computing"
+          ],
+          "photo": "/assets/images/people/people-stephen.jpg"
         },
         {
           "name": "Delong Fan",
           "role": "PhD student",
-          "email": "df448@cam.ac.uk"
+          "email": "df448@cam.ac.uk",
+          "photo": "/assets/images/people/people-delong.jpg",
+          "areas": [
+            "computing"
+          ]
+        },
+        {
+          "name": "Liangliang Huang",
+          "role": "Visiting PhD student",
+          "college": "State Key Laboratory of Modern Optical Instrumentation, Zhejiang University (Qing Yang lab)",
+          "expertise": "Computational microscopy and Fourier ptychography.",
+          "areas": [
+            "computing"
+          ],
+          "photo": "/assets/images/people/people-liangliang.jpg"
         },
         {
           "name": "Yuetong Jia",
           "role": "PhD student",
-          "email": "yj368@cam.ac.uk"
+          "email": "yj368@cam.ac.uk",
+          "photo": "/assets/images/people/people-yuetong.jpg",
+          "areas": [
+            "biology",
+            "computing"
+          ]
         },
         {
           "name": "Anmin Li",
           "role": "PhD student",
           "college": "Hughes Hall",
-          "email": "al2277@cam.ac.uk"
+          "email": "al2277@cam.ac.uk",
+          "photo": "/assets/images/people/people-anmin.jpg",
+          "areas": [
+            "biology",
+            "instruments"
+          ]
         },
         {
           "name": "Rebecca McClelland",
           "role": "PhD student",
           "college": "Darwin College",
-          "email": "rm994@cam.ac.uk"
+          "email": "rm994@cam.ac.uk",
+          "photo": "/assets/images/people/people-becky.jpg",
+          "areas": [
+            "instruments"
+          ]
+        },
+        {
+          "name": "Thomas Stowell",
+          "role": "PhD student",
+          "college": "St Edmund's College",
+          "email": "tns24@cam.ac.uk",
+          "expertise": "FLIM and hyperspectral imaging for biosensing; computation and multispectral imaging.",
+          "areas": [
+            "instruments",
+            "computing"
+          ],
+          "photo": "/assets/images/people/people-tom.jpg"
         }
       ]
     }
@@ -354,5 +432,120 @@
     "email": "kes24@cam.ac.uk",
     "text": "Karen is the person who keeps the group running, and sane. She organises Clemens’s diary, our visitors, events, purchasing and paperwork, and somehow finds time to help every one of us along the way. If you want something done, or don’t know who to ask, ask Karen.",
     "photo": "/assets/images/people/people-karen-scrivener.jpg"
-  }
+  },
+  "areas": [
+    {
+      "id": "biology",
+      "label": "Biology and sample preparation"
+    },
+    {
+      "id": "instruments",
+      "label": "Instrument development"
+    },
+    {
+      "id": "computing",
+      "label": "Software and computing"
+    }
+  ],
+  "collaborators": [
+    {
+      "title": "Within our department",
+      "items": [
+        {
+          "name": "Professor Graham Christie",
+          "topic": "Bacterial spore biology",
+          "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-graham-christie/"
+        },
+        {
+          "name": "Professor Lorenzo Di Michele",
+          "topic": "Self-assembly and biomolecular condensates",
+          "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-lorenzo-di-michele/"
+        },
+        {
+          "name": "Professor David Fairen-Jimenez",
+          "topic": "Metal-organic frameworks for drug delivery",
+          "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-david-fairen-jimenez/"
+        },
+        {
+          "name": "Professor Ljiljana Fruk",
+          "topic": "Organoid imaging, diagnostics and nanoparticle delivery",
+          "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-ljiljana-fruk/"
+        },
+        {
+          "name": "Assistant Professor George Gordon",
+          "topic": "Coherent imaging",
+          "url": "https://www.ceb.cam.ac.uk/dr-george-gordon/"
+        },
+        {
+          "name": "Professor Róisín Owens",
+          "topic": "Membrane interactions",
+          "url": "https://www.ceb.cam.ac.uk/about/meet-our-academics/professor-roisin-owens/"
+        }
+      ]
+    },
+    {
+      "title": "Elsewhere in Cambridge",
+      "items": [
+        {
+          "name": "Dr Edward Avezov",
+          "where": "UK Dementia Research Institute, Cambridge",
+          "topic": "Organelle dynamics",
+          "url": "https://www.ukdri.ac.uk/team/edward-avezov"
+        },
+        {
+          "name": "Professor Melody Clark",
+          "where": "British Antarctic Survey, Cambridge",
+          "topic": "Biological cold adaptation",
+          "url": "https://www.bas.ac.uk/profile/mscl/"
+        },
+        {
+          "name": "Professor Colin Crump",
+          "where": "Department of Pathology, University of Cambridge",
+          "topic": "Virus assembly, including herpes simplex virus",
+          "url": "https://www.path.cam.ac.uk/people/colin-crump"
+        },
+        {
+          "name": "Professor Jonathan Heeney",
+          "where": "Department of Veterinary Medicine, University of Cambridge",
+          "topic": "SARS-CoV-2 biology",
+          "url": "https://www.vet.cam.ac.uk/directory/jlh66@cam.ac.uk"
+        },
+        {
+          "name": "Professor Lloyd Peck FRS",
+          "where": "British Antarctic Survey, Cambridge",
+          "topic": "Biological cold adaptation",
+          "url": "https://www.bas.ac.uk/profile/lspe/"
+        }
+      ]
+    },
+    {
+      "title": "International",
+      "items": [
+        {
+          "name": "Professor Maria Babak",
+          "where": "Department of Chemistry, City University of Hong Kong",
+          "topic": "Materials for cancer therapy and diagnostics",
+          "url": "https://www.cityu.edu.hk/en/chem/people/academic-staff/mariavbabak"
+        },
+        {
+          "name": "Professor Miklós Erdélyi",
+          "where": "Department of Optics and Quantum Electronics, University of Szeged, Hungary",
+          "topic": "Nanoparticle uptake in cells",
+          "url": "https://titan.physx.u-szeged.hu/~adoptim/?page_id=16"
+        },
+        {
+          "name": "Professor Hongyan Sun",
+          "where": "Department of Chemistry, City University of Hong Kong",
+          "topic": "Novel fluorescent probes and biosensors",
+          "url": "https://www.cityu.edu.hk/en/chem/people/academic-staff/hysun"
+        },
+        {
+          "name": "Professor Qing Yang",
+          "where": "Department of Optical Engineering, Zhejiang University, China",
+          "topic": "Endoscopic imaging, coherent microscopy and Fourier ptychography",
+          "url": "https://person.zju.edu.cn/qingyang"
+        }
+      ]
+    }
+  ]
 }

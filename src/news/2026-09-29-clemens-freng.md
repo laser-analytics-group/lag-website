@@ -3,6 +3,7 @@ title: Clemens elected a Fellow of the Royal Academy of Engineering
 date: 2026-09-29
 category: Group news
 summary: Our group leader Clemens Kaminski has joined the Royal Academy of Engineering as a Fellow. Big congratulations from all of us!
+image: /assets/images/news/news-clemens-freng.jpg
 ---
 <figure class="story-media portrait"><img src="/assets/images/news/news-clemens-freng.jpg" alt="Royal Academy of Engineering announcement card with a portrait of Professor Clemens Kaminski FREng, Professor of Chemical Physics and Head of Department, Department of Chemical Engineering and Biotechnology, University of Cambridge"></figure>
 

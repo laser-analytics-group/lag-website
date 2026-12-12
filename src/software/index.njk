@@ -3,32 +3,31 @@ layout: base.njk
 title: Software
 description: "Free software and tools from the Laser Analytics Group for microscopy, FLIM, single-molecule tracking and image analysis."
 ---
-<section class="hero hero-sm hero-code">
-  <div class="hero-media codepan" role="img" aria-label="Python code for an Airy point spread function in a code editor, next to a Jupyter notebook"></div>
-  <button class="pause pan-pause" aria-pressed="false">Pause animation</button>
-  <div class="shade"></div>
-  <div class="wrap hero-text"><h1>Software</h1><p class="lead">We share the tools we build, so that others can use our methods in their own labs. Everything here is free for research.</p></div>
-</section>
+{% include "techhero.njk" %}
+{% include "techtabs.njk" %}
+
+{% macro swcard(s) %}
+    <div class="card swcard" id="{{ s.slug }}"><div class="body">
+      {% if s.tags %}<ul class="chips">{% for t in s.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+      <h3>{{ s.name }}</h3>
+      <p>{{ s.what }}</p>
+      {% if s.note %}<p class="small">{{ s.note }}</p>{% endif %}
+      <p class="small">{% if s.doi %}Paper: <a href="https://doi.org/{{ s.doi }}">{{ s.journal }}</a>{% endif %}{% if s.doi and s.licence %} · {% endif %}{% if s.licence %}Licence: {{ s.licence }}{% endif %}</p>
+      <p class="swbtns"><a class="btn" href="{{ s.download }}"{% if '.zip' in s.download %} download{% endif %}>{{ s.downloadLabel or "Download" }}</a><a class="btn ghost" href="{{ s.source }}">{{ s.sourceLabel or "Source" }}</a></p>
+    </div></div>
+{% endmacro %}
 
 <section class="band"><div class="wrap">
   <h2>Recent tools</h2>
   <div class="cards three">
-  {% for s in software.current %}
-    <div class="card"><div class="body">
-      <ul class="chips">{% for t in s.tags %}<li>{{ t }}</li>{% endfor %}</ul>
-      <h3>{{ s.name }}</h3>
-      <p>{{ s.what }}</p>
-      <p class="small">Paper: <a href="{% if s.code %}{{ s.code }}{% else %}https://scholar.google.com/scholar?q={{ ('"' + s.paper + '"') | urlencode }}{% endif %}">{{ s.journal }}</a>{% if s.code %} · <a href="{{ s.code }}">Code</a>{% endif %}</p>
-    </div></div>
-  {% endfor %}
+  {% for s in software.current %}{{ swcard(s) }}{% endfor %}
   </div>
-  <p class="note" style="margin-top:20px">You can find the code for each tool through its paper. Direct links to the code will be added here.</p>
 </div></section>
 
 <section class="band soft"><div class="wrap">
-  <h2>Classic downloads</h2>
-  <p>Earlier tools, mostly written in MATLAB, that are still widely used.</p>
-  <ul class="swlist">
-  {% for s in software.legacy %}<li><b>{{ s.name }}</b> {{ s.what }} <a href="{{ s.url }}">Download</a></li>{% endfor %}
-  </ul>
+  <h2>Classic tools</h2>
+  <p>Earlier tools, mostly written in MATLAB, that are still widely used. Each one downloads as a single zip; the source, authors and licence are in our <a href="https://github.com/laser-analytics-group/lag-software">lag-software repository on GitHub</a>.</p>
+  <div class="cards three">
+  {% for s in software.legacy %}{{ swcard(s) }}{% endfor %}
+  </div>
 </div></section>

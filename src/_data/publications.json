@@ -1,5 +1,75 @@
 [
  {
+  "n": 277,
+  "year": 2026,
+  "title": "MitoDecode: quantitative phenotypic decoding of mitochondrial stress states from fluorescence images",
+  "authors": "Jia Y, Ward EN, Kaminski CF",
+  "journal": "bioRxiv",
+  "volume": "",
+  "pages": "",
+  "tags": [
+   "preprint",
+   "organelles",
+   "ai",
+   "software"
+  ],
+  "doi": "10.64898/2026.11.04.764250",
+  "preprint": true,
+  "posted": "2026-11-04"
+ },
+ {
+  "n": 278,
+  "year": 2026,
+  "title": "Antarctic fish cell cultures show adaptation of organelle morphology and dynamics to extreme cold",
+  "authors": "van Tartwijk FW, Marty APM, Rahmani A, Jia Y, Ward EN, Hussain I, Peck LS, Kaminski CF, Clark MS",
+  "journal": "bioRxiv",
+  "volume": "",
+  "pages": "",
+  "tags": [
+   "preprint",
+   "cold",
+   "organelles",
+   "superres"
+  ],
+  "doi": "10.64898/2026.04.24.720652",
+  "preprint": true,
+  "posted": "2026-04-24"
+ },
+ {
+  "n": 279,
+  "year": 2026,
+  "title": "α-Synuclein facilitates spontaneous dopamine release in a calcium- and phosphorylation-dependent manner",
+  "authors": "Feng Y, Stephens AD, Vallejo Ramirez P, Mosharov EV, De Simone A, Fusco G, Makarchuk S, Brockhoff M, Fernandez-Villegas A, Hockings C, Ward E, Magalhães P, Kumar S, Läubli NF, Lashuel HA, Kaminski CF, Kaminski Schierle GS",
+  "journal": "bioRxiv",
+  "volume": "",
+  "pages": "",
+  "tags": [
+   "preprint",
+   "neurodegeneration",
+   "neurons"
+  ],
+  "doi": "10.64898/2026.04.20.719002",
+  "preprint": true,
+  "posted": "2026-04-20"
+ },
+ {
+  "n": 280,
+  "year": 2026,
+  "title": "Discovery of TDP-43 aggregation inhibitors via a hybrid machine learning framework",
+  "authors": "Kapsiani S, Vora S, Fernandez-Villegas A, Kaminski CF, Läubli NF, Kaminski Schierle GS",
+  "journal": "bioRxiv",
+  "volume": "",
+  "pages": "",
+  "tags": [
+   "preprint",
+   "neurodegeneration",
+   "ai"
+  ],
+  "doi": "10.64898/2026.02.12.705375",
+  "preprint": true,
+  "posted": "2026-02-12"
+ },
+ {
   "n": 1,
   "year": 2026,
   "title": "High-throughput super-resolution imaging chip based on miniaturized full-frequency encoded-illumination",
@@ -103,6 +173,24 @@
    "materials"
   ],
   "doi": "10.1002/anie.202525762"
+ },
+ {
+  "n": 281,
+  "year": 2025,
+  "title": "SIMple: a fibre-based platform for accessible structured illumination microscopy",
+  "authors": "McClelland RM, Ward EN, van Tartwijk FW, Devlin S, Wang J, Kaminski CF",
+  "journal": "bioRxiv",
+  "volume": "",
+  "pages": "",
+  "tags": [
+   "preprint",
+   "sim",
+   "instruments",
+   "superres"
+  ],
+  "doi": "10.1101/2025.09.11.675556",
+  "preprint": true,
+  "posted": "2025-09-11"
  },
  {
   "n": 8,

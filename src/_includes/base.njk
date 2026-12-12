@@ -16,17 +16,21 @@
 <link rel="stylesheet" href="/assets/css/site.css?v={{ build.v }}">
 <script src="/assets/js/site.js?v={{ build.v }}" defer></script>
 <link rel="icon" href="/assets/images/logo-mark.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/assets/icons/site.webmanifest">
+<meta name="theme-color" content="#111419">
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <nav class="inst" aria-label="University and department"><div class="wrap">
-  <span><a href="{{ site.universityUrl }}">{{ site.university }}</a> · <a href="{{ site.departmentUrl }}">{{ site.department }}</a></span>
+  <span>{% if site.brand.crest %}<a class="crest" href="{{ site.universityUrl }}"><img src="{{ site.brand.crest }}" alt="University of Cambridge" width="115" height="24"></a>{% else %}<a href="{{ site.universityUrl }}">{{ site.university }}</a>{% endif %} · <a href="{{ site.departmentUrl }}">{{ site.department }}</a></span>
 </div></nav>
 <header class="group"><div class="wrap">
+{% set current = "" %}{% for item in site.nav %}{% for m in item.match %}{% if page.url.startsWith(m) %}{% set current = item.id %}{% endif %}{% endfor %}{% endfor %}
   <a class="logo" href="/"><img src="/assets/images/logo-header.png" width="262" height="34" style="height:34px;width:auto" alt="Laser Analytics, Kaminski Group: home"></a>
-  <button class="menu-btn" aria-expanded="false" aria-controls="mainnav">Menu</button>
-  <nav class="main" id="mainnav" aria-label="Main">
-    {% for item in site.nav %}<a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>{% endfor %}
+    <nav class="main" id="mainnav" aria-label="Main">
+    {% for item in site.nav %}<a href="{{ item.url }}"{% if item.id == current %} aria-current="page"{% endif %}>{% if item.short %}<span class="full">{{ item.label }}</span><span class="short" aria-hidden="true">{{ item.short }}</span>{% else %}{{ item.label }}{% endif %}</a>{% endfor %}
   </nav>
 </div></header>
 <main id="main">
@@ -34,9 +38,9 @@
 </main>
 <footer class="site"><div class="wrap grid">
   <div><b>{{ site.name }}</b><br>{{ site.department }}<br>{{ site.address }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
-  <div><b>For you</b><br><a href="/join-us/">Study with us</a><br><a href="/work-with-us/">Work with us</a><br><a href="/contact/">Visit the lab</a></div>
-  <div><b>Cambridge</b><br><a href="{{ site.departmentUrl }}">Department of Chemical Engineering and Biotechnology</a><br><a href="{{ site.universityUrl }}">University of Cambridge</a></div>
-  <div><a href="/accessibility/">Accessibility</a> · <a href="/privacy/">Privacy</a></div>
+  <div><b>For you</b><br><a href="/join-us/">Study with us</a><br><a href="/work-with-us/">Partner with us</a><br><a href="/contact/">Visit the lab</a></div>
+  <div><b>Cambridge</b><div class="brandrow">{% if site.brand.cebLogo %}<a class="brandlink ceb" href="{{ site.departmentUrl }}"><img src="{{ site.brand.cebLogo }}" alt="Department of Chemical Engineering and Biotechnology" width="44" height="43"></a>{% else %}<a href="{{ site.departmentUrl }}">Department of Chemical Engineering and Biotechnology</a>{% endif %}{% if site.brand.uniLogo %}<a class="brandlink" href="{{ site.universityUrl }}"><img src="{{ site.brand.uniLogo }}" alt="University of Cambridge" width="192" height="40"></a>{% else %}<a href="{{ site.universityUrl }}">University of Cambridge</a>{% endif %}</div></div>
+  <div><b>About this site</b><br><a href="/accessibility/">Accessibility statement</a><br><a href="/privacy/">Privacy notice</a></div>
 </div></footer>
 </body>
 </html>

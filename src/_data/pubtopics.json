@@ -1,5 +1,10 @@
 [
  {
+  "id": "preprint",
+  "label": "Preprints (not yet peer reviewed)",
+  "words": []
+ },
+ {
   "id": "review",
   "label": "Reviews and perspectives",
   "words": [

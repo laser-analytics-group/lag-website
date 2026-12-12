@@ -1,5 +1,5 @@
 {
-  "headline": "Watching the machinery of life at work",
+  "headline": "How does life work? We push the limits of microscopy to find out.",
   "lead": "We build and apply the most advanced imaging tools to see how molecules and organelles organise life, and what goes wrong in disease. Our methods span every scale, from single molecules to small living organisms.",
   "banner": {
     "video": "/assets/video/home-banner-lab-life.mp4",
@@ -10,46 +10,46 @@
   "doors": [
     {
       "title": "Explore our research",
-      "text": "From single molecules to organoids: pick a scale or a project.",
+      "text": "From single molecules to organisms: the questions we ask and the methods we use.",
       "url": "/research/"
     },
     {
-      "title": "Study or work with us",
-      "text": "PhD places, postdoc positions and visiting researchers.",
+      "title": "Our technology",
+      "text": "If the technology doesn't exist, we build it. See our instruments and who to talk to.",
+      "url": "/technology/"
+    },
+    {
+      "title": "Find the right person",
+      "text": "Search the group by expertise and get in touch directly.",
+      "url": "/people/"
+    },
+    {
+      "title": "Study, work or partner with us",
+      "text": "PhD places, postdoc positions, visiting researchers and partnerships.",
       "url": "/join-us/"
-    },
-    {
-      "title": "Partner with us",
-      "text": "For industry, clinicians, funders and government.",
-      "url": "/work-with-us/"
-    },
-    {
-      "title": "Visit the lab",
-      "text": "Take a virtual tour, see our images and read our news.",
-      "url": "/news/"
     }
   ],
   "whoWeAre": [
-    "We are physicists, chemists, engineers and biologists who share one question: how does the molecular machinery inside living systems organise life? We look at proteins, organelles and whole cells as they work, in real time and at the highest resolution light allows.",
+    "We are physicists, biologists, chemists and engineers who share one question: how does the molecular machinery inside living systems organise life? We look at proteins, organelles and whole cells as they work, in real time and at the highest resolution light allows.",
     "We use what we see to understand how diseases start. We work closely with medical and biological researchers, including our partner, the Molecular Neuroscience Group. Together we have access to world-leading model systems, such as brain organoids and cell models of Alzheimer's disease, cancer and other conditions."
   ],
-  "quote": "At the heart of everything we do is a biological hypothesis. We then build the instruments needed to test it.",
+  "quote": "If the technology doesn't exist, we build it.",
   "ethos": [
     {
       "title": "Question first",
       "text": "Each project starts with a question in biology or medicine. The technology follows from what that question needs."
     },
     {
-      "title": "Understand the method",
-      "text": "We use AI and other advanced tools, but we want to understand how they work. Our aim is to advance both the physics and the biology."
+      "title": "Build what's missing",
+      "text": "When no instrument can answer the question, we design and build one, from new microscopes to robotic imaging platforms, and we make sure we understand how every method works, AI included."
     },
     {
-      "title": "Automate and scale",
-      "text": "We build robotic and automated imaging platforms, so we can image thousands of cells and catch rare events."
+      "title": "See across scales",
+      "text": "We follow the same processes from single molecules to organelles, cells, organoids and small organisms, so we can connect molecular detail to how life works."
     },
     {
       "title": "Work across disciplines",
-      "text": "Our physicists and biologists work side by side with clinicians and partner labs, from first idea to publication."
+      "text": "Our physicists, biologists, chemists and engineers work side by side with clinicians and partner labs, from first idea to publication."
     }
   ],
   "gallery": [
@@ -75,6 +75,191 @@
       "title": "Fluorescence lifetime in a living worm",
       "alt": "A swimming nematode worm with fluorescent spots along its body",
       "caption": "Imaging a whole small organism while it moves."
+    }
+  ],
+  "tech": [
+    "super-resolution",
+    "light-sheet",
+    "microscopes-that-learn"
+  ],
+  "showcase": [
+    {
+      "type": "image",
+      "src": "/assets/images/home/home-gallery-sars-cov-2.jpg",
+      "title": "SARS-CoV-2 assembling inside a cell",
+      "alt": "Super-resolution image of a cell infected with SARS-CoV-2: blue nucleus surrounded by yellow endoplasmic reticulum, with magenta viral protein and cyan viral RNA",
+      "caption": "Nucleus (blue), viral N protein (magenta), ER (yellow) and viral RNA (cyan)."
+    },
+    {
+      "type": "video",
+      "src": "/assets/video/home-gallery-cold-mitochondria.mp4",
+      "poster": "/assets/images/home/home-gallery-cold-mitochondria-poster.jpg",
+      "title": "Mitochondria in cold-adapted cells",
+      "alt": "Time-lapse of orange mitochondria and RNA machinery moving around a cyan nucleus in a cold-adapted cell",
+      "caption": "Mitochondria and RNA machinery on the move in cells adapted to the cold."
+    },
+    {
+      "type": "video",
+      "src": "/assets/video/research-scale-molecule-er-lumen-tracks.mp4",
+      "poster": "/assets/images/research/research-scale-molecule-er-lumen-tracks.jpg",
+      "title": "Single molecules, tracked one by one",
+      "alt": "Coloured tracks traced by single protein molecules as they move inside the endoplasmic reticulum, each colour one molecule",
+      "caption": "Each colour is one protein molecule moving inside the endoplasmic reticulum."
+    },
+    {
+      "type": "video",
+      "src": "/assets/video/research-scale-machine-lysosomes.mp4",
+      "poster": "/assets/images/research/research-scale-machine-lysosomes.jpg",
+      "title": "Moving cell parts with light",
+      "alt": "Time-lapse over four minutes: light couples lysosomes (green) to kinesin motor proteins, which carry them out to the edges of the cell",
+      "caption": "Light switches on motor proteins that carry lysosomes (green) to the cell's edge."
+    },
+    {
+      "type": "image",
+      "src": "/assets/images/research/research-scale-cell-mitosis.jpg",
+      "title": "A cell dividing",
+      "alt": "A cell dividing: the mitotic spindle of microtubules (orange) stretches across the cell while the chromosomes (blue) are pulled apart",
+      "caption": "The spindle (orange) pulls the chromosomes (blue) apart."
+    },
+    {
+      "type": "video",
+      "src": "/assets/video/home-gallery-worm-flim.mp4",
+      "poster": "/assets/images/home/home-gallery-worm-flim.jpg",
+      "title": "Fluorescence lifetime in a living worm",
+      "alt": "A swimming nematode worm with fluorescent spots along its body",
+      "caption": "Imaging a whole small organism while it moves."
+    },
+    {
+      "type": "image",
+      "src": "/assets/images/research/research-project-alzheimers-fibrils.jpg",
+      "title": "Protein fibrils in Alzheimer's disease",
+      "alt": "Super-resolution image of tau protein fibrils (orange) and amyloid-beta (blue) gathering into plaques like those found in the brains of people with Alzheimer's disease",
+      "caption": "Tau (orange) and amyloid-beta (blue) gathering into plaques."
+    },
+    {
+      "type": "video",
+      "src": "/assets/video/home-banner-er-network.mp4",
+      "poster": "/assets/images/home/home-banner-er-network.jpg",
+      "title": "Lysosomes pulling the ER network",
+      "alt": "Lysosomes (green) pulling the endoplasmic reticulum network (magenta) through a living cell",
+      "caption": "Lysosomes (green) tow the endoplasmic reticulum (magenta) through a living cell."
+    },
+    {
+      "type": "image",
+      "src": "/assets/images/research/research-project-robotic-brain-section.jpg",
+      "title": "A whole brain slice, tile by tile",
+      "alt": "A whole slice of mouse brain, stitched together from many high-resolution image tiles",
+      "caption": "A robotic microscope stitches many high-resolution tiles into one image."
+    },
+    {
+      "type": "image",
+      "src": "/assets/images/research/research-project-lightsheet-neurons.jpg",
+      "title": "Neurons by light-sheet microscopy",
+      "alt": "A dense network of neurons (blue) with their branching connections, imaged by light-sheet microscopy",
+      "caption": "A dense network of neurons and their branching connections."
+    }
+  ],
+  "scaleShow": [
+    {
+      "id": "molecule",
+      "label": "Molecule",
+      "size": "1–10 nm",
+      "question": "How do proteins misfold and come together in Alzheimer's disease?",
+      "text": "We follow individual proteins as they move through the cell with nanometre resolution.",
+      "methods": [
+        "dSTORM",
+        "DNA-PAINT",
+        "Single-molecule tracking"
+      ],
+      "caption": "Single proteins moving inside the endoplasmic reticulum. Each coloured line is the path of one molecule.",
+      "type": "video",
+      "src": "/assets/video/research-scale-molecule-er-lumen-tracks.mp4",
+      "poster": "/assets/images/research/research-scale-molecule-er-lumen-tracks.jpg",
+      "alt": "Coloured tracks traced by single protein molecules as they move inside the endoplasmic reticulum, each colour one molecule"
+    },
+    {
+      "id": "machine",
+      "label": "Molecular machine",
+      "size": "10–100 nm",
+      "question": "Can we steer the cell's own transport machinery with light?",
+      "text": "With optogenetics we can switch on molecular machines and see how they work inside living cells.",
+      "methods": [
+        "STED",
+        "FLIM-FRET",
+        "Optogenetics"
+      ],
+      "caption": "Optogenetics in action: a flash of light couples lysosomes (green) to kinesin motors, which haul them to the edge of the cell.",
+      "type": "video",
+      "src": "/assets/video/research-scale-machine-lysosomes.mp4",
+      "poster": "/assets/images/research/research-scale-machine-lysosomes.jpg",
+      "alt": "Time-lapse over four minutes: light couples lysosomes (green) to kinesin motor proteins, which carry them out to the edges of the cell"
+    },
+    {
+      "id": "organelle",
+      "label": "Organelle",
+      "size": "0.1–10 µm",
+      "question": "How does the ER network reorganise itself when a cell is under stress?",
+      "text": "Using fast super-resolution microscopy, we can follow organelles dynamically in healthy and diseased cells.",
+      "methods": [
+        "SIM",
+        "Live-cell super-resolution",
+        "Machine-learning analysis"
+      ],
+      "caption": "Lysosomes (green) act as active transporters, pulling and dragging the endoplasmic reticulum (magenta) to different parts of the cell.",
+      "type": "video",
+      "src": "/assets/video/home-banner-er-network.mp4",
+      "poster": "/assets/images/home/home-banner-er-network.jpg",
+      "alt": "Lysosomes (green) pulling the endoplasmic reticulum network (magenta) through a living cell"
+    },
+    {
+      "id": "cell",
+      "label": "Cell",
+      "size": "10–100 µm",
+      "question": "What goes wrong when cells divide in cancer?",
+      "text": "We follow whole cells as they divide, and as they respond to disease, infection and extreme environments.",
+      "methods": [
+        "Expansion microscopy",
+        "Confocal and TCSPC",
+        "Cold microscope",
+        "Robotic imaging"
+      ],
+      "caption": "A cell going into division. The spindle of microtubules (orange) is pulling the chromosomes (blue) apart. Imaged with expansion microscopy.",
+      "type": "image",
+      "src": "/assets/images/research/research-scale-cell-mitosis.jpg",
+      "poster": "",
+      "alt": "A cell dividing: the mitotic spindle of microtubules (orange) stretches across the cell while the chromosomes (blue) are pulled apart"
+    },
+    {
+      "id": "organoid",
+      "label": "Organoid",
+      "size": "0.1–1 mm",
+      "question": "How does disease develop across a whole mini-brain?",
+      "text": "Brain organoids are lab-grown mini-brains. Light-sheet microscopes let us image them gently for days at a time.",
+      "methods": [
+        "Light-sheet (SPIM, OPM)",
+        "Automated long-term imaging"
+      ],
+      "caption": "A dense network of neurons and their connections, imaged by light-sheet microscopy.",
+      "type": "image",
+      "src": "/assets/images/research/research-project-lightsheet-neurons.jpg",
+      "poster": "",
+      "alt": "A dense network of neurons (blue) with their branching connections, imaged by light-sheet microscopy"
+    },
+    {
+      "id": "organism",
+      "label": "Organism",
+      "size": "1–10 mm",
+      "question": "",
+      "text": "Fluorescence lifetime and light-sheet microscopes let us image small organisms such as nematode worms while they live and move.",
+      "methods": [
+        "Fluorescence lifetime imaging",
+        "Light-sheet (SPIM, OPM)"
+      ],
+      "caption": "Protein amyloids inside a living nematode worm, imaged by fluorescence lifetime.",
+      "type": "video",
+      "src": "/assets/video/home-gallery-worm-flim.mp4",
+      "poster": "/assets/images/home/home-gallery-worm-flim.jpg",
+      "alt": "Fluorescence lifetime movie of protein amyloids inside a living nematode worm"
     }
   ]
 }

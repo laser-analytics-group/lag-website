@@ -1,27 +1,32 @@
 # LAG website: project plan and status
 
-**Last updated: 11 December 2026** · Owner: Clemens Kaminski · Maintained with Claude
+**Last updated: 12 December 2026** · Owner: Clemens Kaminski · Maintained with Claude
 
 This file is the master copy of the plan. Because it lives in the repository, every
 change to it is recorded: click **History** above to see earlier versions and who changed what.
 When something is done, tick it (`[x]`) and update the date above.
 
-Draft site: https://laser-analytics-group.github.io/lag-website/ (hidden from search engines until launch)
+Site: https://www.kaminskilab.org/ (version 4 since 12 December 2026; still hidden from search engines until launch)
 Editors' guide: [EDITING.md](../EDITING.md)
 
 ---
 
-## 0. Versions to choose from (11 December 2026)
+## 0. Version 4 is live (12 December 2026)
 
-Four versions of the site can be compared side by side. All are hidden from search engines.
-Clemens picks which one goes to the root address; switching takes a few minutes.
+Clemens chose version 4. Since 12 December 2026 it is the only version online, at
+https://www.kaminskilab.org/ (branch `main`, merged from `version-4`). The preview addresses
+/v2/, /v3/ and /v4/ are gone; old /v4/ links are forwarded to the same page at the root by the
+site's 404 page. Pages still carry `noindex`, so search engines ignore the site until we switch
+that off as a separate launch step.
 
-| Version | Address | What it is |
+The earlier versions are kept as branches, so any of them can be looked at or restored:
+
+| Version | Branch | What it is |
 | --- | --- | --- |
-| 1 | https://www.kaminskilab.org/ | First draft (branch `main`) |
-| 2 | https://www.kaminskilab.org/v2/ | Merge of the first draft with the team's ideas (branch `version-2`) |
-| 3 | https://www.kaminskilab.org/v3/ | Single scrolling Home in six sections (branch `version-3`) |
-| 4 | https://www.kaminskilab.org/v4/ | Version 3 with the colleagues' feedback applied (branch `version-4`) |
+| 1 | `version-1` | First draft |
+| 2 | `version-2` | Merge of the first draft with the team's ideas |
+| 3 | `version-3` | Single scrolling Home in six sections |
+| 4 | `version-4` | Version 3 with the colleagues' feedback applied (now live on `main`) |
 
 **Version 4 changes (colleagues' comments on version 3, 11 Dec 2026):**
 - [x] Menu opens the full pages; the scrolling Home stays as the overview. Logo always goes to the top of Home.
@@ -166,6 +171,7 @@ in `src/_redirects`.
 
 ## Change log
 
+- 12 Dec 2026: Version 4 went live at the root of kaminskilab.org (still noindex). The /v2/, /v3/ and /v4/ previews were removed; old /v4/ links are forwarded to the root. Before launch: preprints in Publications, 11 stories from the old news page, sticky Technology and Contact tabs, shared Contact banner, University and CEB logos, bookmark icons.
 - 11 Dec 2026 (night): Software made downloadable. Classic tools moved from the old site into the new repository laser-analytics-group/lag-software (licences and credits kept); every tool on the Software page has Download and Source buttons (Version 4).
 - 11 Dec 2026 (evening): Version 4 refined after Clemens's page-by-page review; slim Home draft at /v4/home-slim/.
 - 11 Dec 2026: Version 4 published at /v4/ with the colleagues' feedback on version 3 (see section 0). Accessibility statement and privacy notice written.

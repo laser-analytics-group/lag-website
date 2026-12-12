@@ -14,7 +14,7 @@ for root, _, files in os.walk(dst):
         here = '/' if here == '/.' else here
         if f.endswith('.html'):
             s = open(p, encoding='utf-8').read()
-            s = re.sub(r'(href|src|poster)="(/(?!/)[^"]*)"', lambda m: f'{m.group(1)}="{rel(m.group(2), here)}"', s)
+            s = re.sub(r'(href|src|poster|action|data-abstracts)="(/(?!/)[^"]*)"', lambda m: f'{m.group(1)}="{rel(m.group(2), here)}"', s)
             open(p, 'w', encoding='utf-8').write(s)
         elif f.endswith('.css'):
             s = open(p, encoding='utf-8').read()

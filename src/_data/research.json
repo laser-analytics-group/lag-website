@@ -122,13 +122,18 @@
       ],
       "tag": "Life at the extremes",
       "title": "How do cells work in freezing water?",
-      "text": "Antarctic fish live at –2 °C. With the British Antarctic Survey, we built a microscope that images their living cells below zero, to learn how life copes with the cold.",
+      "text": "Antarctic fish live at –2 °C. With the British Antarctic Survey, we built a microscope that images their living cells below zero, to learn how life copes with the cold and adapts to climate change.",
       "url": "/news/2026-09-28-antarctic-cells-sub-zero/",
       "media": {
         "video": "/assets/video/home-gallery-cold-mitochondria.mp4",
         "poster": "/assets/images/home/home-gallery-cold-mitochondria-poster.jpg",
         "alt": "Mitochondria moving in cold-adapted cells"
-      }
+      },
+      "methods": [
+        "Cold microscopy",
+        "SIM",
+        "Light-sheet"
+      ]
     },
     {
       "tags": [
@@ -140,7 +145,14 @@
       "media": {
         "image": "/assets/images/research/research-project-alzheimers-fibrils.jpg",
         "alt": "Super-resolution image of tau protein fibrils (orange) and amyloid-beta (blue) gathering into plaques like those found in the brains of people with Alzheimer's disease"
-      }
+      },
+      "methods": [
+        "dSTORM",
+        "DNA-PAINT",
+        "Single-molecule tracking",
+        "FLIM",
+        "STED"
+      ]
     },
     {
       "tags": [
@@ -148,12 +160,17 @@
       ],
       "tag": "Cell machinery",
       "title": "How does the ER keep reshaping itself?",
-      "text": "The endoplasmic reticulum is a network that rearranges every second. Fast super-resolution imaging lets us see how it does this, and why it matters for the cell.",
+      "text": "The endoplasmic reticulum (ER) is a network that rearranges every second. Fast super-resolution imaging lets us see how it does this, and discover mechanisms that go wrong in ER-mediated diseases.",
       "media": {
         "video": "/assets/video/research-scale-molecule-er-tracking.mp4",
         "poster": "/assets/images/research/research-scale-molecule-er-tracking.jpg",
         "alt": "Single molecules (green) moving through the endoplasmic reticulum network (magenta)"
-      }
+      },
+      "methods": [
+        "SIM",
+        "Live-cell super-resolution",
+        "Machine-learning analysis"
+      ]
     },
     {
       "tags": [
@@ -161,11 +178,16 @@
       ],
       "tag": "Disease",
       "title": "How do infections take over a cell?",
-      "text": "From malaria parasites remodelling red blood cells to viruses assembling inside host cells, we watch infection as it happens.",
+      "text": "From malaria parasites remodelling red blood cells to viruses assembling inside host cells, we watch infection as it happens. This image captures how the SARS-CoV-2 virus assembles inside an infected cell.",
       "media": {
         "image": "/assets/images/home/home-gallery-sars-cov-2.jpg",
         "alt": "SARS-CoV-2 assembling inside a cell"
-      }
+      },
+      "methods": [
+        "dSTORM",
+        "SIM",
+        "Expansion microscopy"
+      ]
     },
     {
       "tags": [
@@ -177,7 +199,11 @@
       "media": {
         "image": "/assets/images/research/research-project-robotic-brain-section.jpg",
         "alt": "A whole slice of mouse brain, stitched together from many high-resolution image tiles"
-      }
+      },
+      "methods": [
+        "Robotic imaging",
+        "Machine-learning analysis"
+      ]
     },
     {
       "tags": [
@@ -190,7 +216,10 @@
       "media": {
         "image": "/assets/images/research/research-project-lightsheet-neurons.jpg",
         "alt": "A dense network of neurons (blue) with their branching connections, imaged by light-sheet microscopy"
-      }
+      },
+      "methods": [
+        "Light-sheet (SPIM, OPM)"
+      ]
     }
   ],
   "themes": [
@@ -210,5 +239,23 @@
       "title": "Instruments, automation and AI",
       "text": "New microscopes, robotic platforms and analysis methods, built for the questions above."
     }
-  ]
+  ],
+  "methodLinks": {
+    "dSTORM": "single-molecule",
+    "DNA-PAINT": "single-molecule",
+    "Single-molecule tracking": "single-molecule",
+    "STED": "super-resolution",
+    "SIM": "super-resolution",
+    "Live-cell super-resolution": "super-resolution",
+    "Expansion microscopy": "super-resolution",
+    "FLIM-FRET": "lifetime",
+    "Fluorescence lifetime imaging": "lifetime",
+    "Confocal and TCSPC": "lifetime",
+    "Cold microscope": "cold",
+    "Light-sheet (SPIM, OPM)": "light-sheet",
+    "Machine-learning analysis": "microscopes-that-learn",
+    "Robotic imaging": "microscopes-that-learn",
+    "Automated long-term imaging": "microscopes-that-learn",
+    "Optogenetics": "methods"
+  }
 }

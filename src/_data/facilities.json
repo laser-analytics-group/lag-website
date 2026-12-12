@@ -1,5 +1,5 @@
 {
-  "intro": "We have almost every modern optical imaging method in one lab, from super-resolution to fast light-sheet. Collaborators and partners can use them with our help.",
+  "intro": "Our optics, engineering and computing let us measure across space, time and temperature. Collaborators can use our instruments with our help.",
   "tour": {
     "video": "/assets/video/facilities-lab-tour.mp4",
     "poster": "/assets/images/facilities/facilities-lab-tour-poster.jpg",
@@ -74,10 +74,126 @@
       "live": "Yes"
     }
   ],
-  "note": "Plus molecular biology, cell culture and model-organism facilities, shared with the Molecular Neuroscience Group.",
+  "note": "State-of-the-art biology, cell culture and model-organism facilities sit directly next to our imaging labs, a setup that is rare anywhere.",
   "banner": {
     "video": "/assets/video/facilities-banner-lab.mp4",
     "poster": "/assets/images/facilities/facilities-banner-lab.jpg",
     "alt": "Laser beams and microscope objectives at work in the lab"
-  }
+  },
+  "instruments": [
+    {
+      "id": "single-molecule",
+      "title": "Single-molecule microscopy",
+      "text": "dSTORM and DNA-PAINT make individual molecules blink on and off, so we can map structures with nanometre detail and count the molecules in them. Single-molecule tracking follows them as they move.",
+      "image": "/assets/images/research/research-scale-molecule-er-lumen-tracks.jpg",
+      "alt": "Tracks of single protein molecules moving inside the endoplasmic reticulum",
+      "topic": "superres",
+      "video": "/assets/video/research-scale-molecule-er-lumen-tracks.mp4",
+      "team": [
+        "Dr Yutong Yuan",
+        "Dr Amir Rahmani"
+      ],
+      "pubsearch": "single molecule",
+      "short": "Single molecule",
+      "photo": "/assets/images/technology/instrument-laser-table.jpg",
+      "eyebrow": "Single-molecule microscopy"
+    },
+    {
+      "id": "super-resolution",
+      "title": "Structured illumination and super-resolution",
+      "text": "Fast structured illumination (SIM) films organelles in living cells as they reshape every second. STED and expansion microscopy take us to finer detail still.",
+      "image": "/assets/images/home/home-banner-er-network.jpg",
+      "alt": "The endoplasmic reticulum network in a living cell, imaged with super-resolution microscopy",
+      "topic": "sim",
+      "video": "/assets/video/home-banner-er-network.mp4",
+      "team": [
+        "Dr Edward Ward",
+        "Yuetong Jia",
+        "Rebecca McClelland",
+        "Dr Francesca van Tartwijk"
+      ],
+      "short": "Super-resolution",
+      "photo": "/assets/images/technology/instrument-optics-board.jpg",
+      "eyebrow": "Super-resolution imaging"
+    },
+    {
+      "id": "cold",
+      "title": "Cold microscopy",
+      "text": "With the British Antarctic Survey we built a microscope that images living cells from Antarctic fish below 0 °C, to learn how life works in freezing water.",
+      "image": "/assets/images/home/home-gallery-cold-mitochondria-poster.jpg",
+      "alt": "Mitochondria in cold-adapted cells",
+      "topic": "cold",
+      "video": "/assets/video/home-gallery-cold-mitochondria.mp4",
+      "team": [
+        "Dr Anne-Pia Marty",
+        "Dr Amir Rahmani",
+        "Dr Francesca van Tartwijk"
+      ],
+      "short": "Cold",
+      "photo": "/assets/images/technology/instrument-incusim.jpg",
+      "eyebrow": "Cold-adapted imaging"
+    },
+    {
+      "id": "light-sheet",
+      "title": "Light-sheet microscopy",
+      "text": "Light-sheet microscopes (SPIM and OPM) image organoids and small organisms gently and quickly, over hours to days.",
+      "image": "/assets/images/research/research-project-lightsheet-neurons.jpg",
+      "alt": "A dense network of neurons imaged with light-sheet microscopy",
+      "topic": "lightsheet",
+      "team": [
+        "Anmin Li",
+        "Dr Amir Rahmani"
+      ],
+      "short": "Light-sheet",
+      "photo": "/assets/images/technology/instrument-opm.jpg",
+      "eyebrow": "Light-sheet imaging"
+    },
+    {
+      "id": "microscopes-that-learn",
+      "title": "Automated imaging and microscopes that learn",
+      "text": "Robotic, automated microscopes image thousands of cells and catch rare events, and our machine-learning tools such as ERnet and FidlTrack turn the images into measurements.",
+      "image": "/assets/images/research/research-project-robotic-brain-section.jpg",
+      "alt": "A whole slice of mouse brain stitched together from many high-resolution images",
+      "topic": "ai",
+      "team": [
+        "Yuetong Jia",
+        "Stephora E. Cesar-Alberi",
+        "Dr Edward Ward"
+      ],
+      "short": "Automated",
+      "photo": "/assets/images/technology/instrument-robot.jpg",
+      "eyebrow": "Automated imaging"
+    },
+    {
+      "id": "lifetime",
+      "title": "Fluorescence lifetime and functional imaging",
+      "text": "Fluorescence lifetime imaging (FLIM) and FRET reveal how molecules interact and what their surroundings are like, from single cells to a moving worm. FLIMPA makes the phasor analysis easy.",
+      "image": "/assets/images/home/home-gallery-worm-flim.jpg",
+      "alt": "Fluorescence lifetime image of a living nematode worm",
+      "topic": "flim",
+      "video": "/assets/video/home-gallery-worm-flim.mp4",
+      "team": [
+        "Thomas Stowell"
+      ],
+      "short": "FLIM",
+      "photo": "/assets/images/technology/instrument-objectives.jpg",
+      "eyebrow": "Fluorescence lifetime imaging"
+    },
+    {
+      "id": "coherent",
+      "title": "Coherent imaging, Fourier ptychography and phase imaging",
+      "text": "By recording the phase of light as well as its brightness, coherent imaging and Fourier ptychography give sharp, label-free images of cells over a wide field of view, which we combine with fluorescence methods such as FRET.",
+      "image": "/assets/images/technology/technology-coherent-cyclin-cdk.jpg",
+      "video": "/assets/video/technology-coherent-cyclin-cdk.mp4",
+      "alt": "A dividing cell among its neighbours, imaged label-free; the nucleus is coloured by the FRET signal of cyclin and CDK interacting as the cell rounds up for mitosis",
+      "caption": "Cyclin–CDK interactions during mitosis, imaged by FRET and coherent imaging.",
+      "team": [
+        "Delong Fan",
+        "Liangliang Huang"
+      ],
+      "short": "Coherent",
+      "eyebrow": "Coherent imaging",
+      "showVideo": true
+    }
+  ]
 }

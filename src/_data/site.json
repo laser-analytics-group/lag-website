@@ -1,50 +1,74 @@
 {
   "name": "Laser Analytics Group",
-  "strapline": "Imaging the machinery of life",
+  "strapline": "How does life work? We push the limits of microscopy to find out.",
   "university": "University of Cambridge",
   "department": "Department of Chemical Engineering and Biotechnology",
   "departmentUrl": "https://www.ceb.cam.ac.uk/",
   "universityUrl": "https://www.cam.ac.uk/",
   "email": "laser@ceb.cam.ac.uk",
-  "url": "https://laser-analytics-group.github.io/lag-website",
+  "url": "https://www.kaminskilab.org",
   "address": "Philippa Fawcett Drive, Cambridge CB3 0AS",
   "nav": [
     {
-      "label": "Home",
-      "url": "/"
-    },
-    {
       "label": "Research",
-      "url": "/research/"
+      "id": "research",
+      "url": "/research/",
+      "match": [
+        "/research/"
+      ]
     },
     {
-      "label": "Facilities",
-      "url": "/facilities/"
+      "label": "Technology",
+      "id": "technology",
+      "url": "/technology/",
+      "match": [
+        "/technology/",
+        "/software/",
+        "/facilities/"
+      ],
+      "short": "Tech"
     },
     {
       "label": "People",
-      "url": "/people/"
+      "id": "people",
+      "url": "/people/",
+      "match": [
+        "/people/"
+      ]
     },
     {
       "label": "Publications",
-      "url": "/publications/"
+      "id": "publications",
+      "url": "/publications/",
+      "match": [
+        "/publications/"
+      ],
+      "short": "Papers"
     },
     {
-      "label": "Join us",
-      "url": "/join-us/"
+      "label": "News",
+      "id": "news",
+      "url": "/news/",
+      "match": [
+        "/news/"
+      ]
     },
     {
-      "label": "Work with us",
-      "url": "/work-with-us/"
-    },
-    {
-      "label": "News and outreach",
-      "url": "/news/"
-    },
-    {
-      "label": "Software",
-      "url": "/software/"
+      "label": "Contact",
+      "id": "contact",
+      "url": "/contact/",
+      "match": [
+        "/contact/",
+        "/work-with-us/",
+        "/join-us/"
+      ]
     }
   ],
-  "noindex": true
+  "noindex": true,
+  "brand": {
+    "crest": "/assets/images/brand/ucam-logo-white-text.png",
+    "uniLogo": "/assets/images/brand/ucam-logo-white-text.png",
+    "cebLogo": "/assets/images/brand/ceb-roundel.png",
+    "_note": "Official artwork only (University brand hub / CEB). Put files in src/assets/images/brand/ and give their paths here; empty means text links are shown."
+  }
 }

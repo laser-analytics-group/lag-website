@@ -26,20 +26,10 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
-      # The site is served from https://<org>.github.io/lag-website/ until it moves to its own domain.
-      # When a custom domain is set up, remove --pathprefix.
-      # - run: npx @11ty/eleventy --pathprefix=/${{ github.event.repository.name }}/
-      - run: npx @11ty/eleventy 
-      # Preview versions for colleagues, served at /v2/, /v3/ and /v4/ (all pages carry noindex).
-      # Each is built from its own branch. Version 1 (this branch, main) stays at the root.
-      - name: Build preview versions
-        run: |
-          for v in 2 3 4; do
-            git fetch --depth=1 origin "version-$v"
-            git worktree add "../v$v" FETCH_HEAD
-            (cd "../v$v" && npm ci && npx @11ty/eleventy --pathprefix="/v$v/" --output="$GITHUB_WORKSPACE/_site/v$v")
-            rm -f "_site/v$v/_redirects"
-          done
+      # The live site (built from this branch, main) is served at the root of https://www.kaminskilab.org/.
+      # Old preview addresses (/v2/, /v3/, /v4/) are forwarded to the root by the site's 404 page.
+      # Earlier versions are kept as branches version-1 to version-4.
+      - run: npx @11ty/eleventy
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

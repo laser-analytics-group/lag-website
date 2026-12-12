@@ -1,20 +1,181 @@
 {
-  "current": [
-    {"name":"FidlTrack","what":"High-fidelity, structure-aware single-particle tracking that follows molecules moving inside organelles.","paper":"FidlTrack: high-fidelity structure-aware single particle tracking resolves intracellular molecular motion in organelles sensing APP processing","journal":"Nature Communications, 2026","tags":["Single molecule","Tracking"]},
-    {"name":"FLIMPA","what":"Versatile software for phasor analysis of fluorescence lifetime imaging (FLIM) data.","paper":"FLIMPA: A versatile software for Fluorescence Lifetime Imaging Microscopy Phasor Analysis","journal":"Analytical Chemistry, 2025","tags":["FLIM"]},
-    {"name":"Deep learning FLIM","what":"Deep learning that predicts fluorescence lifetimes, for high-throughput imaging in living organisms.","paper":"Deep learning for fluorescence lifetime predictions enables high-throughput in vivo imaging","journal":"JACS, 2025","tags":["FLIM","AI"]},
-    {"name":"PseudoSorter","what":"Self-supervised spike sorting for recordings of neuronal activity.","paper":"PseudoSorter: A self-supervised spike sorting approach applied to reveal Tau-induced reductions in neuronal activity","journal":"Science Advances, 2025","tags":["Neurons","AI"]},
-    {"name":"Autofocus","what":"An enhanced mountain-climbing search for fast, accurate autofocusing in high-resolution microscopy.","paper":"An Enhanced Mountain Climbing Search Algorithm to Enable Fast and Accurate Autofocusing in High Resolution Fluorescence Microscopy","journal":"Methods and Applications in Fluorescence, 2025","tags":["Automation"]},
-    {"name":"ERnet","what":"Deep learning segmentation and quantitative analysis of endoplasmic reticulum network shape.","paper":"ERnet: a tool for the semantic segmentation and quantitative analysis of endoplasmic reticulum topology","journal":"Nature Methods, 2023","tags":["Organelles","AI"]},
-    {"name":"TestSTORM","what":"Simulator for planning labelling and image acquisition in localisation super-resolution microscopy.","paper":"TestSTORM: Simulator for optimizing sample labeling and image acquisition in localization based super-resolution microscopy","journal":"Biomedical Optics Express, 2014","tags":["STORM"]}
-  ],
-  "legacy": [
-    {"name":"rainSTORM","what":"MATLAB program for processing single-molecule localisation microscopy images, with user guide.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
-    {"name":"Ellipsoid localisation microscopy","what":"Infers the size and order of fluorescent layers in concentric protein shells, such as bacterial spores.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
-    {"name":"jRL-MSIM","what":"Joint Richardson-Lucy reconstruction for multifocal structured illumination microscopy.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
-    {"name":"SROS-SIM","what":"Reconstruction for super-resolution optical-sectioning structured illumination microscopy.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
-    {"name":"Multichannel FLIM-FRET","what":"Phasor analysis that recovers bound donor and acceptor fractions and binding constants.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
-    {"name":"seFRET","what":"Sensitised-emission FRET analysis, with sample data.","url":"https://laser.ceb.cam.ac.uk/research/resources"},
-    {"name":"Flat-flame calibration burner","what":"Design for a stable laminar flat-flame burner for calibrating laser thermometry.","url":"https://laser.ceb.cam.ac.uk/research/resources"}
-  ]
+ "current": [
+  {
+   "name": "FidlTrack",
+   "what": "High-fidelity, structure-aware single-particle tracking that follows molecules moving inside organelles.",
+   "paper": "FidlTrack: high-fidelity structure-aware single particle tracking resolves intracellular molecular motion in organelles sensing APP processing",
+   "journal": "Nature Communications, 2026",
+   "tags": [
+    "Single molecule",
+    "Tracking"
+   ],
+   "slug": "fidltrack",
+   "doi": "10.1038/s41467-026-69067-y",
+   "source": "https://github.com/Avezovlab/FidlTrack",
+   "download": "https://github.com/Avezovlab/FidlTrack/archive/HEAD.zip",
+   "licence": "MIT"
+  },
+  {
+   "name": "FLIMPA",
+   "what": "Versatile software for phasor analysis of fluorescence lifetime imaging (FLIM) data.",
+   "paper": "FLIMPA: A versatile software for Fluorescence Lifetime Imaging Microscopy Phasor Analysis",
+   "journal": "Analytical Chemistry, 2025",
+   "tags": [
+    "FLIM"
+   ],
+   "slug": "flimpa",
+   "doi": "10.1021/acs.analchem.5c00495",
+   "source": "https://github.com/SofiaKapsiani/FLIMPA",
+   "download": "https://github.com/SofiaKapsiani/FLIMPA/releases",
+   "downloadLabel": "Download app",
+   "licence": "BSD-3-Clause"
+  },
+  {
+   "name": "FLIMngo",
+   "what": "Deep learning that predicts fluorescence lifetimes, for high-throughput imaging in living organisms.",
+   "paper": "Deep learning for fluorescence lifetime predictions enables high-throughput in vivo imaging",
+   "journal": "JACS, 2025",
+   "tags": [
+    "FLIM",
+    "AI"
+   ],
+   "slug": "flimngo",
+   "doi": "10.1021/jacs.5c03749",
+   "source": "https://github.com/SofiaKapsiani/FLIMngo",
+   "download": "https://github.com/SofiaKapsiani/FLIMngo/archive/HEAD.zip",
+   "licence": "MIT"
+  },
+  {
+   "name": "PseudoSorter",
+   "what": "Self-supervised spike sorting for recordings of neuronal activity.",
+   "paper": "PseudoSorter: A self-supervised spike sorting approach applied to reveal Tau-induced reductions in neuronal activity",
+   "journal": "Science Advances, 2025",
+   "tags": [
+    "Neurons",
+    "AI"
+   ],
+   "slug": "pseudosorter",
+   "doi": "10.1126/sciadv.adr4155",
+   "source": "https://github.com/MariusBrockhoff/ML_Spike_Sorting",
+   "download": "https://github.com/MariusBrockhoff/ML_Spike_Sorting/archive/HEAD.zip",
+   "licence": "MIT"
+  },
+  {
+   "name": "Autofocus",
+   "what": "An enhanced mountain-climbing search for fast, accurate autofocusing in high-resolution microscopy.",
+   "paper": "An Enhanced Mountain Climbing Search Algorithm to Enable Fast and Accurate Autofocusing in High Resolution Fluorescence Microscopy",
+   "journal": "Methods and Applications in Fluorescence, 2025",
+   "tags": [
+    "Automation"
+   ],
+   "slug": "autofocus",
+   "doi": "10.1088/2050-6120/ae008f",
+   "source": "https://github.com/jyt368/Autofocus",
+   "download": "https://github.com/jyt368/Autofocus/archive/HEAD.zip"
+  },
+  {
+   "name": "ERnet",
+   "what": "Deep learning segmentation and quantitative analysis of endoplasmic reticulum network shape.",
+   "paper": "ERnet: a tool for the semantic segmentation and quantitative analysis of endoplasmic reticulum topology",
+   "journal": "Nature Methods, 2023",
+   "tags": [
+    "Organelles",
+    "AI"
+   ],
+   "slug": "ernet",
+   "doi": "10.1038/s41592-023-01815-0",
+   "source": "https://github.com/charlesnchr/ERnet-v2",
+   "download": "https://github.com/charlesnchr/ERnet-v2/archive/HEAD.zip",
+   "licence": "GPL-3.0"
+  },
+  {
+   "name": "TestSTORM",
+   "what": "Simulator for planning labelling and image acquisition in localisation super-resolution microscopy.",
+   "paper": "TestSTORM: Simulator for optimizing sample labeling and image acquisition in localization based super-resolution microscopy",
+   "journal": "Biomedical Optics Express, 2014",
+   "tags": [
+    "STORM"
+   ],
+   "slug": "teststorm",
+   "doi": "10.1364/boe.5.000778",
+   "source": "https://titan.physx.u-szeged.hu/~adoptim/?page_id=183",
+   "sourceLabel": "Project page",
+   "download": "https://titan.physx.u-szeged.hu/~adoptim/wp-content/uploads/2024/08/testSTORM-v2.1.5.zip",
+   "licence": "CC BY-SA 4.0",
+   "note": "Maintained by our partners at the University of Szeged."
+  }
+ ],
+ "legacy": [
+  {
+   "name": "rainSTORM",
+   "what": "MATLAB program for processing single-molecule localisation microscopy images, with user guide.",
+   "slug": "rainstorm",
+   "source": "https://github.com/laser-analytics-group/lag-software/tree/main/rainstorm",
+   "download": "https://github.com/laser-analytics-group/lag-software/raw/main/downloads/rainstorm.zip",
+   "licence": "LGPL-3.0",
+   "doi": "10.1186/2192-2853-1-12",
+   "journal": "Optical Nanoscopy, 2012",
+   "note": "Version 3.0. Newer versions are maintained at the University of Szeged."
+  },
+  {
+   "name": "Ellipsoid localisation microscopy",
+   "what": "Infers the size and order of fluorescent layers in concentric protein shells, such as bacterial spores.",
+   "slug": "ellipsoid-localisation-microscopy",
+   "source": "https://github.com/laser-analytics-group/lag-software/tree/main/ellipsoid-localisation-microscopy",
+   "download": "https://github.com/laser-analytics-group/lag-software/raw/main/downloads/ellipsoid-localisation-microscopy.zip",
+   "licence": "LGPL-3.0",
+   "doi": "10.1016/j.bpj.2015.09.023",
+   "journal": "Biophysical Journal, 2015"
+  },
+  {
+   "name": "jRL-MSIM",
+   "what": "Joint Richardson-Lucy reconstruction for multifocal structured illumination microscopy.",
+   "slug": "jrl-msim",
+   "source": "https://github.com/laser-analytics-group/lag-software/tree/main/jrl-msim",
+   "download": "https://github.com/laser-analytics-group/lag-software/raw/main/downloads/jrl-msim.zip",
+   "licence": "LGPL-3.0",
+   "doi": "10.1088/2050-6120/3/1/014002",
+   "journal": "Methods and Applications in Fluorescence, 2015"
+  },
+  {
+   "name": "SROS-SIM",
+   "what": "Reconstruction for optical-sectioning structured illumination microscopy, which removes out-of-focus light.",
+   "slug": "sros-sim",
+   "source": "https://github.com/laser-analytics-group/lag-software/tree/main/sros-sim",
+   "download": "https://github.com/laser-analytics-group/lag-software/raw/main/downloads/sros-sim.zip",
+   "licence": "LGPL-3.0",
+   "doi": "10.1364/boe.510912",
+   "journal": "Biomedical Optics Express, 2024"
+  },
+  {
+   "name": "Multichannel FLIM-FRET",
+   "what": "Phasor analysis that recovers bound donor and acceptor fractions and binding constants.",
+   "slug": "multichannel-flim-fret",
+   "source": "https://github.com/laser-analytics-group/lag-software/tree/main/multichannel-flim-fret",
+   "download": "https://github.com/laser-analytics-group/lag-software/raw/main/downloads/multichannel-flim-fret.zip",
+   "licence": "GPL-3.0",
+   "doi": "10.1016/j.bpj.2015.01.012",
+   "journal": "Biophysical Journal, 2015"
+  },
+  {
+   "name": "seFRET",
+   "what": "Sensitised-emission FRET analysis, with sample data.",
+   "slug": "sefret",
+   "source": "https://github.com/laser-analytics-group/lag-software/tree/main/sefret",
+   "download": "https://github.com/laser-analytics-group/lag-software/raw/main/downloads/sefret.zip",
+   "licence": "GPL-3.0",
+   "doi": "10.1007/978-1-62703-649-8_19",
+   "journal": "Methods in Molecular Biology, 2014"
+  },
+  {
+   "name": "Flat-flame calibration burner",
+   "what": "Design for a stable laminar flat-flame burner for calibrating laser thermometry.",
+   "slug": "flat-flame-burner",
+   "source": "https://github.com/laser-analytics-group/lag-software/tree/main/flat-flame-burner",
+   "download": "https://github.com/laser-analytics-group/lag-software/raw/main/downloads/flat-flame-burner.zip",
+   "licence": "Free for non-profit use, with citation",
+   "doi": "10.1088/0957-0233/17/9/016",
+   "journal": "Measurement Science and Technology, 2006"
+  }
+ ]
 }

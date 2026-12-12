@@ -1,0 +1,17 @@
+---
+layout: base.njk
+title: Page not found
+permalink: /404.html
+eleventyExcludeFromCollections: true
+---
+<script>
+// Old preview addresses (/v2/, /v3/, /v4/...) now live at the root: send visitors on, keeping the rest of the link.
+(function () {
+  var m = location.pathname.match(/^\/v[0-9]+(\/.*)?$/);
+  if (m) location.replace((m[1] || "/") + location.search + location.hash);
+})();
+</script>
+<div class="pagehead"><div class="wrap"><h1>Page not found</h1><p class="lead-sm">Sorry, we could not find that page. It may have moved when we updated the website.</p></div></div>
+<section class="band"><div class="wrap">
+  <p>Try the <a href="/">home page</a>, <a href="/research/">our research</a>, <a href="/people/">people</a> or <a href="/publications/">publications</a>, or email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+</div></section>

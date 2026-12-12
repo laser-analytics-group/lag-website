@@ -1,0 +1,58 @@
+---
+layout: base.njk
+title: Technology
+description: "If the technology doesn't exist, we build it. The methods we develop, the technologies in our lab, and the people who work on them."
+---
+{% include "techhero.njk" %}
+{% include "techtabs.njk" %}
+
+<section class="band"><div class="wrap">
+  <h2>Inside the lab</h2>
+  <figure class="tour">
+    {% if facilities.tour.video %}<video src="{{ facilities.tour.video }}" poster="{{ facilities.tour.poster }}" controls playsinline preload="metadata" aria-label="{{ facilities.tour.title }}"></video><figcaption><b>{{ facilities.tour.title }}.</b> {{ facilities.tour.text }}</figcaption>
+    {% else %}<div class="tour-ph"><span class="play" aria-hidden="true">▶</span><b>{{ facilities.tour.title }}</b><span>{{ facilities.tour.text }}</span></div>{% endif %}
+  </figure>
+</div></section>
+
+{% set everyone = [] %}{% for g in people.groups %}{% for m in g.members %}{% set everyone = (everyone.push(m), everyone) %}{% endfor %}{% endfor %}
+<section class="band soft"><div class="wrap">
+  <h2>Methods we develop</h2>
+  <p class="lead-sm narrow">Every method we build starts from a biological question. To ask about any of them, email <a href="mailto:{{ site.email }}">{{ site.email }}</a> and we will put you in touch with the right person.</p>
+  <div class="cards three methodcards">
+  {% for i in facilities.instruments %}
+    <article class="card instrument" id="{{ i.id }}">
+      <figure class="imedia">{% if i.video %}<video src="{{ i.video }}" poster="{{ i.image }}" muted loop playsinline preload="none" data-lazyplay aria-label="{{ i.alt }}"></video>{% else %}<img src="{{ i.image }}" alt="{{ i.alt }}" loading="lazy">{% endif %}{% if i.caption %}<figcaption>{{ i.caption }}</figcaption>{% endif %}</figure>
+      <div class="body"><h3>{{ i.title }}</h3><p>{{ i.text }}</p>
+        <p class="label">Who works on this</p>
+        <ul class="team">
+        {% for n in i.team %}{% for m in everyone %}{% if m.name == n %}<li><a href="/people/#{{ m.name | slugify }}" title="{{ m.name }}">{% if m.photo %}<img src="{{ m.photo }}?v={{ build.v }}" alt="" width="48" height="48" loading="lazy">{% else %}<span class="avatar" aria-hidden="true">{{ m.name | initials }}</span>{% endif %}<span class="tn">{{ m.name | replace("Dr ", "") | replace(" E. ", " ") }}</span></a></li>{% endif %}{% endfor %}{% endfor %}
+        </ul>
+        {% if i.pubsearch %}<p class="discuss"><a class="sub" href="/publications/?q={{ i.pubsearch | urlencode }}">Related publications</a></p>{% elif i.topic %}<p class="discuss"><a class="sub" href="/publications/?topic={{ i.topic }}">Related publications</a></p>{% endif %}
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+</div></section>
+
+<section class="band" id="methods"><div class="wrap">
+  <h2>Technologies in our lab</h2>
+  <div class="tablewrap"><table class="methods">
+    <thead><tr><th scope="col">Method</th><th scope="col">Best for</th><th scope="col">Resolution</th><th scope="col">Live samples</th></tr></thead>
+    <tbody>
+    {% for m in facilities.methods %}<tr><th scope="row">{{ m.name }}</th><td>{{ m.bestFor }}</td><td>{{ m.resolution }}</td><td>{{ m.live }}</td></tr>
+    {% endfor %}</tbody>
+  </table></div>
+  <p class="lead-sm">{{ facilities.note }}</p>
+</div></section>
+
+{% set ctaTitle = "Use our instruments" %}{% set ctaText = "Collaborators, clinicians and industry partners can use our instruments and expertise, from a first experiment to a joint research project." %}{% set ctaClass = "soft" %}
+{% set ctaButton = "" %}{% include "workcta.njk" %}
+
+<section class="band" id="software"><div class="wrap">
+  <h2>Software and open tools</h2>
+  <p class="lead-sm narrow">We share the tools we build, free for research.</p>
+  <ul class="swlist">
+  {% for s in software.current %}<li><b><a href="/software/#{{ s.slug }}">{{ s.name }}</a></b> <span>{{ s.what }}</span></li>{% endfor %}
+  </ul>
+  <p><a class="btn" href="/software/">Download our software</a></p>
+</div></section>
