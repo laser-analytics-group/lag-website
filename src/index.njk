@@ -47,9 +47,6 @@ layout: base.njk
 <section class="sec" id="people" aria-labelledby="people-h">
   <div class="secbanner"><img src="/assets/images/people-banner-group.jpg" alt="" loading="lazy"><div class="wrap"><h2 id="people-h">People</h2><p>Physicists, biologists, chemists and engineers working side by side.</p></div></div>
   <div class="band"><div class="wrap">
-    <h3>Find the right person</h3>
-    <p>Pick an area to see who to talk to.</p>
-    <ul class="chips big">{% for a in people.areas %}<li><a href="/people/?area={{ a.id }}#finder">{{ a.label }}</a></li>{% endfor %}</ul>
     <p class="more"><a class="btn" href="/people/">Meet the group</a></p>
   </div></div>
 </section>
