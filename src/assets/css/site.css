@@ -426,3 +426,7 @@ html{scroll-padding-top:calc(var(--hdr,62px) + 72px)}
 .oldnews{margin-top:24px}.morenews{margin-top:24px;text-align:center}
 .slidefig{display:contents;margin:0}
 [tabindex="-1"]:focus{outline:none}
+/* Home and Research scale carousel: slow zoom, CSS only (like the Methods carousel) */
+.scaleshow:not(.techshow) .media img,.scaleshow:not(.techshow) .media video{animation:kbs 20s ease-in-out infinite alternate;transform-origin:50% 50%}
+@keyframes kbs{from{transform:scale(1)}to{transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.scaleshow:not(.techshow) .media img,.scaleshow:not(.techshow) .media video{animation:none}}
