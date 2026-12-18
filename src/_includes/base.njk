@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% if site.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
-<title>{% if title %}{{ title }} | {% endif %}{{ site.name }}, {{ site.university }}</title>
+<title>{% if page.url == "/" %}{{ site.name }} (Kaminski Lab), {{ site.university }}{% else %}{% if title %}{{ title }} | {% endif %}{{ site.name }}, {{ site.university }}{% endif %}</title>
 {% set desc = description or summary or intro or home.lead %}<meta name="description" content="{{ desc }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <meta property="og:type" content="{% if page.url.startsWith('/news/') and page.url != '/news/' %}article{% else %}website{% endif %}">
