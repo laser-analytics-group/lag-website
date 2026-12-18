@@ -1,0 +1,31 @@
+{
+  "_note": "Addresses from the old site laser.ceb.cam.ac.uk, which now forwards to kaminskilab.org keeping the path. Each 'exact' entry gets a small forwarding page; 'prefix' rules are applied by the 404 page to anything else under that path.",
+  "exact": [
+    ["/about-us", "/contact/"],
+    ["/about-us/contact-details", "/contact/#find-us"],
+    ["/directory/group-leaders", "/people/"],
+    ["/directory/clemens-kaminski", "/people/"],
+    ["/directory", "/people/"],
+    ["/jobs", "/join-us/"],
+    ["/research/our-equipment", "/technology/"],
+    ["/research/our-software", "/software/"],
+    ["/research/resources", "/software/"],
+    ["/research/sponsors", "/work-with-us/"],
+    ["/research/molecular-mechanisms-of-disease", "/research/"],
+    ["/research/microscopy-development", "/research/"],
+    ["/research/molecular-sensing", "/research/"],
+    ["/research/dynamic-live-cell-super-resolution-imaging-sub-zero-temperatures", "/news/2026-09-28-antarctic-cells-sub-zero/"]
+  ],
+  "prefix": [
+    ["/directory/", "/people/"],
+    ["/staff/", "/people/"],
+    ["/sd-classification/", "/people/"],
+    ["/about-us/", "/contact/"],
+    ["/research/publication-summaries/", "/publications/"],
+    ["/publications/", "/publications/"],
+    ["/research/", "/research/"],
+    ["/news/", "/news/"],
+    ["/node/", "/"],
+    ["/user", "/"]
+  ]
+}

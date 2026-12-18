@@ -1,6 +1,6 @@
 # LAG website: project plan and status
 
-**Last updated: 12 December 2026** · Owner: Clemens Kaminski · Maintained with Claude
+**Last updated: 18 December 2026** · Owner: Clemens Kaminski · Maintained with Claude
 
 This file is the master copy of the plan. Because it lives in the repository, every
 change to it is recorded: click **History** above to see earlier versions and who changed what.
@@ -140,7 +140,7 @@ The one urgent item is asking CEB IT about the old site, whose Drupal 7 support 
 **January: move to the final host**
 - [ ] Cloudflare Pages account with the group email address, connected to this repository (build command `npx @11ty/eleventy`, output folder `_site`).
 - [ ] Remove the GitHub Pages address prefix from the build; set the final address in `src/_data/site.json`.
-- [ ] Sitemap, robots.txt and canonical addresses; optional cookie-free visitor statistics.
+- [x] Sitemap, robots.txt and canonical addresses (18 Dec); optional cookie-free visitor statistics still open.
 
 **February: test and launch**
 - [ ] Manual accessibility test (keyboard, screen reader, 200% zoom); check on iPhone, Android, Safari, Chrome, Firefox and Edge.
@@ -171,6 +171,7 @@ in `src/_redirects`.
 
 ## Change log
 
+- 18 Dec 2026: CEB IT now forwards laser.ceb.cam.ac.uk to kaminskilab.org (keeping the path). Old addresses (our-equipment, directory, staff, about-us, news, publication summaries and more) now land on the matching new page. Added sitemap.xml, robots.txt, canonical addresses, social preview links and structured data (group, people, news) for search engines. Indexing stays off until Clemens says go.
 - 12 Dec 2026: Version 4 went live at the root of kaminskilab.org (still noindex). The /v2/, /v3/ and /v4/ previews were removed; old /v4/ links are forwarded to the root. Before launch: preprints in Publications, 11 stories from the old news page, sticky Technology and Contact tabs, shared Contact banner, University and CEB logos, bookmark icons.
 - 11 Dec 2026 (night): Software made downloadable. Classic tools moved from the old site into the new repository laser-analytics-group/lag-software (licences and credits kept); every tool on the Software page has Download and Source buttons (Version 4).
 - 11 Dec 2026 (evening): Version 4 refined after Clemens's page-by-page review; slim Home draft at /v4/home-slim/.

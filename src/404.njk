@@ -7,8 +7,14 @@ eleventyExcludeFromCollections: true
 <script>
 // Old preview addresses (/v2/, /v3/, /v4/...) now live at the root: send visitors on, keeping the rest of the link.
 (function () {
-  var m = location.pathname.match(/^\/v[0-9]+(\/.*)?$/);
-  if (m) location.replace((m[1] || "/") + location.search + location.hash);
+  var path = location.pathname;
+  var m = path.match(/^\/v[0-9]+(\/.*)?$/);
+  if (m) { location.replace((m[1] || "/") + location.search + location.hash); return; }
+  // Old laser.ceb.cam.ac.uk addresses: send visitors to the nearest new page.
+  var rules = {{ oldurls.prefix | dump | safe }};
+  for (var i = 0; i < rules.length; i++) {
+    if (path.indexOf(rules[i][0]) === 0 && path !== rules[i][1]) { location.replace(rules[i][1]); return; }
+  }
 })();
 </script>
 <div class="pagehead"><div class="wrap"><h1>Page not found</h1><p class="lead-sm">Sorry, we could not find that page. It may have moved when we updated the website.</p></div></div>

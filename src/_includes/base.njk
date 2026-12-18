@@ -5,12 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% if site.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
 <title>{% if title %}{{ title }} | {% endif %}{{ site.name }}, {{ site.university }}</title>
-{% set desc = description or summary or home.lead %}<meta name="description" content="{{ desc }}">
-<meta property="og:type" content="website">
+{% set desc = description or summary or intro or home.lead %}<meta name="description" content="{{ desc }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="{% if page.url.startsWith('/news/') and page.url != '/news/' %}article{% else %}website{% endif %}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:title" content="{{ title or site.name }}">
 <meta property="og:description" content="{{ desc }}">
-<meta property="og:image" content="{{ site.url }}{{ ogImage or '/assets/images/home/home-banner-lab-life.jpg' }}">
+<meta property="og:image" content="{{ site.url }}{{ ogImage or image or '/assets/images/home/home-banner-lab-life.jpg' }}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css?v={{ build.v }}">
@@ -20,6 +22,7 @@
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" sizes="180x180">
 <link rel="manifest" href="/assets/icons/site.webmanifest">
 <meta name="theme-color" content="#111419">
+{% include "structured-data.njk" %}
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>

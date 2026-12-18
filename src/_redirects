@@ -2,10 +2,10 @@
 /research/our-equipment   /technology/   301
 /research/resources       /software/     301
 /research/sponsors        /work-with-us/ 301
-/research/molecular-mechanisms-of-disease  /research/mechanisms-of-disease/  301
-/research/microscopy-development           /research/instruments-automation-ai/  301
-/research/molecular-sensing                /research/instruments-automation-ai/  301
-/research/dynamic-live-cell-super-resolution-imaging-sub-zero-temperatures  /research/projects/life-in-freezing-water/  301
+/research/molecular-mechanisms-of-disease  /research/  301
+/research/microscopy-development           /research/  301
+/research/molecular-sensing                /research/  301
+/research/dynamic-live-cell-super-resolution-imaging-sub-zero-temperatures  /news/2026-09-28-antarctic-cells-sub-zero/  301
 /directory                /people/       301
 /directory/*              /people/       301
 /sd-classification/*      /people/       301
@@ -13,3 +13,7 @@
 /about-us/*               /contact/      301
 /jobs                     /join-us/      301
 /publications             /publications/ 301
+/research/our-software    /software/     301
+/staff/*                  /people/       301
+/news/*                   /news/         302
+/research/publication-summaries/*  /publications/  301

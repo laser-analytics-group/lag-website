@@ -1,0 +1,9 @@
+---
+pagination:
+  data: oldurls.exact
+  size: 1
+  alias: r
+permalink: "{{ r[0] }}/index.html"
+eleventyExcludeFromCollections: true
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Page moved</title><meta name="robots" content="noindex"><link rel="canonical" href="{{ site.url }}{{ r[1] }}"><meta http-equiv="refresh" content="0; url={{ r[1] }}"></head><body><p>This page has moved to <a href="{{ r[1] }}">{{ site.url }}{{ r[1] }}</a>.</p></body></html>
