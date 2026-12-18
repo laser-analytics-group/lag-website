@@ -64,7 +64,7 @@
       ]
     }
   ],
-  "noindex": true,
+  "noindex": false,
   "brand": {
     "crest": "/assets/images/brand/ucam-logo-white-text.png",
     "uniLogo": "/assets/images/brand/ucam-logo-white-text.png",

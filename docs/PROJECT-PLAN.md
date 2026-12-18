@@ -145,7 +145,7 @@ The one urgent item is asking CEB IT about the old site, whose Drupal 7 support 
 **February: test and launch**
 - [ ] Manual accessibility test (keyboard, screen reader, 200% zoom); check on iPhone, Android, Safari, Chrome, Firefox and Edge.
 - [ ] Group review of every page; Clemens signs off.
-- [ ] Turn on search indexing (`noindex` to false in `site.json`).
+- [x] Turn on search indexing (`noindex` to false in `site.json`), 18 Dec 2026 (Clemens).
 - [ ] Launch day: CEB IT points laser.ceb.cam.ac.uk at the new host; check HTTPS, old-URL redirects and contact email; submit the sitemap to Google Search Console.
 - [ ] Create the release `launch-2027-02` and announce the new site.
 
@@ -171,7 +171,7 @@ in `src/_redirects`.
 
 ## Change log
 
-- 18 Dec 2026: CEB IT now forwards laser.ceb.cam.ac.uk to kaminskilab.org (keeping the path). Old addresses (our-equipment, directory, staff, about-us, news, publication summaries and more) now land on the matching new page. Added sitemap.xml, robots.txt, canonical addresses, social preview links and structured data (group, people, news) for search engines. Indexing stays off until Clemens says go.
+- 18 Dec 2026: CEB IT now forwards laser.ceb.cam.ac.uk to kaminskilab.org (keeping the path). Old addresses (our-equipment, directory, staff, about-us, news, publication summaries and more) now land on the matching new page. Added sitemap.xml, robots.txt, canonical addresses, social preview links and structured data (group, people, news) for search engines. Later the same day Clemens switched search indexing on.
 - 12 Dec 2026: Version 4 went live at the root of kaminskilab.org (still noindex). The /v2/, /v3/ and /v4/ previews were removed; old /v4/ links are forwarded to the root. Before launch: preprints in Publications, 11 stories from the old news page, sticky Technology and Contact tabs, shared Contact banner, University and CEB logos, bookmark icons.
 - 11 Dec 2026 (night): Software made downloadable. Classic tools moved from the old site into the new repository laser-analytics-group/lag-software (licences and credits kept); every tool on the Software page has Download and Source buttons (Version 4).
 - 11 Dec 2026 (evening): Version 4 refined after Clemens's page-by-page review; slim Home draft at /v4/home-slim/.
